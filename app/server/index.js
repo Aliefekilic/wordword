@@ -34,11 +34,40 @@ const payments = createPayments();
 const langs = loadLanguages();
 const { server } = createApp({ store, verifier, ai, payments, plans, langs });
 const port = Number(process.env.PORT || 8787);
-store.sweepStale(); setInterval(() => store.sweepStale(), 60 * 1000).unref();
-server.listen(port, process.env.HOST || "127.0.0.1", () => {
-  console.log(`Cümle Cümle sunucusu :${port}`);
+const host = process.env.HOST || ((process.env.PORT || process.env.RAILWAY_ENVIRONMENT) ? "0.0.0.0" : "127.0.0.1");
+store.sweepStale();
+const sweepTimer = setInterval(() => store.sweepStale(), 60 * 1000).unref();
+server.listen(port, host, () => {
+  console.log(`Cümle Cümle sunucusu ${host}:${port}`);
   console.log(`  Kimlik doğrulama : ${verifier ? "hazır (Firebase proje " + projectId + ")" : "YAPILANDIRILMADI (FIREBASE_PROJECT_ID)"}`);
   console.log(`  AI               : ${ai.configured ? "hazır (" + aiProvider + ")" : "YAPILANDIRILMADI (" + (aiProvider === "openai" ? "OPENAI_API_KEY" : "ANTHROPIC_API_KEY") + ")"}`);
   console.log(`  Ödeme            : ${payments.configured() ? "hazır" : "YAPILANDIRILMADI (sağlayıcı kayıtlı değil)"}`);
   console.log(`  Yıllık fiyat     : ${plans.yearly.priceLabel || "tanımsız (CUMLE_YEARLY_PRICE_TRY)"}`);
+});
+
+let shuttingDown = false;
+function shutdown(signal) {
+  if (shuttingDown) return;
+  shuttingDown = true;
+  console.log(`[shutdown] ${signal} alındı, bağlantılar kapatılıyor...`);
+  clearInterval(sweepTimer);
+  const forceExit = setTimeout(() => {
+    try { store.close(); } catch (_) {}
+    process.exit(1);
+  }, 5000);
+  forceExit.unref();
+  server.close(() => {
+    try { store.close(); } catch (_) {}
+    process.exit(0);
+  });
+}
+
+process.on("SIGTERM", () => shutdown("SIGTERM"));
+process.on("SIGINT", () => shutdown("SIGINT"));
+process.on("unhandledRejection", err => {
+  console.error("[error] unhandledRejection:", err && err.code ? err.code : "unknown");
+});
+process.on("uncaughtException", err => {
+  console.error("[error] uncaughtException:", err && err.code ? err.code : (err && err.name) || "unknown");
+  shutdown("uncaughtException");
 });

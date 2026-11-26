@@ -54,7 +54,9 @@ function createApp({ store, verifier, ai, payments, plans, langs, clock = Date.n
     const headers = {
       "content-type": "application/json; charset=utf-8",
       "cache-control": "no-store",
-      "x-content-type-options": "nosniff"
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "DENY",
+      "referrer-policy": "no-referrer"
     };
     if (origin) {
       headers["access-control-allow-origin"] = origin;
@@ -123,7 +125,10 @@ function createApp({ store, verifier, ai, payments, plans, langs, clock = Date.n
     }
 
     if (req.method === "GET" && path === "/api/health") {
-      return send(res, 200, { ok: true, ai: ai.configured, auth: !!verifier, payments: payments.configured() }, req);
+      let dbOk = false;
+      try { dbOk = typeof store.ping === "function" ? store.ping() : true; } catch (_) { dbOk = false; }
+      if (!dbOk) return send(res, 503, { ok: false, db: false }, req);
+      return send(res, 200, { ok: true, db: true, ai: ai.configured, auth: !!verifier, payments: payments.configured() }, req);
     }
 
     if (req.method === "GET" && path === "/api/plans") {
