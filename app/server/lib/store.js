@@ -1,4 +1,6 @@
 "use strict";
+const fs = require("fs");
+const path = require("path");
 const { DatabaseSync } = require("node:sqlite");
 const { addMonths } = require("./timeutil");
 const { loadCurriculum } = require("./curriculum");
@@ -9,6 +11,9 @@ class Store {
   constructor(file, { plans, clock = Date.now, curriculum } = {}) {
     this.plans = plans; this.clock = clock;
     this.curriculum = curriculum || loadCurriculum();
+    if (file && file !== ":memory:" && !String(file).startsWith("file:")) {
+      fs.mkdirSync(path.dirname(path.resolve(file)), { recursive: true });
+    }
     this.db = new DatabaseSync(file);
     this.db.exec("PRAGMA journal_mode=WAL; PRAGMA foreign_keys=ON; PRAGMA busy_timeout=5000;");
     this.db.exec(`
@@ -886,6 +891,18 @@ class Store {
       totalParticipants: leaderboard.length,
       leaderboard
     };
+  }
+
+  ping() {
+    const row = this.db.prepare("SELECT 1 AS ok").get();
+    return !!(row && row.ok === 1);
+  }
+
+  close() {
+    if (this.db) {
+      this.db.close();
+      this.db = null;
+    }
   }
 }
 module.exports = { Store, STALE_RESERVATION_MS };
