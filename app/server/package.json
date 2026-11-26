@@ -4,7 +4,7 @@
   "private": true,
   "description": "Cümle Cümle Premium backend: kimlik doğrulama, abonelik/kota, AI vekili, ödeme olayları",
   "main": "index.js",
-  "engines": { "node": ">=22.5" },
+  "engines": { "node": ">=22.13" },
   "scripts": {
     "start": "node index.js",
     "test": "node --test --test-reporter=spec test/*.test.js"
