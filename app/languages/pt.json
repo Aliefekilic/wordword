@@ -1,0 +1,48 @@
+{
+  "code": "pt",
+  "name": "Portekizce",
+  "nativeName": "Português",
+  "flag": "🇵🇹",
+  "short": "PT",
+  "tts": "pt-PT",
+  "rtl": false,
+  "romanization": false,
+  "persona": {
+    "name": "Tiago",
+    "role": "Portekizce koçun",
+    "hello": "Cümle: Olá! Sou o Tiago. Sobre o que gostaria de falar hoje?\nTürkçesi: Selam! Ben Tiago. Bugün ne hakkında konuşmak istersin?",
+    "avatar": {
+      "hair": "#332211",
+      "bg": "#E8F5E9",
+      "shirt": "#388E3C"
+    }
+  },
+  "aliases": [
+    "portekizce",
+    "portuguese",
+    "portugiesisch",
+    "portugais",
+    "portugues",
+    "португальский",
+    "برتغالي"
+  ],
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "contentFiles": [
+    "A1A2",
+    "B1B2",
+    "C1C2",
+    "G",
+    "P",
+    "R"
+  ],
+  "sampleLine": "Olá! Prazer em conhecê-lo. Como você está hoje?",
+  "introLine": "Olá, meu nome é {name}."
+}
+

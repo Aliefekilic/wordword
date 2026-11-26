@@ -1,0 +1,46 @@
+{
+  "R": [
+    [
+      {
+        "title": "Ein Tag in Berlin",
+        "text": "Mein Name ist Lukas. Ich bin zwanzig Jahre alt und wohne seit einem Jahr in Berlin. Jeden Morgen fahre ich mit der U-Bahn zur Universität. Berlin ist eine sehr lebendige Stadt mit vielen Museen und Parks. Am liebsten lerne ich neue Sprachen.",
+        "tr": "Benim adım Lukas. Yirmi yaşındayım ve bir yıldır Berlin'de yaşıyorum. Her sabah metroyla üniversiteye gidiyorum. Berlin çok sayıda müzesi ve parkıyla son derece canlı bir şehirdir. En çok yeni diller öğrenmeyi severim."
+      }
+    ],
+    [
+      {
+        "title": "Grüße aus Hamburg",
+        "text": "Hallo mein Freund! Ich schreibe dir aus Hamburg. Die Stadt am Wasser ist wunderschön und die frische Brise tut gut. Gestern habe ich den berühmten Hafen besucht und ein leckeres Fischbrötchen gegessen. Ich hoffe, du besuchst mich bald.",
+        "tr": "Merhaba dostum! Sana Hamburg'dan yazıyorum. Su kenarındaki bu şehir muhteşem ve taze esinti çok iyi geliyor. Dün meşhur limanı ziyaret ettim ve lezzetli bir balık ekmek yedim. Umarım yakında beni ziyaret edersin."
+      }
+    ],
+    [
+      {
+        "title": "Mit dem Rad durch die Stadt",
+        "text": "Das Fahrrad ist in deutschen Städten oft das schnellste Verkehrsmittel. Es gibt gut ausgebaute Radwege, man spart Geld und schont gleichzeitig das Klima. Immer mehr Pendler verzichten ganz bewusst auf das Auto.",
+        "tr": "Alman şehirlerinde bisiklet çoğunlukla en hızlı ulaşım aracıdır. İyi inşa edilmiş bisiklet yolları vardır; hem para tasarrufu sağlarsınız hem de aynı zamanda iklimi korursunuz. Gittikçe daha fazla çalışan bilinçli olarak arabadan vazgeçiyor."
+      }
+    ],
+    [
+      {
+        "title": "Arbeitswelt im Wandel",
+        "text": "Die Möglichkeit, von zu Hause aus zu arbeiten, hat den Arbeitsalltag vieler Menschen revolutioniert. Man spart sich den morgendlichen Berufsverkehr, muss jedoch diszipliniert auf eine klare Trennung zwischen Beruf und Feierabend achten.",
+        "tr": "Evden çalışma imkânı pek çok insanın günlük iş hayatında devrim yarattı. Sabahki iş trafiğinden kurtulunuyor; ancak mesai ile iş çıkışı dinlenmesi arasında net bir ayrıma disiplinle dikkat edilmesi gerekiyor."
+      }
+    ],
+    [
+      {
+        "title": "Wissen im digitalen Zeitalter",
+        "text": "Suchmaschinen und digitale Datenbanken machen Wissen allzeit abrufbar. Dadurch verlagert sich die Denkleistung: Statt reine Fakten auswendig zu lernen, kommt es heute vielmehr darauf an, verlässliche Quellen von Fehlinformationen zu unterscheiden.",
+        "tr": "Arama motorları ve dijital veri tabanları bilgiyi her an ulaşılabilir kılıyor. Bu nedenle düşünce emeğinin yönü değişti: Salt olguları ezberlemek yerine, günümüzde güvenilir kaynakları yanlış bilgilerden ayırt etmek çok daha önem kazandı."
+      }
+    ],
+    [
+      {
+        "title": "Die Kunst der Übersetzung",
+        "text": "Eine gelungene literarische Übersetzung ist stets ein schöpferischer Akt. Es genügt keineswegs, Wörter eins zu eins zu übertragen; vielmehr muss die feine Melodie des Urtextes in der Zielsprache völlig neu zum Klingen gebracht werden.",
+        "tr": "Başarılı bir edebi çeviri daima yaratıcı bir eylemdir. Sözcükleri bire bir aktarmak asla yetmez; aksine kaynak metnin ince melodisinin erek dilde tamamen yeni baştan tınlatılması gerekir."
+      }
+    ]
+  ]
+}

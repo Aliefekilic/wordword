@@ -1,0 +1,38 @@
+# Node / Bağımlılıklar
+node_modules/
+package-lock.json
+
+# Sunucu Gerçek Veritabanı ve Çevre Değişkenleri (PAKETTEN VE DEPO HARİÇ TUTULMALI)
+app/server/.env
+app/server/data.sqlite
+app/server/data.sqlite-wal
+app/server/data.sqlite-shm
+app/server/data.sqlite-*
+server/data.sqlite
+server/data.sqlite-wal
+server/data.sqlite-shm
+server/data.sqlite-*
+server/.env
+server/cumle-cumle.db
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+.env
+.env.local
+
+# Yapay Zeka / IDE / İşletim Sistemi
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Derleme ve Test Çıktıları
+dist/
+build/
+coverage/
+test-results/
+screenshots/
+app/test-results/
+app/screenshots/
+

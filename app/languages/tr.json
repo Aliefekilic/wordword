@@ -1,0 +1,49 @@
+{
+  "code": "tr",
+  "name": "Türkçe",
+  "nativeName": "Türkçe",
+  "flag": "🇹🇷",
+  "short": "TR",
+  "tts": "tr-TR",
+  "rtl": false,
+  "romanization": false,
+  "persona": {
+    "name": "Elif",
+    "role": "Türkçe koçun",
+    "hello": "Cümle: Merhaba! Ben Elif. Bugün ne hakkında konuşmak istersin?\nTürkçesi: Merhaba! Ben Elif. Bugün ne hakkında konuşmak istersin?",
+    "avatar": {
+      "hair": "#3E2723",
+      "bg": "#FFEBEE",
+      "shirt": "#D32F2F"
+    }
+  },
+  "aliases": [
+    "turkce",
+    "türkçe",
+    "turkish",
+    "türkisch",
+    "turc",
+    "turco",
+    "турецкий",
+    "تركي"
+  ],
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "contentFiles": [
+    "A1A2",
+    "B1B2",
+    "C1C2",
+    "G",
+    "P",
+    "R"
+  ],
+  "sampleLine": "Merhaba! Tanıştığımıza memnun oldum. Bugün nasılsın?",
+  "introLine": "Merhaba, benim adım {name}."
+}
+

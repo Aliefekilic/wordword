@@ -1,0 +1,48 @@
+{
+  "code": "ru",
+  "name": "Rusça",
+  "nativeName": "Русский",
+  "flag": "🇷🇺",
+  "short": "RU",
+  "tts": "ru-RU",
+  "rtl": false,
+  "romanization": true,
+  "persona": {
+    "name": "Anya",
+    "role": "Rusça koçun",
+    "hello": "Cümle: Привет! Меня зовут Аня. О чём хочешь поговорить сегодня?\nOkunuş: Privet! Menya zovut Anya. O chyom khochesh' pogovorit' segodnya?\nTürkçesi: Selam! Benim adım Anya. Bugün ne hakkında konuşmak istersin?",
+    "avatar": {
+      "hair": "#D79B3B",
+      "bg": "#BFD7FF",
+      "shirt": "#E5484D"
+    }
+  },
+  "aliases": [
+    "rusca",
+    "rusça",
+    "russian",
+    "russisch",
+    "russe",
+    "ruso",
+    "روسي"
+  ],
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "contentFiles": [
+    "A1A2",
+    "B1B2",
+    "C1C2",
+    "G",
+    "P",
+    "R",
+    "E"
+  ],
+  "sampleLine": "Здравствуйте! Приятно познакомиться. Как у вас дела?",
+  "introLine": "Привет, меня зовут {name}."
+}

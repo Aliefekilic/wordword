@@ -1,0 +1,688 @@
+{
+ "G": [
+  {
+   "title": "Selamlaşma ve nezaket",
+   "lessons": [
+    [
+     [
+      "Здравствуйте, как у вас дела?",
+      "Merhaba, nasılsınız?",
+      "Здравствуйте resmi selamdır; ilk в okunmaz: zdrastvuyte.",
+      "Zdrastvuyte, kak u vas dela?"
+     ],
+     [
+      "Спасибо, у меня всё хорошо.",
+      "Teşekkürler, ben iyiyim.",
+      "“всё” ё ile yazılır ve vsyo okunur.",
+      "Spasibo, u menya vsyo khorosho."
+     ],
+     [
+      "Извините, вы говорите по-английски?",
+      "Affedersiniz, İngilizce konuşuyor musunuz?",
+      "Yabancıya “вы” denir; “ты” sadece yakınlara.",
+      "Izvinite, vy govorite po-angliyski?"
+     ],
+     [
+      "Я не понимаю по-русски.",
+      "Rusça anlamıyorum.",
+      "“не понимаю” = anlamıyorum; çok işine yarayacak bir kalıp.",
+      "Ya ne ponimayu po-russki."
+     ]
+    ],
+    [
+     [
+      "Очень приятно познакомиться.",
+      "Tanıştığımıza memnun oldum.",
+      "“Очень приятно” kısaca memnun oldum demektir.",
+      "Ochen' priyatno poznakomit'sya."
+     ],
+     [
+      "Откуда вы приехали?",
+      "Nereden geldiniz?",
+      "“Откуда” = nereden; yanıtı “Я из ...” ile verilir.",
+      "Otkuda vy priyekhali?"
+     ],
+     [
+      "Я из Турции.",
+      "Ben Türkiye'denim.",
+      "“из” sonrası tamlayan hâli: Турция → Турции.",
+      "Ya iz Turtsii."
+     ],
+     [
+      "Спасибо, всего доброго!",
+      "Teşekkürler, iyi günler!",
+      "“Всего доброго” ayrılırken söylenen nazik kalıptır; г = v okunur.",
+      "Spasibo, vsevo dobrovo!"
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Havalimanında",
+   "lessons": [
+    [
+     [
+      "Ваш паспорт, пожалуйста.",
+      "Pasaportunuz lütfen.",
+      "“Ваш” = sizin; “вы” zamirinin sahiplik hâli.",
+      "Vash pasport, pozhaluysta."
+     ],
+     [
+      "Какова цель вашего визита?",
+      "Ziyaretinizin amacı nedir?",
+      "“Цель” = amaç; sınır kapısında sık sorulur.",
+      "Kakova tsel' vashevo vizita?"
+     ],
+     [
+      "Я приехал в отпуск.",
+      "Tatil için geldim.",
+      "Kadın konuşuyorsa “приехала” der.",
+      "Ya priyekhal v otpusk."
+     ],
+     [
+      "Я остановлюсь в отеле.",
+      "Otelde kalacağım.",
+      "“в” + yerlik hâl: отель → в отеле.",
+      "Ya ostanovlyus' v otele."
+     ]
+    ],
+    [
+     [
+      "Где можно получить багаж?",
+      "Bagajı nereden alabilirim?",
+      "“Можно” = mümkün/izin var; soru kalıplarında çok geçer.",
+      "Gde mozhno poluchit' bagazh?"
+     ],
+     [
+      "Мой чемодан не пришёл.",
+      "Bavulum gelmedi.",
+      "“пришёл” ё ile yazılır; okunuşu prishyol.",
+      "Moy chemodan ne prishyol."
+     ],
+     [
+      "Где выход на посадку?",
+      "Biniş kapısı nerede?",
+      "“Выход” = çıkış, “посадка” = biniş.",
+      "Gde vykhod na posadku?"
+     ],
+     [
+      "Ваш рейс задерживается на час.",
+      "Uçuşunuz bir saat gecikiyor.",
+      "“Рейс” = uçuş; “на час” = bir saatlik.",
+      "Vash reys zaderzhivayetsya na chas."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Taksi ve toplu taşıma",
+   "lessons": [
+    [
+     [
+      "Такси свободно?",
+      "Taksi boş mu?",
+      "“Свободно” = boş, müsait.",
+      "Taksi svobodno?"
+     ],
+     [
+      "Отвезите меня в гостиницу, пожалуйста.",
+      "Beni otele götürün lütfen.",
+      "“в” + hâl: гостиница → в гостиницу (yön bildirir, akuzatif).",
+      "Otvezite menya v gostinitsu, pozhaluysta."
+     ],
+     [
+      "Сколько это будет стоить?",
+      "Bu ne kadar tutar?",
+      "“Сколько” = ne kadar; fiyat sormanın anahtarı.",
+      "Skol'ko eto budet stoit'?"
+     ],
+     [
+      "Остановите здесь, пожалуйста.",
+      "Burada durun lütfen.",
+      "“Здесь” = burada; inerken söylenir.",
+      "Ostanovite zdes', pozhaluysta."
+     ]
+    ],
+    [
+     [
+      "Где ближайшая станция метро?",
+      "En yakın metro istasyonu nerede?",
+      "“Ближайшая” = en yakın; станция gibi dişil.",
+      "Gde blizhayshaya stantsiya metro?"
+     ],
+     [
+      "Один билет до центра, пожалуйста.",
+      "Merkeze bir bilet lütfen.",
+      "“до” + tamlayan: до центра = merkeze kadar.",
+      "Odin bilet do tsentra, pozhaluysta."
+     ],
+     [
+      "Этот автобус идёт до вокзала?",
+      "Bu otobüs gara gidiyor mu?",
+      "“идёт” ё ile yazılır; okunuşu idyot.",
+      "Etot avtobus idyot do vokzala?"
+     ],
+     [
+      "Вы выходите на следующей остановке?",
+      "Bir sonraki durakta iniyor musunuz?",
+      "Kalabalıkta geçmek için sorulur; “выходить” = inmek.",
+      "Vy vykhodite na sleduyushchey ostanovke?"
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Otele giriş",
+   "lessons": [
+    [
+     [
+      "У меня забронирован номер.",
+      "Benim için bir oda rezerve edilmiş.",
+      "“Забронирован” = rezerve edilmiş; номер = oda.",
+      "U menya zabronirovan nomer."
+     ],
+     [
+      "Как ваша фамилия?",
+      "Soyadınız nedir?",
+      "“Фамилия” = soyadı, “имя” = ad.",
+      "Kak vasha familiya?"
+     ],
+     [
+      "Заполните, пожалуйста, эту анкету.",
+      "Lütfen bu formu doldurun.",
+      "“Анкета” = form; “заполните” = doldurun.",
+      "Zapolnite, pozhaluysta, etu anketu."
+     ],
+     [
+      "Вот ваш ключ.",
+      "İşte anahtarınız.",
+      "“Вот” = işte; bir şey uzatırken söylenir.",
+      "Vot vash klyuch."
+     ]
+    ],
+    [
+     [
+      "Во сколько завтрак?",
+      "Kahvaltı saat kaçta?",
+      "“Во сколько” = saat kaçta.",
+      "Vo skol'ko zavtrak?"
+     ],
+     [
+      "Завтрак с семи до десяти.",
+      "Kahvaltı yediden ona kadar.",
+      "“с ... до ...” = ...den ...e kadar.",
+      "Zavtrak s semi do desyati."
+     ],
+     [
+      "В номере не работает кондиционер.",
+      "Odada klima çalışmıyor.",
+      "“Не работает” = çalışmıyor; arıza bildirirken kullanılır.",
+      "V nomere ne rabotayet konditsioner."
+     ],
+     [
+      "Во сколько нужно освободить номер?",
+      "Odayı saat kaçta boşaltmam gerekiyor?",
+      "“Во сколько” = saat kaçta.",
+      "Vo skol'ko nuzhno osvobodit' nomer?"
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Restoranda sipariş",
+   "lessons": [
+    [
+     [
+      "Столик на двоих, пожалуйста.",
+      "İki kişilik masa lütfen.",
+      "“на двоих” = iki kişilik.",
+      "Stolik na dvoikh, pozhaluysta."
+     ],
+     [
+      "Покажите, пожалуйста, меню.",
+      "Menüyü gösterir misiniz lütfen?",
+      "“Покажите” = gösterin; nazik bir rica.",
+      "Pokazhite, pozhaluysta, menyu."
+     ],
+     [
+      "Что вы будете пить?",
+      "Ne içersiniz?",
+      "Garson sorusu; “пить” = içmek, “что” shto okunur.",
+      "Shto vy budete pit'?"
+     ],
+     [
+      "Я буду суп и чай.",
+      "Ben çorba ve çay alacağım.",
+      "“Я буду” = sipariş kalıbı (ben alacağım).",
+      "Ya budu sup i chay."
+     ]
+    ],
+    [
+     [
+      "Что вы мне посоветуете?",
+      "Bana ne önerirsiniz?",
+      "“Посоветовать” = önermek; “что” shto okunur.",
+      "Shto vy mne posovetuyete?"
+     ],
+     [
+      "У меня аллергия на орехи.",
+      "Kuruyemişe alerjim var.",
+      "“аллергия на” + hâl; “орехи” = kuruyemiş.",
+      "U menya allergiya na orekhi."
+     ],
+     [
+      "Можно получить счёт?",
+      "Hesabı alabilir miyim?",
+      "“Получить” = almak, elde etmek.",
+      "Mozhno poluchit' schyot?"
+     ],
+     [
+      "Всё было очень вкусно, спасибо.",
+      "Her şey çok lezzetliydi, teşekkürler.",
+      "“Вкусно” = lezzetli; iltifat için.",
+      "Vsyo bylo ochen' vkusno, spasibo."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Alışveriş ve pazarlık",
+   "lessons": [
+    [
+     [
+      "Почём это?",
+      "Bu kaça?",
+      "“Почём” günlük konuşmada fiyat sorar.",
+      "Pochyom eto?"
+     ],
+     [
+      "Дороговато для меня.",
+      "Benim için biraz pahalı.",
+      "“-оват” eki: biraz, hafifçe anlamı katar.",
+      "Dorogovato dlya menya."
+     ],
+     [
+      "Можно скидку?",
+      "İndirim yapabilir misiniz?",
+      "“Скидка” = indirim; istekte skidku olur.",
+      "Mozhno skidku?"
+     ],
+     [
+      "Хорошо, я беру.",
+      "Tamam, alıyorum.",
+      "“Беру” = alıyorum; kararını söylemenin kalıbı.",
+      "Khorosho, ya beru."
+     ]
+    ],
+    [
+     [
+      "Покажите, пожалуйста, вот это.",
+      "Şunu gösterir misiniz lütfen?",
+      "“Вот это” = şu; eşyayı işaret ederek söylenir.",
+      "Pokazhite, pozhaluysta, vot eto."
+     ],
+     [
+      "Есть другой размер?",
+      "Başka beden var mı?",
+      "“Есть” = var mı; “размер” = beden.",
+      "Yest' drugoy razmer?"
+     ],
+     [
+      "Можно примерить?",
+      "Deneyebilir miyim?",
+      "“Примерить” = giysiyi denemek.",
+      "Mozhno primerit'?"
+     ],
+     [
+      "Вам нужен пакет?",
+      "Poşet ister misiniz?",
+      "Kasiyerin sorusu; “нужен” = gerekli.",
+      "Vam nuzhen paket?"
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Yol tarifi",
+   "lessons": [
+    [
+     [
+      "Извините, где находится вокзал?",
+      "Affedersiniz, gar nerede?",
+      "“Где находится” = nerede bulunuyor.",
+      "Izvinite, gde nakhoditsya vokzal?"
+     ],
+     [
+      "Идите прямо до светофора.",
+      "Işıklara kadar düz gidin.",
+      "“До” + tamlayan hâli (genitif): …e kadar.",
+      "Idite pryamo do svetofora."
+     ],
+     [
+      "Это близко отсюда?",
+      "Buradan yakın mı?",
+      "“Близко” = yakın; “далеко” = uzak.",
+      "Eto blizko otsyuda?"
+     ],
+     [
+      "Нет, это пять минут пешком.",
+      "Hayır, yürüyerek beş dakika.",
+      "“Пешком” = yürüyerek.",
+      "Net, eto pyat' minut peshkom."
+     ]
+    ],
+    [
+     [
+      "Вы не подскажете, как пройти в музей?",
+      "Müzeye nasıl gidilir söyler misiniz?",
+      "“Как пройти в” = ...e nasıl gidilir.",
+      "Vy ne podskazhete, kak proyti v muzey?"
+     ],
+     [
+      "Перейдите дорогу и поверните направо.",
+      "Karşıya geçip sağa dönün.",
+      "“Повернуть” = dönmek.",
+      "Pereydite dorogu i povernite napravo."
+     ],
+     [
+      "Музей будет справа от банка.",
+      "Müze bankanın sağında olacak.",
+      "“справа от” + tamlayan: от банка.",
+      "Muzey budet sprava ot banka."
+     ],
+     [
+      "Покажите мне на карте, пожалуйста.",
+      "Bana haritada gösterin lütfen.",
+      "“на карте” = haritada (yerlik hâl).",
+      "Pokazhite mne na karte, pozhaluysta."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Para ve ödeme",
+   "lessons": [
+    [
+     [
+      "Где здесь банкомат?",
+      "Buralarda ATM nerede?",
+      "“Банкомат” = ATM.",
+      "Gde zdes' bankomat?"
+     ],
+     [
+      "Вы принимаете карты?",
+      "Kart kabul ediyor musunuz?",
+      "“Принимать” = kabul etmek.",
+      "Vy prinimayete karty?"
+     ],
+     [
+      "Оплата картой или наличными?",
+      "Ödeme kartla mı nakit mi?",
+      "“картой / наличными” araç hâlidir (-ой, -ыми).",
+      "Oplata kartoy ili nalichnymi?"
+     ],
+     [
+      "Картой, пожалуйста.",
+      "Kartla lütfen.",
+      "“Картой” = kartla (araç hâli).",
+      "Kartoy, pozhaluysta."
+     ]
+    ],
+    [
+     [
+      "Где можно обменять деньги?",
+      "Parayı nerede bozdurabilirim?",
+      "“Обменять” = bozdurmak; “деньги” = para.",
+      "Gde mozhno obmenyat' den'gi?"
+     ],
+     [
+      "Какой сегодня курс доллара?",
+      "Bugün dolar kuru kaç?",
+      "“Курс” = kur; “сегодня” sevodnya okunur.",
+      "Kakoy sevodnya kurs dollara?"
+     ],
+     [
+      "Дайте, пожалуйста, чек.",
+      "Fiş verin lütfen.",
+      "“Чек” = fiş; “дайте” = verin.",
+      "Dayte, pozhaluysta, chek."
+     ],
+     [
+      "Вы дали мне неправильную сдачу.",
+      "Bana yanlış para üstü verdiniz.",
+      "“Сдача” = para üstü.",
+      "Vy dali mne nepravil'nuyu sdachu."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Sağlık ve eczane",
+   "lessons": [
+    [
+     [
+      "Мне плохо.",
+      "Kendimi kötü hissediyorum.",
+      "“Мне плохо” = bana kötü; kişi için hâl bildirir.",
+      "Mne plokho."
+     ],
+     [
+      "У меня болит живот.",
+      "Karnım ağrıyor.",
+      "“Болит” tekil kalır; ağrıyan yer değişir.",
+      "U menya bolit zhivot."
+     ],
+     [
+      "Где ближайшая аптека?",
+      "En yakın eczane nerede?",
+      "“Аптека” = eczane.",
+      "Gde blizhayshaya apteka?"
+     ],
+     [
+      "Дайте, пожалуйста, что-нибудь от головной боли.",
+      "Baş ağrısı için bir şey verin lütfen.",
+      "“от” + tamlayan = ...e karşı; “что” shto okunur.",
+      "Dayte, pozhaluysta, shto-nibud' ot golovnoy boli."
+     ]
+    ],
+    [
+     [
+      "Мне нужен врач.",
+      "Doktora ihtiyacım var.",
+      "“Мне нужен” = ihtiyacım var.",
+      "Mne nuzhen vrach."
+     ],
+     [
+      "У меня температура и кашель.",
+      "Ateşim ve öksürüğüm var.",
+      "“Температура” = ateş.",
+      "U menya temperatura i kashel'."
+     ],
+     [
+      "Принимайте это лекарство три раза в день.",
+      "Bu ilacı günde üç kez alın.",
+      "“три раза в день” = günde üç kez.",
+      "Prinimayte eto lekarstvo tri raza v den'."
+     ],
+     [
+      "У вас есть аллергия на лекарства?",
+      "İlaçlara alerjiniz var mı?",
+      "“У вас есть” = sizde var mı.",
+      "U vas yest' allergiya na lekarstva?"
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Acil durumlar",
+   "lessons": [
+    [
+     [
+      "Помогите мне, пожалуйста!",
+      "Bana yardım edin lütfen!",
+      "“Помогите” = yardım edin; acil durumun ilk kelimesi.",
+      "Pomogite mne, pozhaluysta!"
+     ],
+     [
+      "Вызовите скорую помощь!",
+      "Ambulans çağırın!",
+      "“Скорая помощь” = ambulans; telefon 103.",
+      "Vyzovite skoruyu pomoshch'!"
+     ],
+     [
+      "Вызовите полицию, пожалуйста.",
+      "Polisi çağırın lütfen.",
+      "Nesne durumu: полиция → полицию.",
+      "Vyzovite politsiyu, pozhaluysta."
+     ],
+     [
+      "Мне нужна помощь!",
+      "Yardıma ihtiyacım var!",
+      "“Нужна” dişil “помощь” ile uyumludur.",
+      "Mne nuzhna pomoshch'!"
+     ]
+    ],
+    [
+     [
+      "У меня украли сумку.",
+      "Çantam çalındı.",
+      "“Украли” = çalındı; kimin çaldığı belirtilmez.",
+      "U menya ukrali sumku."
+     ],
+     [
+      "Я потерял паспорт.",
+      "Pasaportumu kaybettim.",
+      "Kadın konuşuyorsa “потеряла” der.",
+      "Ya poteryal pasport."
+     ],
+     [
+      "Где находится посольство Турции?",
+      "Türkiye büyükelçiliği nerede?",
+      "“Посольство” = büyükelçilik; “Турции” tamlayan.",
+      "Gde nakhoditsya posol'stvo Turtsii?"
+     ],
+     [
+      "Я хочу написать заявление.",
+      "Bir ihbar dilekçesi yazmak istiyorum.",
+      "“Заявление” = resmi başvuru/ihbar; polise söylenir.",
+      "Ya khochu napisat' zayavleniye."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Telefon, internet ve SIM kart",
+   "lessons": [
+    [
+     [
+      "Где здесь можно купить сим-карту?",
+      "Buradan SIM kartı nereden alabilirim?",
+      "“Сим-карта” = SIM kart; nesne hâli: сим-карту.",
+      "Gde zdes' mozhno kupit' sim-kartu?"
+     ],
+     [
+      "Мне нужна сим-карта с интернетом.",
+      "İnternetli bir SIM karta ihtiyacım var.",
+      "“с” + araç hâli: с интернетом = internetli.",
+      "Mne nuzhna sim-karta s internetom."
+     ],
+     [
+      "Сколько стоит десять гигабайт?",
+      "On gigabayt ne kadar?",
+      "“Гигабайт” sayıdan sonra tamlayan çoğul kalır.",
+      "Skol'ko stoit desyat' gigabayt?"
+     ],
+     [
+      "Для регистрации нужен паспорт.",
+      "Kayıt için pasaport gerekli.",
+      "“Для” + tamlayan = için: для регистрации.",
+      "Dlya registratsii nuzhen pasport."
+     ]
+    ],
+    [
+     [
+      "Какой здесь пароль от вайфая?",
+      "Buranın Wi-Fi şifresi nedir?",
+      "“Пароль от” = ...in şifresi.",
+      "Kakoy zdes' parol' ot vayfaya?"
+     ],
+     [
+      "Не могу подключиться к сети.",
+      "Ağa bağlanamıyorum.",
+      "“Не могу” = yapamıyorum; “к” + yönelme hâli.",
+      "Ne mogu podklyuchit'sya k seti."
+     ],
+     [
+      "Можно позвонить с вашего телефона?",
+      "Telefonunuzdan arayabilir miyim?",
+      "“Позвонить” = aramak; “с” + tamlayan = ...den.",
+      "Mozhno pozvonit' s vashevo telefona?"
+     ],
+     [
+      "Алло, вас плохо слышно.",
+      "Alo, sizi kötü duyuyorum.",
+      "“Слышно” = duyuluyor; kopuk hatlarda söylenir.",
+      "Allo, vas plokho slyshno."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Gezilecek yerler",
+   "lessons": [
+    [
+     [
+      "Что здесь стоит посмотреть?",
+      "Burada neler görmeye değer?",
+      "“Стоит посмотреть” = görmeye değer; “что” shto okunur.",
+      "Shto zdes' stoit posmotret'?"
+     ],
+     [
+      "Где купить билеты в музей?",
+      "Müze biletlerini nereden alabilirim?",
+      "“Билеты” çoğul; “в” + yönelme: в музей.",
+      "Gde kupit' bilety v muzey?"
+     ],
+     [
+      "Сколько стоит входной билет?",
+      "Giriş bileti ne kadar?",
+      "“Входной” = giriş (bileti).",
+      "Skol'ko stoit vkhodnoy bilet?"
+     ],
+     [
+      "Во сколько музей открывается?",
+      "Müze saat kaçta açılıyor?",
+      "“Открывается” = açılıyor; ется = yetsya okunur.",
+      "Vo skol'ko muzey otkryvayetsya?"
+     ]
+    ],
+    [
+     [
+      "Можно здесь фотографировать?",
+      "Burada fotoğraf çekmek serbest mi?",
+      "“Можно” + mastar; yasak sorusunda da kullanılır.",
+      "Mozhno zdes' fotografirovat'?"
+     ],
+     [
+      "Сфотографируйте нас, пожалуйста.",
+      "Bizim fotoğrafımızı çeker misiniz lütfen?",
+      "“Нас” = bizi (nesne hâli).",
+      "Sfotografiruyte nas, pozhaluysta."
+     ],
+     [
+      "Есть ли экскурсия на английском языке?",
+      "İngilizce rehberli tur var mı?",
+      "“на английском” = İngilizce (yerlik hâl).",
+      "Yest' li ekskursiya na angliyskom yazyke?"
+     ],
+     [
+      "Это очень красивое место!",
+      "Burası çok güzel bir yer!",
+      "“Красивое” nötr; “место” ile uyumludur.",
+      "Eto ochen' krasivoye mesto!"
+     ]
+    ]
+   ]
+  }
+ ]
+}

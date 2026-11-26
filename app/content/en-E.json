@@ -1,0 +1,812 @@
+{
+ "A1": [
+  {
+   "title": "Ev ve odalar",
+   "lessons": [
+    [
+     [
+      "I live in a small flat.",
+      "Küçük bir dairede yaşıyorum.",
+      "flat İngiltere'de, apartment ABD'de kullanılır; tekil isimden önce a gelir.",
+      ""
+     ],
+     [
+      "There is a table in the kitchen.",
+      "Mutfakta bir masa var.",
+      "There is 'var' demektir ve tekil isimlerle kullanılır.",
+      ""
+     ],
+     [
+      "There are two beds in my room.",
+      "Odamda iki yatak var.",
+      "Çoğul isimlerle there are denir; bed çoğulda beds olur.",
+      ""
+     ],
+     [
+      "The bathroom is next to the bedroom.",
+      "Banyo yatak odasının yanında.",
+      "next to 'yanında' demektir; yer bildirirken is ile birlikte kullanılır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Is there a TV in the living room?",
+      "Oturma odasında televizyon var mı?",
+      "Soruda is başa geçer: Is there...? biçiminde sorulur.",
+      ""
+     ],
+     [
+      "No, there isn't.",
+      "Hayır, yok.",
+      "Kısa cevapta there tekrar edilir; isn't, is not'ın kısaltmasıdır.",
+      ""
+     ],
+     [
+      "My favourite room is the kitchen.",
+      "En sevdiğim oda mutfak.",
+      "favourite İngiliz yazımıdır; Amerikan yazımı favorite şeklindedir.",
+      ""
+     ],
+     [
+      "The keys are on the sofa.",
+      "Anahtarlar koltuğun üzerinde.",
+      "Keys çoğul olduğu için is değil are kullanılır; on 'üzerinde' demektir.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Saat ve günler",
+   "lessons": [
+    [
+     [
+      "What time is it?",
+      "Saat kaç?",
+      "Saati sorarken özne olarak it kullanılır: What time is it?",
+      ""
+     ],
+     [
+      "It's half past seven.",
+      "Saat yedi buçuk.",
+      "half past 'buçuk' demektir; half past seven 7:30'dur.",
+      ""
+     ],
+     [
+      "The lesson starts at nine o'clock.",
+      "Ders saat dokuzda başlıyor.",
+      "Saatlerle at kullanılır; o'clock yalnızca tam saatlerde söylenir.",
+      ""
+     ],
+     [
+      "I work from Monday to Friday.",
+      "Pazartesiden cumaya kadar çalışıyorum.",
+      "from ... to ... 'den ... e kadar' demektir; gün adları büyük harfle başlar.",
+      ""
+     ]
+    ],
+    [
+     [
+      "What day is it today?",
+      "Bugün günlerden ne?",
+      "Gün sorulurken What day...? denir; tarih için What's the date? kullanılır.",
+      ""
+     ],
+     [
+      "Today is Saturday, so I'm at home.",
+      "Bugün cumartesi, o yüzden evdeyim.",
+      "so 'o yüzden' anlamında sonuç bildirir ve virgülden sonra gelir.",
+      ""
+     ],
+     [
+      "My birthday is on the tenth of May.",
+      "Doğum günüm on Mayıs.",
+      "Tarihlerle on kullanılır ve gün sıra sayısıyla söylenir: the tenth.",
+      ""
+     ],
+     [
+      "See you on Sunday at five.",
+      "Pazar günü saat beşte görüşürüz.",
+      "Günle on, saatle at kullanılır; See you... veda ederken yaygın bir kalıptır.",
+      ""
+     ]
+    ]
+   ]
+  }
+ ],
+ "A2": [
+  {
+   "title": "Hobiler ve spor",
+   "lessons": [
+    [
+     [
+      "I love playing football with my friends on weekends.",
+      "Hafta sonları arkadaşlarımla futbol oynamayı seviyorum.",
+      "love fiilinden sonra -ing gelir; takım ve top oyunlarında play kullanılır.",
+      ""
+     ],
+     [
+      "She goes swimming every Tuesday evening.",
+      "O her salı akşamı yüzmeye gidiyor.",
+      "Spor etkinliklerinde go + -ing kalıbı kullanılır: go swimming, go running.",
+      ""
+     ],
+     [
+      "I'm not very good at drawing, but I enjoy it.",
+      "Çizimde pek iyi değilim ama zevk alıyorum.",
+      "good at edatından sonra fiil -ing alır; enjoy fiilinin nesnesi de gerekir (it).",
+      ""
+     ],
+     [
+      "How often do you go to the gym?",
+      "Ne sıklıkla spor salonuna gidersin?",
+      "How often sıklığı sorar; cevap twice a week gibi olur.",
+      ""
+     ]
+    ],
+    [
+     [
+      "We usually play cards when it rains.",
+      "Yağmur yağınca genelde kâğıt oynarız.",
+      "usually gibi sıklık zarfları ana fiilden önce gelir.",
+      ""
+     ],
+     [
+      "Would you like to join our running club?",
+      "Koşu kulübümüze katılmak ister misin?",
+      "Would you like to + fiil nazik bir davettir; join edatsız kullanılır.",
+      ""
+     ],
+     [
+      "He started learning the guitar last year.",
+      "Geçen yıl gitar öğrenmeye başladı.",
+      "last year geçmiş zaman gerektirir; enstrümanlarda the kullanılır: the guitar.",
+      ""
+     ],
+     [
+      "I prefer reading to watching TV.",
+      "Okumayı televizyon izlemeye tercih ederim.",
+      "prefer A to B kalıbında her iki taraf da -ing alabilir.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Telefon ve randevular",
+   "lessons": [
+    [
+     [
+      "Hello, could I speak to Mr Brown, please?",
+      "Merhaba, Bay Brown ile görüşebilir miyim lütfen?",
+      "Could I speak to...? telefonda kişiyi istemenin nazik yoludur.",
+      ""
+     ],
+     [
+      "I'm afraid he isn't in the office today.",
+      "Maalesef bugün ofiste değil.",
+      "I'm afraid burada 'korkuyorum' değil, kötü haberi yumuşatan 'maalesef' demektir.",
+      ""
+     ],
+     [
+      "Can I take a message?",
+      "Mesaj alabilir miyim?",
+      "take a message 'mesaj almak' demektir; telefonda sık kullanılır.",
+      ""
+     ],
+     [
+      "Please tell her that I called.",
+      "Lütfen ona aradığımı söyleyin.",
+      "tell'den sonra kişi gelir: tell her that...; say ise kişi almaz.",
+      ""
+     ]
+    ],
+    [
+     [
+      "I'd like to make an appointment with the dentist.",
+      "Diş hekimine randevu almak istiyorum.",
+      "Randevu için take değil make an appointment denir; I'd like to nazik isteği bildirir.",
+      ""
+     ],
+     [
+      "Is Thursday at three o'clock OK for you?",
+      "Perşembe saat üçte sana uygun mu?",
+      "OK for you 'sana uygun' demektir; gün ve saat ayrı edatlarla verilir.",
+      ""
+     ],
+     [
+      "Sorry, I can't hear you. The line is very bad.",
+      "Üzgünüm, sizi duyamıyorum. Hat çok kötü.",
+      "Telefon hattı için line kullanılır; can't hear 'duyamıyorum' demektir.",
+      ""
+     ],
+     [
+      "I'll call you back in ten minutes.",
+      "On dakika sonra seni geri arayacağım.",
+      "in + süre 'şu kadar sonra' demektir; call back 'geri aramak' anlamındadır.",
+      ""
+     ]
+    ]
+   ]
+  }
+ ],
+ "B1": [
+  {
+   "title": "Para ve bütçe",
+   "lessons": [
+    [
+     [
+      "I try to save at least twenty percent of my salary every month.",
+      "Her ay maaşımın en az yüzde yirmisini biriktirmeye çalışıyorum.",
+      "try to + fiil çabalamak, try + -ing ise denemek anlamına gelir.",
+      ""
+     ],
+     [
+      "If I had more money, I would travel around the world.",
+      "Daha fazla param olsa dünyayı gezerdim.",
+      "If + geçmiş zaman, would + fiil: şimdiki hayalî durumları anlatır.",
+      ""
+     ],
+     [
+      "I spent far too much on clothes last month.",
+      "Geçen ay kıyafetlere gereğinden çok fazla para harcadım.",
+      "far too much 'aşırı derecede çok' demektir; far, too'yu güçlendirir.",
+      ""
+     ],
+     [
+      "Could you lend me some money until Friday?",
+      "Cuma gününe kadar bana biraz borç verir misin?",
+      "lend borç vermek, borrow borç almaktır; sık karıştırılırlar.",
+      ""
+     ]
+    ],
+    [
+     [
+      "She is saving up for a new laptop.",
+      "Yeni bir dizüstü bilgisayar için para biriktiriyor.",
+      "save up for 'bir şey için biriktirmek' anlamında bir phrasal verb'dür.",
+      ""
+     ],
+     [
+      "The rent has gone up again, so we need a cheaper flat.",
+      "Kira yine arttı, bu yüzden daha ucuz bir daireye ihtiyacımız var.",
+      "go up 'artmak' demektir; has gone up sonucu şimdiyle ilişkilendirir.",
+      ""
+     ],
+     [
+      "I rarely carry cash; I usually pay by card.",
+      "Nadiren nakit taşırım; genelde kartla öderim.",
+      "pay by card'da by ile ödeme aracı a veya the olmadan kullanılır; rarely zaten olumsuz anlamlıdır.",
+      ""
+     ],
+     [
+      "It's worth paying a little more for a product that lasts.",
+      "Uzun ömürlü bir ürün için biraz daha fazla ödemeye değer.",
+      "worth'ten sonra fiil -ing alır; last burada 'dayanmak' anlamındadır.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Şikâyet ve müşteri hizmetleri",
+   "lessons": [
+    [
+     [
+      "I'd like to complain about the service we received last night.",
+      "Dün gece aldığımız hizmet hakkında şikâyet etmek istiyorum.",
+      "complain about 'hakkında şikâyet etmek' demektir; edat about'tur.",
+      ""
+     ],
+     [
+      "The jacket I bought here yesterday has a hole in it.",
+      "Dün buradan aldığım ceketin bir yerinde delik var.",
+      "jacket'ten sonra that/which düşebilir: the jacket (that) I bought.",
+      ""
+     ],
+     [
+      "Would it be possible to get a refund?",
+      "Paramı geri alabilmem mümkün mü?",
+      "Would it be possible to...? çok kibar bir istek kalıbıdır; refund para iadesidir.",
+      ""
+     ],
+     [
+      "I've been waiting for over an hour and nobody has helped me.",
+      "Bir saatten fazladır bekliyorum ve kimse bana yardım etmedi.",
+      "for + süre ile present perfect continuous kullanılır; nobody zaten olumsuz olduğu için fiil olumlu kalır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "I'm sorry for the inconvenience; we'll fix it immediately.",
+      "Verdiğimiz rahatsızlık için özür dileriz; hemen düzelteceğiz.",
+      "sorry for + isim resmî özür kalıbıdır; inconvenience 'zahmet, rahatsızlık' demektir.",
+      ""
+     ],
+     [
+      "If the problem isn't solved by tomorrow, I'll contact your manager.",
+      "Sorun yarına kadar çözülmezse yöneticinizle iletişime geçeceğim.",
+      "If cümlesinde gelecek için şimdiki zaman, ana cümlede will kullanılır.",
+      ""
+     ],
+     [
+      "The package arrived damaged, and one item was missing.",
+      "Paket hasarlı geldi ve bir ürün eksikti.",
+      "arrive'dan sonra durumu bildiren sıfat doğrudan gelir: arrived damaged.",
+      ""
+     ],
+     [
+      "Thank you for your patience; I really appreciate it.",
+      "Sabrınız için teşekkürler; gerçekten minnettarım.",
+      "appreciate nesne ister, bu yüzden it unutulmaz; 'takdir etmek' anlamındadır.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Hedefler ve hayaller",
+   "lessons": [
+    [
+     [
+      "One day I hope to open my own bakery.",
+      "Bir gün kendi fırınımı açmayı umuyorum.",
+      "hope'tan sonra to + fiil gelir; hope -ing denmez.",
+      ""
+     ],
+     [
+      "By the time I'm thirty, I want to have bought a house.",
+      "Otuz yaşına geldiğimde bir ev almış olmak istiyorum.",
+      "want to have + V3 gelecekte tamamlanmış olmayı anlatır; by the time 'e geldiğimde' demektir.",
+      ""
+     ],
+     [
+      "I'm planning to take a course in graphic design next year.",
+      "Gelecek yıl grafik tasarım kursuna katılmayı planlıyorum.",
+      "plan to + fiil; take a course 'kursa katılmak' anlamındadır.",
+      ""
+     ],
+     [
+      "She's determined to pass the exam, whatever it takes.",
+      "Ne gerekirse gereksin sınavı geçmeye kararlı.",
+      "be determined to 'kararlı olmak' demektir; whatever it takes 'ne gerekirse'.",
+      ""
+     ]
+    ],
+    [
+     [
+      "I'll probably move abroad if I find a good job.",
+      "İyi bir iş bulursam muhtemelen yurt dışına taşınırım.",
+      "probably will'den sonra gelir, olumsuzda ise önce: I probably won't.",
+      ""
+     ],
+     [
+      "My goal is to be fluent in English within two years.",
+      "Hedefim iki yıl içinde İngilizceyi akıcı konuşmak.",
+      "within two years 'en geç iki yıl içinde' demektir; fluent in bir dil için kullanılır.",
+      ""
+     ],
+     [
+      "It would be great to live by the sea one day.",
+      "Bir gün denizin kenarında yaşamak harika olurdu.",
+      "would hayalî bir durumu anlatır; by the sea 'deniz kıyısında' demektir.",
+      ""
+     ],
+     [
+      "Setting small goals makes big dreams feel less scary.",
+      "Küçük hedefler koymak büyük hayalleri daha az korkutucu hissettirir.",
+      "Fiil ismi (Setting) özne olabilir; make + nesne + yalın fiil: makes dreams feel.",
+      ""
+     ]
+    ]
+   ]
+  }
+ ],
+ "B2": [
+  {
+   "title": "Yapay zekâ ve gelecek",
+   "lessons": [
+    [
+     [
+      "Many experts warn that automation could make some jobs obsolete within a decade.",
+      "Birçok uzman, otomasyonun bazı meslekleri on yıl içinde modası geçmiş hâle getirebileceği konusunda uyarıyor.",
+      "make + nesne + sıfat: make jobs obsolete; obsolete 'miyadını doldurmuş' demektir.",
+      ""
+     ],
+     [
+      "Whether machines can truly be creative remains a matter of debate.",
+      "Makinelerin gerçekten yaratıcı olup olamayacağı tartışma konusu olmaya devam ediyor.",
+      "Whether ile başlayan cümlecik özne olabilir; 'olup olmadığı' anlamı verir.",
+      ""
+     ],
+     [
+      "The software was trained on millions of images without the artists' consent.",
+      "Yazılım, sanatçıların izni olmadan milyonlarca görsel üzerinde eğitildi.",
+      "was trained edilgendir; without + isim 'olmadan' anlamındadır.",
+      ""
+     ],
+     [
+      "Not only does it save time, but it also reduces human error.",
+      "Yalnızca zaman kazandırmıyor, insan hatasını da azaltıyor.",
+      "Not only başa gelince özne-yardımcı fiil sırası ters döner: does it save.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Had the system been tested properly, the accident might never have happened.",
+      "Sistem düzgünce test edilmiş olsaydı kaza hiç yaşanmayabilirdi.",
+      "If atılıp Had başa alınır; üçüncü tip koşulun resmî ve yazı dilindeki biçimidir.",
+      ""
+     ],
+     [
+      "Critics argue that algorithms tend to reproduce the biases in their data.",
+      "Eleştirmenler algoritmaların verilerindeki önyargıları yeniden üretme eğiliminde olduğunu savunuyor.",
+      "tend to + fiil 'eğiliminde olmak' demektir; argue that görüş savunmaya yarar.",
+      ""
+     ],
+     [
+      "It is essential that companies be transparent about how their models work.",
+      "Şirketlerin modellerinin nasıl çalıştığı konusunda şeffaf olması şarttır.",
+      "essential that'ten sonra yalın fiil gelir (be); are değil, subjunctive kullanılır.",
+      ""
+     ],
+     [
+      "I'm not convinced that we should hand such decisions over to a computer.",
+      "Bu tür kararları bir bilgisayara bırakmamız gerektiğine ikna olmuş değilim.",
+      "hand over 'devretmek' demektir; be convinced that 'ikna olmuş olmak'.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Kültürel farklılıklar",
+   "lessons": [
+    [
+     [
+      "It took me a while to get used to the local customs.",
+      "Yerel âdetlere alışmam biraz zaman aldı.",
+      "get used to + isim/-ing 'alışmak' demektir; used to + fiil ise 'eskiden' anlamındadır.",
+      ""
+     ],
+     [
+      "In some cultures, it is considered rude to refuse a second helping.",
+      "Bazı kültürlerde ikinci porsiyonu geri çevirmek kaba sayılır.",
+      "It is considered + sıfat + to ... genel kanıyı bildiren resmî bir kalıptır.",
+      ""
+     ],
+     [
+      "What strikes visitors most is how punctual everyone is.",
+      "Ziyaretçileri en çok etkileyen şey herkesin ne kadar dakik olduğu.",
+      "What ... is ... yapısı bir şeyi vurgular; strike burada 'dikkat çekmek, etkilemek' demektir.",
+      ""
+     ],
+     [
+      "She felt like an outsider until she learned the language.",
+      "Dili öğrenene kadar kendini yabancı hissetti.",
+      "until + geçmiş zaman 'e kadar' demektir; feel like 'gibi hissetmek'.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Humour often doesn't translate well from one language to another.",
+      "Mizah çoğu zaman bir dilden diğerine iyi aktarılamaz.",
+      "translate burada nesnesiz kullanılır ve 'çevirisi tutmak' anlamına gelir.",
+      ""
+     ],
+     [
+      "Greeting someone with a kiss on the cheek is quite normal in southern Europe.",
+      "Güney Avrupa'da birini yanağından öperek selamlamak oldukça normaldir.",
+      "Greeting gibi fiil ismi özne olabilir; kiss on the cheek'te edat on'dur.",
+      ""
+     ],
+     [
+      "Although we spoke the same language, we often misunderstood each other.",
+      "Aynı dili konuşsak da birbirimizi sık sık yanlış anlıyorduk.",
+      "Although ile kurulan cümlede ana cümleye ayrıca but eklenmez.",
+      ""
+     ],
+     [
+      "Living abroad has made me far more open-minded than I used to be.",
+      "Yurt dışında yaşamak beni eskisinden çok daha açık fikirli yaptı.",
+      "far, more'u güçlendirir; than I used to be 'eskiden olduğumdan' demektir.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Ekonomi ve tüketim",
+   "lessons": [
+    [
+     [
+      "Prices have risen sharply since the beginning of the year.",
+      "Fiyatlar yılbaşından beri keskin biçimde yükseldi.",
+      "since + başlangıç noktası present perfect ile kullanılır; rise nesne almaz.",
+      ""
+     ],
+     [
+      "Consumers are increasingly turning to second-hand goods to cut costs.",
+      "Tüketiciler maliyetleri düşürmek için giderek daha çok ikinci el ürünlere yöneliyor.",
+      "turn to 'yönelmek' demektir; to cut costs amaç bildirir.",
+      ""
+     ],
+     [
+      "The government is under pressure to bring inflation under control.",
+      "Hükümet enflasyonu kontrol altına almak için baskı altında.",
+      "under pressure to + fiil; bring ... under control 'kontrol altına almak'.",
+      ""
+     ],
+     [
+      "Were it not for tourism, the local economy would collapse.",
+      "Turizm olmasa yerel ekonomi çökerdi.",
+      "Were it not for 'olmasaydı/olmasa' demektir; resmî ve yazılı bir kalıptır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Many people buy things they don't need simply because they are on sale.",
+      "Birçok insan, sadece indirimde oldukları için ihtiyaç duymadıkları şeyleri satın alıyor.",
+      "on sale ABD'de 'indirimde' demektir; İngiltere'de bunun için genelde in the sale denir.",
+      ""
+     ],
+     [
+      "Small businesses struggle to compete with large online retailers.",
+      "Küçük işletmeler büyük çevrim içi perakendecilerle rekabet etmekte zorlanıyor.",
+      "struggle to + fiil 'zorlanmak'; compete with 'ile rekabet etmek'.",
+      ""
+     ],
+     [
+      "The company went bankrupt after its debts piled up.",
+      "Şirket borçları birikince iflas etti.",
+      "go + sıfat durum değişimini anlatır: go bankrupt; pile up 'birikmek'.",
+      ""
+     ],
+     [
+      "The economy is expected to grow by two percent next year.",
+      "Ekonominin gelecek yıl yüzde iki büyümesi bekleniyor.",
+      "is expected to + fiil beklentiyi edilgen bildirir; grow by oranı gösterir.",
+      ""
+     ]
+    ]
+   ]
+  }
+ ],
+ "C1": [
+  {
+   "title": "Temkinli ve yumuşatılmış dil",
+   "lessons": [
+    [
+     [
+      "It would seem that the figures have been somewhat overstated.",
+      "Rakamlar bir ölçüde abartılmış gibi görünüyor.",
+      "It would seem ve somewhat iddiayı yumuşatan temkinli dil (hedging) örnekleridir.",
+      ""
+     ],
+     [
+      "This is, to some extent, a matter of personal preference.",
+      "Bu, bir dereceye kadar kişisel tercih meselesi.",
+      "to some extent araya girerek iddianın kapsamını daraltır; virgüllerle ayrılır.",
+      ""
+     ],
+     [
+      "I may be wrong, but I suspect the delay was deliberate.",
+      "Yanılıyor olabilirim ama gecikmenin kasıtlı olduğundan şüpheleniyorum.",
+      "I may be wrong, but itirazdan önce nezaket katar; suspect 'sanmak, şüphelenmek' demektir.",
+      ""
+     ],
+     [
+      "The evidence points to, rather than proves, a link between the two.",
+      "Kanıtlar, ikisi arasındaki bağı kanıtlamaktan çok ona işaret ediyor.",
+      "point to ile prove arasındaki farka dayanır; rather than karşıtlık kurar.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Tentatively, I'd suggest we postpone the launch.",
+      "Temkinli bir öneri olarak lansmanı ertelememizi önerirdim.",
+      "Tentatively cümle başında kesin olmayan bir öneriyi işaretler; I'd suggest sertliği azaltır.",
+      ""
+     ],
+     [
+      "Few, if any, of the participants noticed the change.",
+      "Katılımcıların çok azı, hatta hiçbiri, değişikliği fark etmedi.",
+      "few, if any 'varsa bile çok az' anlamına gelir; sayıyı sıfıra yaklaştırır.",
+      ""
+     ],
+     [
+      "That is not to say the plan is without merit.",
+      "Bu, planın hiçbir değeri olmadığı anlamına gelmez.",
+      "That is not to say ... önceki cümlenin yanlış anlaşılmasını önleyen bir kalıptır.",
+      ""
+     ],
+     [
+      "By and large, the results tend to bear out the original hypothesis.",
+      "Genel olarak sonuçlar özgün hipotezi doğrular nitelikte.",
+      "bear out 'doğrulamak', by and large 'genel olarak' demektir.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Psikoloji ve davranış",
+   "lessons": [
+    [
+     [
+      "Procrastination is rarely about laziness; it is more often a way of avoiding discomfort.",
+      "Erteleme alışkanlığı nadiren tembellikle ilgilidir; çoğunlukla rahatsızlıktan kaçmanın bir yoludur.",
+      "Noktalı virgül birbiriyle bağlantılı iki bağımsız cümleyi birleştirir; a way of + -ing kullanılır.",
+      ""
+     ],
+     [
+      "Once a habit has taken root, it is remarkably hard to dislodge.",
+      "Bir alışkanlık kök saldı mı onu yerinden oynatmak çok zordur.",
+      "Once + present perfect 'bir kez ...dı mı' anlamındadır; take root mecazi olarak 'yerleşmek'.",
+      ""
+     ],
+     [
+      "People tend to overestimate how closely others are scrutinising them.",
+      "İnsanlar başkalarının kendilerini ne kadar yakından incelediğini abartma eğilimindedir.",
+      "Dolaylı soruda düz cümle sırası kullanılır: how closely others are; scrutinise 'dikkatle incelemek'.",
+      ""
+     ],
+     [
+      "Having been rejected once, he became wary of putting himself forward again.",
+      "Bir kez reddedildikten sonra yeniden öne çıkmaktan çekinir oldu.",
+      "Having been + V3 önceki edilgen olayı gösterir; wary of + -ing 'çekinmek'.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Her composure under pressure belied the anxiety she felt inside.",
+      "Baskı altındaki soğukkanlılığı içindeki kaygının tam tersini gösteriyordu.",
+      "belie, görünüşün gerçeği yansıtmadığını anlatan resmî bir fiildir; composure 'soğukkanlılık'.",
+      ""
+     ],
+     [
+      "The more we dwell on a mistake, the harder it becomes to move on.",
+      "Bir hatanın üzerinde ne kadar çok durursak, devam etmek o kadar zorlaşır.",
+      "The more ..., the harder ... orantılı artışı anlatır; dwell on 'üzerinde durmak'.",
+      ""
+     ],
+     [
+      "Empathy is not so much a feeling as a skill that can be trained.",
+      "Empati bir duygudan çok, geliştirilebilen bir beceridir.",
+      "not so much A as B 'A'dan çok B' demektir.",
+      ""
+     ],
+     [
+      "He was prone to bouts of self-doubt, however accomplished he appeared.",
+      "Ne kadar başarılı görünürse görünsün, ara ara kendinden şüphe etmeye yatkındı.",
+      "however + sıfat + özne + fiil 'ne kadar ... olursa olsun' demektir; prone to 'yatkın'.",
+      ""
+     ]
+    ]
+   ]
+  }
+ ],
+ "C2": [
+  {
+   "title": "Retorik araçlar",
+   "lessons": [
+    [
+     [
+      "He promised much, delivered little, and apologised for nothing.",
+      "Çok söz verdi, az iş yaptı ve hiçbir şey için özür dilemedi.",
+      "Üç öğeli sayım (tricolon) ritim yaratır; son öğe genelde en sert olandır.",
+      ""
+     ],
+     [
+      "To err is human; to blame others is political.",
+      "Hata yapmak insanidir; başkasını suçlamak siyasidir.",
+      "Pope'un 'To err is human' sözünü andıran paralel yapı ve karşıtlık (antitez) kullanılmıştır.",
+      ""
+     ],
+     [
+      "Surely no one here would argue that we should do nothing?",
+      "Burada hiç kimse hiçbir şey yapmamamız gerektiğini savunmaz, değil mi?",
+      "Surely ile başlayan soru retoriktir; cevap olarak zaten 'hayır' beklenir.",
+      ""
+     ],
+     [
+      "I will not rest, I will not yield, and I will not be silenced.",
+      "Dinlenmeyeceğim, pes etmeyeceğim, susturulamayacağım.",
+      "Aynı yapının başta tekrarı (anafora) kararlılığı vurgular.",
+      ""
+     ]
+    ],
+    [
+     [
+      "With all due respect, that argument collapses under its own weight.",
+      "Tüm saygımla, bu argüman kendi ağırlığı altında çöküyor.",
+      "With all due respect çoğu zaman sert bir itirazın habercisidir; collapse under its own weight mecazdır.",
+      ""
+     ],
+     [
+      "If this is progress, then I fear we have mistaken motion for direction.",
+      "Bu ilerlemeyse, hareketle yönü karıştırmışız demektir.",
+      "mistake A for B 'A'yı B sanmak' demektir; alaycı bir If ... then yapısı kullanılmıştır.",
+      ""
+     ],
+     [
+      "One might be forgiven for thinking the report was written to confirm its conclusions.",
+      "Raporun, sonuçlarını doğrulamak için yazıldığını düşünen birini kimse suçlayamaz.",
+      "be forgiven for -ing 'öyle düşünmek şaşırtıcı değil' demenin iğneleyici bir yoludur.",
+      ""
+     ],
+     [
+      "Let us be clear: this is not a setback; it is a reckoning.",
+      "Açık olalım: bu bir gerileme değil, bir hesaplaşma.",
+      "not A; it is B düzeltici karşıtlık kurar; Let us be clear dikkat çeker.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "İroni ve ima",
+   "lessons": [
+    [
+     [
+      "Well, that went swimmingly.",
+      "Eh, pek güzel gitti doğrusu.",
+      "Kötü bir sonuçtan sonra söylenirse swimmingly ('sorunsuzca') alaycı olur; ironiyi ton belirler.",
+      ""
+     ],
+     [
+      "She was, shall we say, economical with the truth.",
+      "O, tabiri caizse, gerçeği idareli kullanıyordu.",
+      "economical with the truth 'yalan söylemek'in ironik ve kibar karşılığıdır.",
+      ""
+     ],
+     [
+      "That was no small achievement for a first-time director.",
+      "İlk kez yönetmenlik yapan biri için bu hiç de küçük bir başarı değildi.",
+      "no small gibi olumsuzla olumluyu vurgulamaya litotes denir.",
+      ""
+     ],
+     [
+      "Her praise was so faint that it read as criticism.",
+      "Övgüsü o kadar cılızdı ki eleştiri gibi okunuyordu.",
+      "faint praise, damn with faint praise ('cılız övgüyle yermek') kalıbını çağrıştırır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "How refreshing to hear a politician admit a mistake; I almost fainted.",
+      "Bir politikacının hata kabul ettiğini duymak ne ferahlatıcı; neredeyse bayılacaktım.",
+      "Abartılı övgüyle yapılan alay, beklenti ile gerçek arasındaki uçurumdan doğar.",
+      ""
+     ],
+     [
+      "I'm sure it was merely an oversight that my name was left off the list.",
+      "Adımın listeye alınmaması herhalde sadece bir gözden kaçmaydı.",
+      "I'm sure ... merely, söylenenin aksine inanılmadığını ima eder; leave off 'dışarıda bırakmak'.",
+      ""
+     ],
+     [
+      "To say the meeting was productive would be a generous exaggeration.",
+      "Toplantının verimli geçtiğini söylemek cömert bir abartı olurdu.",
+      "To say ... would be ... kalıbı eleştiriyi kibar ama sert biçimde dile getirir.",
+      ""
+     ],
+     [
+      "The silence that followed said more than any reply could have.",
+      "Ardından gelen sessizlik her cevaptan daha fazlasını söyledi.",
+      "could have + V3 geçmişteki olasılığı anlatır; sessizliğin 'söylemesi' kişileştirmedir.",
+      ""
+     ]
+    ]
+   ]
+  }
+ ]
+}

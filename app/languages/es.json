@@ -1,0 +1,48 @@
+{
+  "code": "es",
+  "name": "İspanyolca",
+  "nativeName": "Español",
+  "flag": "🇪🇸",
+  "short": "ES",
+  "tts": "es-ES",
+  "rtl": false,
+  "romanization": false,
+  "persona": {
+    "name": "Sofia",
+    "role": "İspanyolca koçun",
+    "hello": "Cümle: ¡Hola! Soy Sofia. ¿De qué te gustaría hablar hoy?\nTürkçesi: Selam! Ben Sofia. Bugün ne hakkında konuşmak istersin?",
+    "avatar": {
+      "hair": "#2C1B18",
+      "bg": "#FFE8D6",
+      "shirt": "#E63946"
+    }
+  },
+  "aliases": [
+    "ispanyolca",
+    "spanish",
+    "spanisch",
+    "espagnol",
+    "espanol",
+    "испанский",
+    "إسباني"
+  ],
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "contentFiles": [
+    "A1A2",
+    "B1B2",
+    "C1C2",
+    "G",
+    "P",
+    "R"
+  ],
+  "sampleLine": "¡Hola! Mucho gusto. ¿Cómo estás hoy?",
+  "introLine": "Hola, me llamo {name}."
+}
+

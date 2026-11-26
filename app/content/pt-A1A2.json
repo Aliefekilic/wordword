@@ -1,0 +1,690 @@
+{
+  "A1": [
+    {
+      "title": "Tanışma",
+      "lessons": [
+        [
+          [
+            "Olá, eu sou o Ali.",
+            "Merhaba, ben Ali.",
+            "Sou (ser fiili) 'ben ...-im' demektir; Portekizcede erkek isimlerinin önüne 'o' artikeli gelebilir.",
+            ""
+          ],
+          [
+            "Como você se chama?",
+            "Adın ne?",
+            "Chamar-se 'adlandırılmak' dönüşlü fiilidir; 'Como você se chama?' yaygın hitaptır.",
+            ""
+          ],
+          [
+            "Prazer em conhecê-lo, Ali.",
+            "Tanıştığımıza memnun oldum, Ali.",
+            "Prazer em conhecê-lo (erkek için) tanışmada kullanılan kibar ve nazik kalıptır.",
+            ""
+          ],
+          [
+            "O prazer é todo meu.",
+            "O zevk tamamen bana ait (ben de memnun oldum).",
+            "O prazer é meu 'ben de memnun oldum' karşılığıdır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "De onde você é?",
+            "Nerelisin?",
+            "De onde 'nereden' soru kalıbıdır; ser fiili ile memleket sorulur.",
+            ""
+          ],
+          [
+            "Eu sou da Turquia, e você?",
+            "Ben Türkiye'denim, ya sen?",
+            "'E você?' karşılıklı soru sorarken 'ya sen/siz?' demektir.",
+            ""
+          ],
+          [
+            "Quantos anos você tem?",
+            "Kaç yaşındasın?",
+            "Portekizcede yaş ter (sahip olmak) fiiliyle sorulur ve söylenir.",
+            ""
+          ],
+          [
+            "Eu tenho dezoito anos.",
+            "On sekiz yaşındayım.",
+            "Tenho 'sahibim' demektir; yaşta ser değil ter fiili kullanılır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Aile ve arkadaşlar",
+      "lessons": [
+        [
+          [
+            "Esta é a minha irmã.",
+            "Bu benim kız kardeşim.",
+            "Esta dişil işaret zamiridir; minha irmã 'kız kardeşim' tamlamasıdır.",
+            ""
+          ],
+          [
+            "O nome dela é Ayşe.",
+            "Onun adı Ayşe.",
+            "Dela (de + ela) dişil üçüncü şahıs için 'onun' tamlamasıdır.",
+            ""
+          ],
+          [
+            "Ela é estudante.",
+            "O bir öğrencidir.",
+            "Mesleklerde ve statülerde ser fiilinden sonra belgisiz tanımlık (uma) çoğunlukla gerekmez.",
+            ""
+          ],
+          [
+            "Ela tem uma família grande.",
+            "Onun büyük bir ailesi var.",
+            "Tem 'o sahiptir' demektir; grande sıfatı isimden sonra gelir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Ele é o meu melhor amigo.",
+            "O benim en iyi arkadaşımdır.",
+            "Melhor amigo 'en iyi arkadaş' tamlamasıdır.",
+            ""
+          ],
+          [
+            "Eles são os meus pais.",
+            "Onlar benim ebeveynlerimdir.",
+            "Pais 'anne-baba / ebeveyn' anlamına gelen eril çoğul sözcüktür.",
+            ""
+          ],
+          [
+            "Você tem irmãos?",
+            "Hiç kardeşin var mı?",
+            "Irmãos hem erkek kardeşleri hem genel 'kardeşler'i ifade eder.",
+            ""
+          ],
+          [
+            "Não, mas tenho duas irmãs.",
+            "Hayır, ama iki kız kardeşim var.",
+            "Mas 'ama/fakat' bağlacıdır; duas 'iki' sayısının dişilidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Kafede ve restoranda",
+      "lessons": [
+        [
+          [
+            "Olá, uma mesa para dois, por favor.",
+            "Merhaba, iki kişilik bir masa lütfen.",
+            "Para dois 'iki kişilik' demektir; por favor 'lütfen' anlamındadır.",
+            ""
+          ],
+          [
+            "Aqui está o cardápio.",
+            "İşte menü.",
+            "Aqui está 'işte burada' yer gösterme kalıbıdır; cardápio 'menü'dür.",
+            ""
+          ],
+          [
+            "Eu gostaria de um café, por favor.",
+            "Bir kahve rica ediyorum lütfen.",
+            "Gostaria de kibar istek bildiren 'isterdim / rica ediyorum' kalıbıdır.",
+            ""
+          ],
+          [
+            "Deseja um pouco de água?",
+            "Biraz su arzu eder misiniz?",
+            "Deseja 'arzu eder misiniz' kibar servis sorusudur.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Eu vou querer a canja de galinha.",
+            "Tavuk çorbası isteyeceğim / alacağım.",
+            "Vou querer sipariş verirken yaygın kibar bir gelecek zaman tercihidir.",
+            ""
+          ],
+          [
+            "Vem acompanhado de arroz?",
+            "Yanında pilavla mı geliyor?",
+            "Acompanhado de '... eşliğinde / ile' demektir.",
+            ""
+          ],
+          [
+            "A comida está uma delícia.",
+            "Yemek enfes / son derece lezzetli.",
+            "Estar uma delícia 'çok lezzetli olmak' deyimidir.",
+            ""
+          ],
+          [
+            "Pode nos trazer a conta, por favor?",
+            "Hesabı bize getirebilir misiniz lütfen?",
+            "A conta 'hesap' demektir; trazer 'getirmek' fiilidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Alışveriş",
+      "lessons": [
+        [
+          [
+            "Quanto custa esta camisa?",
+            "Bu gömlek ne kadar?",
+            "Quanto custa? bir şeyin fiyatını sormak için temel sorudur.",
+            ""
+          ],
+          [
+            "Custa vinte euros.",
+            "Yirmi avro.",
+            "Custar 'mal olmak / fiyatında olmak' fiilidir.",
+            ""
+          ],
+          [
+            "Você tem um tamanho menor?",
+            "Daha küçük bir bedeniniz var mı?",
+            "Tamanho 'beden/boyut', menor 'daha küçük' demektir.",
+            ""
+          ],
+          [
+            "Eu vou levar, obrigado.",
+            "Bunu alıyorum, teşekkürler.",
+            "Levar satın alırken 'almak/götürmek' anlamında kullanılır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Onde posso pagar?",
+            "Nerede ödeyebilirim?",
+            "Pagar 'ödemek' fiilidir; posso 'yapabilirim' modal fiilidir.",
+            ""
+          ],
+          [
+            "Vocês aceitam cartão de crédito?",
+            "Kredi kartı kabul ediyor musunuz?",
+            "Cartão de crédito 'kredi kartı'dır.",
+            ""
+          ],
+          [
+            "Receio que apenas em dinheiro vivo.",
+            "Korkarım yalnızca peşin nakit.",
+            "Dinheiro vivo 'nakit para' tamlamasıdır.",
+            ""
+          ],
+          [
+            "Pode me dar uma sacola, por favor?",
+            "Bana bir poşet verir misiniz lütfen?",
+            "Sacola 'alışveriş poşeti' anlamına gelir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Yol sorma",
+      "lessons": [
+        [
+          [
+            "Tem uma farmácia aqui perto?",
+            "Buralarda yakın bir eczane var mı?",
+            "Tem konuşma dilinde há (var) yerine sıkça kullanılır; aqui perto 'yakında'dır.",
+            ""
+          ],
+          [
+            "Sim, vá em frente e vire à esquerda.",
+            "Evet, düz gidin ve sola dönün.",
+            "Em frente 'düz', virar à esquerda 'sola dönmek'tir.",
+            ""
+          ],
+          [
+            "Pegue a segunda rua à direita.",
+            "Sağdaki ikinci caddeden girin.",
+            "Pegar 'almak / caddeden girmek' fiilidir.",
+            ""
+          ],
+          [
+            "A farmácia fica ao lado do banco.",
+            "Eczane bankanın yanında yer alır.",
+            "Ficar yer bildirimlerinde 'bulunmak/yer almak' anlamındadır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Com licença, onde fica a estação?",
+            "Affedersiniz, istasyon nerede?",
+            "Com licença 'affedersiniz / müsaadenizle' nezaket sözüdür.",
+            ""
+          ],
+          [
+            "É longe daqui?",
+            "Buradan uzak mı?",
+            "Longe de '...-den uzak' demektir.",
+            ""
+          ],
+          [
+            "Não, fica a cinco minutos a pé.",
+            "Hayır, yürüyerek beş dakika mesafededir.",
+            "A pé 'yürüyerek / yaya olarak' demektir.",
+            ""
+          ],
+          [
+            "Ótimo, muito obrigado pela ajuda.",
+            "Harika, yardım için çok teşekkür ederim.",
+            "Muito obrigado pela ayuda 'yardım için çok teşekkürler'dir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Günlük rutin",
+      "lessons": [
+        [
+          [
+            "Eu acordo às sete horas.",
+            "Saat yedide uyanırım.",
+            "Acordar 'uyanmak' fiilidir; às sete 'saat yedide' zaman bildirir.",
+            ""
+          ],
+          [
+            "Tomo o café da manhã em casa.",
+            "Evde kahvaltı yaparım.",
+            "Tomar o café da manhã 'kahvaltı yapmak' kalıbıdır.",
+            ""
+          ],
+          [
+            "Vou para a faculdade de ônibus.",
+            "Üniversiteye otobüsle giderim.",
+            "De ônibus 'otobüsle' ulaşım vasıtası bildirir.",
+            ""
+          ],
+          [
+            "Chego em casa às quatro da tarde.",
+            "Öğleden sonra saat dörtte eve gelirim.",
+            "Chegar em casa 'eve varmak/dönmek'tir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "A que horas você vai dormir?",
+            "Saat kaçta uyumaya gidersin?",
+            "Ir dormir 'uyumaya gitmek/yatmak'tır.",
+            ""
+          ],
+          [
+            "Geralmente vou para a cama às onze.",
+            "Genellikle saat on birde yatağa giderim.",
+            "Geralmente 'genellikle' zaman zarfıdır.",
+            ""
+          ],
+          [
+            "Nunca bebo café durante a noite.",
+            "Geceleyin asla kahve içmem.",
+            "Nunca 'asla/hiçbir zaman' olumsuzluk zarfıdır.",
+            ""
+          ],
+          [
+            "Nos fins de semana durmo até às nove.",
+            "Hafta sonları saat dokuza kadar uyurum.",
+            "Até '...-e kadar' sınır edatıdır.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ],
+  "A2": [
+    {
+      "title": "Seyahat ve ulaşım",
+      "lessons": [
+        [
+          [
+            "Queria uma passagem de ida e volta para Lisboa.",
+            "Lizbon'a gidiş-dönüş bir bilet rica ediyordum / istiyorum.",
+            "Passagem de ida e volta 'gidiş-dönüş bileti'dir.",
+            ""
+          ],
+          [
+            "A que horas parte o próximo comboio?",
+            "Bir sonraki tren saat kaçta kalkıyor?",
+            "Comboio (veya trem) 'tren', partir 'kalkmak'tır.",
+            ""
+          ],
+          [
+            "O comboio sai da plataforma quatro.",
+            "Tren dört numaralı perondan kalkıyor.",
+            "Plataforma 'tren peronu'dur.",
+            ""
+          ],
+          [
+            "Chegaremos ao aeroporto antes do meio-dia.",
+            "Öğleden önce havalimanına varmış olacağız.",
+            "Meio-dia 'öğle vakti' anlamına gelir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Desculpe, este lugar está ocupado?",
+            "Affedersiniz, bu yer dolu mu?",
+            "Lugar ocupado 'tutulmuş/dolu yer' demektir.",
+            ""
+          ],
+          [
+            "Perdi o autocarro, por isso fui a pé.",
+            "Otobüsü kaçırdım, bu yüzden yaya gittim.",
+            "Por isso 'bu yüzden / dolayısıyla' bağlacıdır.",
+            ""
+          ],
+          [
+            "O metro é bem mais rápido que o autocarro.",
+            "Metro otobüsten çok daha hızlıdır.",
+            "Bem mais rápido 'çok daha hızlı' pekiştirmesidir.",
+            ""
+          ],
+          [
+            "Prefiro viajar de avião porque poupa tempo.",
+            "Uçakla seyahat etmeyi tercih ederim çünkü zaman kazandırır.",
+            "Poupar tempo 'zaman tasarruf etmek'tir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Otelde",
+      "lessons": [
+        [
+          [
+            "Tenho uma reserva em nome de Ali.",
+            "Ali adına bir rezervasyonum var.",
+            "Em nome de '... adına' rezervasyon kalıbıdır.",
+            ""
+          ],
+          [
+            "Poderia ter um quarto com vista panorâmica?",
+            "Panoramik manzaralı bir oda alabilir miyim?",
+            "Quarto com vista 'manzaralı oda'dır.",
+            ""
+          ],
+          [
+            "O pequeno-almoço está incluído no preço.",
+            "Kahvaltı fiyata dâhildir.",
+            "Pequeno-almoço (veya café da manhã) 'kahvaltı'dır.",
+            ""
+          ],
+          [
+            "A que horas é o check-out amanhã?",
+            "Yarın odadan çıkış saat kaçta?",
+            "O check-out 'otelden ayrılış' terimidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "A internet sem fio do quarto não está a funcionar.",
+            "Odadaki kablosuz internet çalışmıyor.",
+            "Estar a funcionar (PT) / estar funcionando (BR) 'çalışıyor olmak'tır.",
+            ""
+          ],
+          [
+            "Poderia enviar alguém para consertar o problema?",
+            "Sorunu onarması için birini gönderebilir misiniz?",
+            "Consertar 'onarmak, tamir etmek' fiilidir.",
+            ""
+          ],
+          [
+            "O quarto estava barulhento demais ontem à noite.",
+            "Oda dün gece fazlasıyla gürültülüydü.",
+            "Barulhento 'gürültülü' sıfatıdır.",
+            ""
+          ],
+          [
+            "Gostaríamos de ficar mais uma noite adicional.",
+            "Ek olarak bir gece daha kalmak isteriz.",
+            "Mais uma noite 'bir gece daha' demektir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Sağlık ve doktor",
+      "lessons": [
+        [
+          [
+            "Não me sinto nada bem no dia de hoje.",
+            "Bugün kendimi hiç iyi hissetmiyorum.",
+            "Sentir-se bem/mal 'iyi/kötü hissetmek' dönüşlü fiilidir.",
+            ""
+          ],
+          [
+            "Estou com dor de cabeça forte e febre.",
+            "Şiddetli baş ağrım ve ateşim var.",
+            "Estar com dor de 'ağrısı olmak' kalıbıdır.",
+            ""
+          ],
+          [
+            "Desde quando você sente essas dores?",
+            "Bu ağrıları ne zamandan beri hissediyorsunuz?",
+            "Desde quando 'ne zamandan beri' soru kalıbıdır.",
+            ""
+          ],
+          [
+            "Começou há cerca de dois dias.",
+            "Yaklaşık iki gün önce başladı.",
+            "Há cerca de 'yaklaşık ... önce' zaman ifadesidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Você deve descansar bastante e beber água.",
+            "Bolca dinlenmeli ve su içmelisiniz.",
+            "Descansar 'dinlenmek' fiilidir.",
+            ""
+          ],
+          [
+            "Tome este remédio duas vezes ao dia.",
+            "Bu ilacı günde iki kez alınız.",
+            "Remédio 'ilaç', duas vezes ao dia 'günde iki kez'dir.",
+            ""
+          ],
+          [
+            "Sou alérgico a penicilina, tenha cautela.",
+            "Penisiline alerjim var, lütfen tedbirli olun.",
+            "Ter cautela 'tedbirli/dikkatli olmak'tır.",
+            ""
+          ],
+          [
+            "Se os sintomas piorarem, volte amanhã cedo.",
+            "Belirtiler kötüleşirse yarın erkenden tekrar gelin.",
+            "Piorar 'kötüleşmek' fiilidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Hava durumu ve mevsimler",
+      "lessons": [
+        [
+          [
+            "Hoje está frio e bastante nublado lá fora.",
+            "Bugün dışarısı soğuk ve oldukça bulutlu.",
+            "Nublado 'bulutlu', frio 'soğuk' hava durumu sıfatlarıdır.",
+            ""
+          ],
+          [
+            "Como costuma ser o tempo no inverno?",
+            "Kışın hava genellikle nasıl olur?",
+            "Costumar 'alışkanlığında olmak / genellikle olmak'tır.",
+            ""
+          ],
+          [
+            "Costuma nevar imenso durante o mês de janeiro.",
+            "Ocak ayı boyunca genellikle muazzam kar yağar.",
+            "Nevar 'kar yağmak' fiilidir.",
+            ""
+          ],
+          [
+            "Adoro a primavera porque as flores desabrocham.",
+            "İlkbaharı çok severim çünkü çiçekler tomurcuklanır / açar.",
+            "Desabrochar 'çiçek açmak'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Choveu torrencialmente o dia inteiro ontem.",
+            "Dün gün boyunca bardaktan boşanırcasına yağmur yağdı.",
+            "Chover 'yağmur yağmak' fiilidir.",
+            ""
+          ],
+          [
+            "A previsão indica dia ensolarado amanhã.",
+            "Hava tahmini yarın güneşli bir gün gösteriyor.",
+            "Ensolarado 'güneşli' sıfatıdır.",
+            ""
+          ],
+          [
+            "O verão por aqui é bem mais quente do que a primavera.",
+            "Burada yaz ilkbahardan çok daha sıcaktır.",
+            "Mais quente do que '...-den daha sıcak'tır.",
+            ""
+          ],
+          [
+            "Leve um guarda-chuva para não se molhar.",
+            "Islanmamak için yanına bir şemsiye al.",
+            "Guarda-chuva 'şemsiye' demektir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Geçmişte olanlar",
+      "lessons": [
+        [
+          [
+            "Fui à praia no último fim de semana.",
+            "Geçen hafta sonu sahile gittim.",
+            "Ir à praia 'sahile gitmek' yönelme tamlamasıdır.",
+            ""
+          ],
+          [
+            "Ficamos hospedados numa pousada acolhedora.",
+            "Sıcak/sevimli bir pansiyonda konakladık.",
+            "Hospedado 'konaklamış/misafir olmuş' sıfatıdır.",
+            ""
+          ],
+          [
+            "O tempo esteve maravilhoso, então nadamos bastante.",
+            "Hava harikaydı, bu yüzden bolca yüzdük.",
+            "Nadar 'yüzmek' fiilidir.",
+            ""
+          ],
+          [
+            "Você se divertiu por lá?",
+            "Orada eğlendin mi / iyi vakit geçirdin mi?",
+            "Divertir-se 'eğlenmek' dönüşlü fiilidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Não consegui dormir nada bem a noite passada.",
+            "Geçen gece hiç iyi uyumayı başaramadım.",
+            "Conseguir 'başarmak/yapabilmek' fiilidir.",
+            ""
+          ],
+          [
+            "Meu celular quebrou, logo não pude te telefonar.",
+            "Telefonum bozuldu, dolayısıyla sana telefon edemedim.",
+            "Quebrar 'kırılmak / bozulmak'tır.",
+            ""
+          ],
+          [
+            "Ela adquiriu uma bolsa nova, mas custou caro.",
+            "Yeni bir çanta edindi/satın aldı ama pahalıya mal oldu.",
+            "Custar caro 'pahalıya patlamak'tır.",
+            ""
+          ],
+          [
+            "O que você fez de bom após a aula?",
+            "Dersten sonra güzel ne yaptın?",
+            "O que você fez? 'Ne yaptın?' geçmiş zaman sorusudur.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Planlar ve davetler",
+      "lessons": [
+        [
+          [
+            "Você está livre no sábado à noite?",
+            "Cumartesi akşamı müsait misin / boş musun?",
+            "Estar livre 'müsait/boş olmak'tır.",
+            ""
+          ],
+          [
+            "Vou fazer uma comemoração simples em casa.",
+            "Evde sade bir kutlama yapacağım.",
+            "Fazer uma comemoração 'kutlama yapmak'tır.",
+            ""
+          ],
+          [
+            "Você gostaria de aparecer por lá?",
+            "Oraya uğramak ister miydin?",
+            "Aparecer por lá 'oraya uğramak / gelmek'tir.",
+            ""
+          ],
+          [
+            "Adoraria aceitar, mas já tenho compromisso marcado.",
+            "Kabul etmeye bayılırdım ama önceden kararlaştırılmış bir işim var.",
+            "Ter compromisso 'işi/bağlayıcı randevusu olmak'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Vou me encontrar com meus colegas às dezoito.",
+            "Saat on sekizde meslektaşlarımla/arkadaşlarımla buluşacağım.",
+            "Encontrar-se com 'biriyle buluşmak'tır.",
+            ""
+          ],
+          [
+            "Talvez assistamos a um filme interessante depois.",
+            "Belki sonrasında ilginç bir film izleriz.",
+            "Assistir a um filme 'film izlemek'tir.",
+            ""
+          ],
+          [
+            "Posso levar uns petiscos apetitosos se quiser.",
+            "İstersen iştah açıcı birkaç atıştırmalık getirebilirim.",
+            "Petiscos 'atıştırmalık mezeler'dir.",
+            ""
+          ],
+          [
+            "Combinamos de nos ver em frente ao cinema às sete.",
+            "Saat yedide sinemanın önünde görüşmek üzere sözleştik.",
+            "Combinar 'sözleşmek / kararlaştırmak'tır.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ]
+}

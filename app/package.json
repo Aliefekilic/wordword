@@ -1,0 +1,58 @@
+{
+  "name": "cumle-cumle",
+  "version": "1.0.0",
+  "description": "Cümle Cümle - Masaüstü Dil Öğrenme Uygulaması",
+  "main": "main.js",
+  "scripts": {
+    "start": "node start.js",
+    "test": "node run-test.js",
+    "test:chat": "node test-chat-engine.js",
+    "test:content": "node test-content.js",
+    "test:i18n": "node test-multilingual.js",
+    "build": "node build.js",
+    "test:auth": "node test-auth-system.js",
+    "test:social": "node test-social-full.js",
+    "test:offline-sync": "node test-offline-sync.js",
+    "test:all": "node test-platform-isolation.js && node test-auth-system.js && node test-chat-engine.js && node test-content.js && node test-multilingual.js && node test-dynamic-language.js && node test-social-full.js && node test-offline-sync.js && npm --prefix server test",
+    "package:zip": "node scripts/create-clean-zip.js",
+    "test:ui": "node test-premium-ui.js",
+    "test:premium-ui": "node test-premium-ui.js",
+    "test:electron-security": "node -e \"const {execSync}=require('child_process'); if (process.platform === 'win32') { execSync('node test-electron-security.js', {stdio:'inherit'}); } else { execSync('xvfb-run -a node test-electron-security.js', {stdio:'inherit'}); }\"",
+    "test:server": "npm --prefix server test",
+    "test:rules": "npm --prefix legacy/rules-test test",
+    "server": "node server/index.js"
+  },
+  "keywords": [
+    "language-learning",
+    "electron",
+    "english",
+    "russian"
+  ],
+  "author": "",
+  "license": "ISC",
+  "files": [
+    "main.js",
+    "preload.js",
+    "start.js",
+    "index.html",
+    "cumle-cumle.html",
+    "content/",
+    "languages/",
+    "locales/",
+    "src/",
+    "app-config.example.json",
+    "server/index.js",
+    "server/app.js",
+    "server/lib/",
+    "server/.env.example"
+  ],
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.10",
+    "electron": "^33.4.11",
+    "playwright": "^1.49.0"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.10",
+    "@capacitor/core": "^7.6.10"
+  }
+}

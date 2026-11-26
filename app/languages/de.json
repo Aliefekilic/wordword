@@ -1,0 +1,48 @@
+{
+  "code": "de",
+  "name": "Almanca",
+  "nativeName": "Deutsch",
+  "flag": "🇩🇪",
+  "short": "DE",
+  "tts": "de-DE",
+  "rtl": false,
+  "romanization": false,
+  "persona": {
+    "name": "Lukas",
+    "role": "Almanca koçun",
+    "hello": "Cümle: Hallo! Ich bin Lukas. Worüber möchtest du heute sprechen?\nTürkçesi: Selam! Ben Lukas. Bugün ne hakkında konuşmak istersin?",
+    "avatar": {
+      "hair": "#8D5B4C",
+      "bg": "#E2ECE9",
+      "shirt": "#2B580C"
+    }
+  },
+  "aliases": [
+    "almanca",
+    "german",
+    "allemand",
+    "aleman",
+    "deutsch",
+    "немецкий",
+    "ألماني"
+  ],
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "contentFiles": [
+    "A1A2",
+    "B1B2",
+    "C1C2",
+    "G",
+    "P",
+    "R"
+  ],
+  "sampleLine": "Hallo! Freut mich, dich kennenzulernen. Wie geht es dir heute?",
+  "introLine": "Hallo, ich heiße {name}."
+}
+

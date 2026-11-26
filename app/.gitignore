@@ -1,0 +1,22 @@
+# Node / Bağımlılıklar
+node_modules/
+package-lock.json
+
+# Sunucu Gerçek Veritabanı ve Çevre Değişkenleri
+server/data.sqlite
+server/data.sqlite-wal
+server/data.sqlite-shm
+server/data.sqlite-*
+server/.env
+server/cumle-cumle.db
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+.env
+.env.local
+
+# Test ve Ekran Görüntüleri
+test-results/
+screenshots/
+

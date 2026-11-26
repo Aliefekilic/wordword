@@ -1,0 +1,690 @@
+{
+ "A1": [
+  {
+   "title": "Tanışma",
+   "lessons": [
+    [
+     [
+      "Hello, I'm Ali.",
+      "Merhaba, ben Ali.",
+      "I'm, I am'in kısaltmasıdır; İngilizcede am olmadan cümle kurulmaz.",
+      ""
+     ],
+     [
+      "What's your name?",
+      "Adın ne?",
+      "Soruda your (senin) kullanılır; Türkçedeki 'adın' ekinin yerini tutar.",
+      ""
+     ],
+     [
+      "Nice to meet you, Ali.",
+      "Tanıştığımıza memnun oldum, Ali.",
+      "Tanışırken 'I am pleased' yerine kısa ve doğal olan Nice to meet you denir.",
+      ""
+     ],
+     [
+      "Nice to meet you too.",
+      "Ben de memnun oldum.",
+      "'Ben de' anlamındaki too, cümlenin sonuna gelir; başa gelmez.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Where are you from?",
+      "Nerelisin?",
+      "From soru cümlesinin sonunda kalır; Türkçedeki 'nereden' ekine denk gelir.",
+      ""
+     ],
+     [
+      "I'm from Turkey, and you?",
+      "Ben Türkiyeliyim, ya sen?",
+      "And you? karşı soruyu kısaca sormanın yaygın yoludur; 'ya sen' anlamındadır.",
+      ""
+     ],
+     [
+      "How old are you?",
+      "Kaç yaşındasın?",
+      "Yaş sorarken have değil be fiili kullanılır: How old are you.",
+      ""
+     ],
+     [
+      "I'm eighteen years old.",
+      "On sekiz yaşındayım.",
+      "Yaşta 'I have 18' denmez; I am ile söylenir ve years old çoğul olur.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Aile ve arkadaşlar",
+   "lessons": [
+    [
+     [
+      "This is my sister.",
+      "Bu benim kız kardeşim.",
+      "Sahiplik sıfatı isimden önce gelir: my sister; 'sister my' denmez.",
+      ""
+     ],
+     [
+      "Her name is Ayşe.",
+      "Adı Ayşe.",
+      "Kız için her, erkek için his kullanılır; Türkçede 'onun' ikisi için de aynıdır.",
+      ""
+     ],
+     [
+      "She is a student.",
+      "O bir öğrenci.",
+      "Meslek ve durumda tekil isimden önce a veya an gerekir: a student.",
+      ""
+     ],
+     [
+      "She has a big family.",
+      "Onun büyük bir ailesi var.",
+      "Türkçedeki 'var' burada has ile karşılanır; she, he, it ile has gelir.",
+      ""
+     ]
+    ],
+    [
+     [
+      "He is my best friend.",
+      "O benim en yakın arkadaşım.",
+      "Sıfat isimden önce gelir: best friend; 'friend best' denmez.",
+      ""
+     ],
+     [
+      "They are my parents.",
+      "Bunlar benim anne babam.",
+      "Parents anne-babadır; relatives akraba demektir, ikisi karıştırılır.",
+      ""
+     ],
+     [
+      "Do you have any brothers?",
+      "Hiç erkek kardeşin var mı?",
+      "Do ile soruda fiil yalın kalır: have; sorularda some yerine any kullanılır.",
+      ""
+     ],
+     [
+      "No, but I have two sisters.",
+      "Hayır, ama iki kız kardeşim var.",
+      "İki ve üzeri sayıdan sonra isim çoğul olur: two sisters.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Kafede ve restoranda",
+   "lessons": [
+    [
+     [
+      "Hello, a table for two, please.",
+      "Merhaba, iki kişilik bir masa lütfen.",
+      "Kişi sayısı for two ile söylenir; 'two persons' doğal durmaz.",
+      ""
+     ],
+     [
+      "Here is the menu.",
+      "Buyurun, menü.",
+      "Bir şeyi uzatırken Here is kullanılır; çoğulsa Here are denir.",
+      ""
+     ],
+     [
+      "I'd like a coffee, please.",
+      "Bir kahve istiyorum lütfen.",
+      "I'd like, I want'tan daha kibardır; sipariş verirken tercih edilir.",
+      ""
+     ],
+     [
+      "Would you like some water?",
+      "Biraz su ister misiniz?",
+      "Teklif ederken soruda bile some kullanılır; any değil.",
+      ""
+     ]
+    ],
+    [
+     [
+      "I'll have the chicken soup.",
+      "Ben tavuk çorbası alayım.",
+      "Sipariş verirken I'll have, 'ben alayım' anlamında doğal bir kalıptır.",
+      ""
+     ],
+     [
+      "Does it come with rice?",
+      "Yanında pilav geliyor mu?",
+      "Does ile soruda fiil yalın kalır: come; 'comes' denmez.",
+      ""
+     ],
+     [
+      "The food is very good.",
+      "Yemek çok güzel.",
+      "Very sıfattan önce gelir: very good; 'good very' denmez.",
+      ""
+     ],
+     [
+      "Can we have the bill, please?",
+      "Hesabı alabilir miyiz lütfen?",
+      "Hesap için İngiltere'de bill, Amerika'da check denir.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Alışveriş",
+   "lessons": [
+    [
+     [
+      "How much is this shirt?",
+      "Bu gömlek ne kadar?",
+      "Tek şey için is, çoğul için are: How much are these shoes?",
+      ""
+     ],
+     [
+      "It's twenty dollars.",
+      "Yirmi dolar.",
+      "Para birimi sayıdan sonra çoğul olur: twenty dollars.",
+      ""
+     ],
+     [
+      "Do you have a smaller size?",
+      "Daha küçük bir bedeniniz var mı?",
+      "Kısa sıfatlara -er eklenerek karşılaştırma yapılır: small, smaller.",
+      ""
+     ],
+     [
+      "I'll take it, thanks.",
+      "Bunu alıyorum, teşekkürler.",
+      "Karar verince I'll take it denir; burada buy kullanmak gerekmez.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Where can I pay?",
+      "Nerede ödeme yapabilirim?",
+      "Sıra şöyledir: soru sözcüğü, can, özne, fiil; fiil yalın kalır.",
+      ""
+     ],
+     [
+      "Do you take credit cards?",
+      "Kredi kartı geçiyor mu?",
+      "Take burada 'kabul etmek' demektir; kelimesi kelimesine 'almak' değildir.",
+      ""
+     ],
+     [
+      "Only cash, I'm afraid.",
+      "Maalesef sadece nakit.",
+      "I'm afraid kötü haberi yumuşatır; 'korkuyorum' diye çevrilmez.",
+      ""
+     ],
+     [
+      "Can I have a bag, please?",
+      "Bir poşet alabilir miyim lütfen?",
+      "Can I have, bir şey isterken kullanılan kibar ve çok yaygın bir kalıptır.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Yol sorma",
+   "lessons": [
+    [
+     [
+      "Is there a pharmacy near here?",
+      "Yakınlarda eczane var mı?",
+      "Tekil için Is there, çoğul için Are there; 'Have there' denmez.",
+      ""
+     ],
+     [
+      "Yes, go straight and turn left.",
+      "Evet, dümdüz gidin ve sola dönün.",
+      "Turn left edat almaz; 'turn to left' sık yapılan bir hatadır.",
+      ""
+     ],
+     [
+      "Take the second street on the right.",
+      "Sağdaki ikinci sokağa girin.",
+      "Sıra sayısı the ile gelir: the second; sağ taraf için on the right.",
+      ""
+     ],
+     [
+      "The pharmacy is next to the bank.",
+      "Eczane bankanın yanında.",
+      "Next to 'yanında' demektir; near ise 'yakınında' anlamı verir.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Excuse me, where is the station?",
+      "Pardon, istasyon nerede?",
+      "Where is the station sırası sabittir; 'the station is where' denmez.",
+      ""
+     ],
+     [
+      "Is it far from here?",
+      "Buradan uzak mı?",
+      "Far soru ve olumsuzda kullanılır; 'Is it far' doğal bir sorudur.",
+      ""
+     ],
+     [
+      "No, it's five minutes away.",
+      "Hayır, beş dakika uzaklıkta.",
+      "Uzaklık süresi sayı, minutes ve away ile söylenir.",
+      ""
+     ],
+     [
+      "Great, thank you for your help.",
+      "Harika, yardımınız için teşekkürler.",
+      "Teşekkür edilen şey for ile bağlanır: thank you for.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Günlük rutin",
+   "lessons": [
+    [
+     [
+      "I wake up at seven.",
+      "Saat yedide uyanırım.",
+      "Saat için at kullanılır: at seven; 'in seven' denmez.",
+      ""
+     ],
+     [
+      "I have breakfast at home.",
+      "Kahvaltıyı evde yaparım.",
+      "Öğün için have kullanılır: have breakfast; do breakfast denmez.",
+      ""
+     ],
+     [
+      "I go to school by bus.",
+      "Okula otobüsle giderim.",
+      "Araç için by kullanılır ve a veya the gelmez: by bus.",
+      ""
+     ],
+     [
+      "I get home at four.",
+      "Eve dörtte gelirim.",
+      "Get home'da to kullanılmaz; home burada yer zarfı gibi davranır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "What time do you go to bed?",
+      "Saat kaçta yatarsın?",
+      "What time do you + fiil, Türkçedeki 'saat kaçta' sorusuna denk gelir.",
+      ""
+     ],
+     [
+      "I usually go to bed at eleven.",
+      "Genellikle saat on birde yatarım.",
+      "Usually ana fiilden önce gelir; 'go usually' denmez.",
+      ""
+     ],
+     [
+      "I never drink coffee at night.",
+      "Geceleri asla kahve içmem.",
+      "Never zaten olumsuzdur; yanında don't kullanılmaz.",
+      ""
+     ],
+     [
+      "On weekends, I sleep until nine.",
+      "Hafta sonları dokuza kadar uyurum.",
+      "Until 'e kadar' demektir; hafta sonları için on weekends denir.",
+      ""
+     ]
+    ]
+   ]
+  }
+ ],
+ "A2": [
+  {
+   "title": "Seyahat ve ulaşım",
+   "lessons": [
+    [
+     [
+      "I'd like a return ticket to Manchester.",
+      "Manchester'a gidiş dönüş bir bilet istiyorum.",
+      "Gidiş dönüş bilet İngiltere'de return ticket, Amerika'da round-trip'tir.",
+      ""
+     ],
+     [
+      "What time does the next train leave?",
+      "Bir sonraki tren kaçta kalkıyor?",
+      "Does ile soruda fiil yalın kalır: leave; 'leaves' denmez.",
+      ""
+     ],
+     [
+      "The train leaves from platform four.",
+      "Tren dördüncü perondan kalkıyor.",
+      "Tarifedeki seferler için şimdiki değil, geniş zaman kullanılır: leaves.",
+      ""
+     ],
+     [
+      "We'll arrive at the airport before noon.",
+      "Öğleden önce havaalanında olacağız.",
+      "Arrive sonrası yer için at veya in gelir, to gelmez: arrive at.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Excuse me, is this seat taken?",
+      "Pardon, bu koltuk dolu mu?",
+      "Dolu koltuk için taken denir; full burada doğal durmaz.",
+      ""
+     ],
+     [
+      "I missed my bus, so I walked.",
+      "Otobüsü kaçırdım, o yüzden yürüdüm.",
+      "So sonucu, because sebebi bildirir; so sonuç cümlesinin başına gelir.",
+      ""
+     ],
+     [
+      "The metro is faster than the bus.",
+      "Metro otobüsten daha hızlı.",
+      "Than 'den' ekine karşılık gelir; 'faster that' yazılmaz.",
+      ""
+     ],
+     [
+      "I prefer flying because it saves time.",
+      "Uçmayı tercih ederim çünkü zaman kazandırır.",
+      "Prefer sonrası fiil -ing alır; because arkasında özne ve fiil ister.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Otelde",
+   "lessons": [
+    [
+     [
+      "I have a reservation under the name Ali.",
+      "Ali adına rezervasyonum var.",
+      "Rezervasyon adı under the name ile söylenir; 'on the name' denmez.",
+      ""
+     ],
+     [
+      "Could I have a room with a view?",
+      "Manzaralı bir oda alabilir miyim?",
+      "Could, can'dan daha kibardır; with ile 'manzaralı' gibi özellik belirtilir.",
+      ""
+     ],
+     [
+      "Breakfast is included in the price.",
+      "Kahvaltı fiyata dahil.",
+      "Dahil için is included denir; edilgen yapıdır, 'include' tek başına yetmez.",
+      ""
+     ],
+     [
+      "What time is check-out tomorrow?",
+      "Yarın çıkış saat kaçta?",
+      "Check-out isimdir, fiil olarak check out ayrı yazılır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "The Wi-Fi in my room doesn't work.",
+      "Odamdaki Wi-Fi çalışmıyor.",
+      "Doesn't sonrası fiil yalın kalır: work; 'doesn't works' sık yapılan bir hatadır.",
+      ""
+     ],
+     [
+      "Could you send someone to fix it?",
+      "Birini gönderip düzeltmesini sağlar mısınız?",
+      "Amaç bildirmek için to + yalın fiil kullanılır: send someone to fix.",
+      ""
+     ],
+     [
+      "The room was too noisy last night.",
+      "Oda dün gece çok gürültülüydü.",
+      "Too olumsuz bir fazlalık bildirir; very ise sadece derece belirtir.",
+      ""
+     ],
+     [
+      "We'd like to stay one more night.",
+      "Bir gece daha kalmak istiyoruz.",
+      "Would like to + yalın fiil; one more night tekil kalır.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Sağlık ve doktor",
+   "lessons": [
+    [
+     [
+      "I don't feel well today.",
+      "Bugün kendimi iyi hissetmiyorum.",
+      "Hastalık hissini anlatırken I don't feel well en doğal kalıptır; well burada sıfattır ('iyi, sağlıklı'). feel good daha çok keyifli hissetmeyi anlatır.",
+      ""
+     ],
+     [
+      "I have a headache and a fever.",
+      "Başım ağrıyor ve ateşim var.",
+      "Ağrılar have a + ağrı adı ile söylenir: have a headache.",
+      ""
+     ],
+     [
+      "When did the pain start?",
+      "Ağrı ne zaman başladı?",
+      "Did ile soruda fiil yalın kalır: start; 'started' denmez.",
+      ""
+     ],
+     [
+      "It started two days ago.",
+      "İki gün önce başladı.",
+      "Ago geçmiş zamanla kullanılır ve süreden sonra gelir: two days ago.",
+      ""
+     ]
+    ],
+    [
+     [
+      "You should rest and drink more water.",
+      "Dinlenmeli ve daha çok su içmelisin.",
+      "Should sonrası to gelmez: should rest; fiil yalın kalır.",
+      ""
+     ],
+     [
+      "Take this medicine twice a day.",
+      "Bu ilacı günde iki kez al.",
+      "Günde iki kez: twice a day; a burada 'başına' anlamındadır.",
+      ""
+     ],
+     [
+      "I'm allergic to penicillin, so please be careful.",
+      "Penisiline alerjim var, o yüzden dikkatli olun.",
+      "Allergic ile to kullanılır: allergic to; 'with' denmez.",
+      ""
+     ],
+     [
+      "If you feel worse, come back tomorrow.",
+      "Daha kötü hissedersen yarın tekrar gel.",
+      "If cümlesinde gelecek için şimdiki zaman kullanılır: if you feel.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Hava durumu ve mevsimler",
+   "lessons": [
+    [
+     [
+      "It's cold and cloudy today.",
+      "Bugün hava soğuk ve bulutlu.",
+      "Hava durumunda özne it olur: It's cold; 'Weather is cold' pek denmez.",
+      ""
+     ],
+     [
+      "What's the weather like in winter?",
+      "Kışın hava nasıldır?",
+      "What's X like? 'X nasıl?' diye betimleme ister; buradaki like fiil (sevmek) değil, edattır.",
+      ""
+     ],
+     [
+      "It usually snows a lot in January.",
+      "Ocakta genellikle çok kar yağar.",
+      "Snow burada fiildir: it snows; aylarda in kullanılır: in January.",
+      ""
+     ],
+     [
+      "I love spring because the flowers bloom.",
+      "Baharı seviyorum çünkü çiçekler açıyor.",
+      "Because sebep cümlesi başlatır ve arkasında özne ile fiil ister.",
+      ""
+     ]
+    ],
+    [
+     [
+      "It rained all day yesterday.",
+      "Dün bütün gün yağmur yağdı.",
+      "Rain düzenli fiildir: rained; all day önüne edat almaz.",
+      ""
+     ],
+     [
+      "It's going to be sunny tomorrow.",
+      "Yarın hava güneşli olacak.",
+      "Belirgin tahminlerde be going to kullanılır; to sonrası fiil yalın kalır.",
+      ""
+     ],
+     [
+      "Summer is hotter than spring here.",
+      "Burada yaz, bahardan daha sıcak.",
+      "Hot'ta t ikilenir: hotter; kısa sıfatlara -er eklenir.",
+      ""
+     ],
+     [
+      "Take an umbrella, or you'll get wet.",
+      "Şemsiye al, yoksa ıslanırsın.",
+      "Or burada 'yoksa' demektir; get wet 'ıslanmak' anlamında kullanılır.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Geçmişte olanlar",
+   "lessons": [
+    [
+     [
+      "I went to the beach last weekend.",
+      "Geçen hafta sonu plaja gittim.",
+      "Go'nun geçmişi went'tir; last weekend önüne edat almaz.",
+      ""
+     ],
+     [
+      "We stayed in a small hotel.",
+      "Küçük bir otelde kaldık.",
+      "Düzenli fiiller geçmişte -ed alır: stay, stayed.",
+      ""
+     ],
+     [
+      "The weather was great, so we swam.",
+      "Hava harikaydı, bu yüzden yüzdük.",
+      "Swim düzensiz bir fiildir: swam; ezberlemek gerekir.",
+      ""
+     ],
+     [
+      "Did you have fun there?",
+      "Orada eğlendin mi?",
+      "Did ile soruda fiil yalın kalır: have; 'had' denmez.",
+      ""
+     ]
+    ],
+    [
+     [
+      "I didn't sleep well last night.",
+      "Dün gece iyi uyuyamadım.",
+      "Didn't sonrası fiil yalın kalır: sleep; 'slept' denmez.",
+      ""
+     ],
+     [
+      "My phone broke, so I couldn't call you.",
+      "Telefonum bozuldu, o yüzden seni arayamadım.",
+      "Couldn't geçmişteki yetersizliği anlatır; sonrasında yalın fiil gelir.",
+      ""
+     ],
+     [
+      "She bought a new bag, but it was expensive.",
+      "Yeni bir çanta aldı ama pahalıydı.",
+      "But zıtlık bildirir; buy düzensizdir: bought.",
+      ""
+     ],
+     [
+      "What did you do after the class?",
+      "Dersten sonra ne yaptın?",
+      "Soruda did varsa ana fiil yalın kalır: What did you do.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Planlar ve davetler",
+   "lessons": [
+    [
+     [
+      "Are you free on Saturday evening?",
+      "Cumartesi akşamı boş musun?",
+      "Günler için on kullanılır: on Saturday; 'at Saturday' denmez.",
+      ""
+     ],
+     [
+      "I'm going to have a small party.",
+      "Küçük bir parti vereceğim.",
+      "Parti için have denir; 'make a party' Türkçeden gelen yaygın bir hatadır.",
+      ""
+     ],
+     [
+      "Would you like to come?",
+      "Gelmek ister misin?",
+      "Would you like to + fiil bir davettir; Do you want daha az kibardır.",
+      ""
+     ],
+     [
+      "I'd love to, but I'm busy.",
+      "Çok isterdim ama meşgulüm.",
+      "I'd love to sonrasında fiil tekrar edilmez; to tek başına kalır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "I'm meeting my friends at six.",
+      "Altıda arkadaşlarımla buluşuyorum.",
+      "Kesinleşmiş plan için şimdiki zaman kullanılır: I'm meeting.",
+      ""
+     ],
+     [
+      "Maybe we'll watch a movie later.",
+      "Belki sonra bir film izleriz.",
+      "Anlık karar ve ihtimalde will kullanılır; maybe cümle başında gelir.",
+      ""
+     ],
+     [
+      "I'll bring some snacks if you like.",
+      "İstersen atıştırmalık getiririm.",
+      "If cümlesinde gelecek için şimdiki zaman kullanılır: if you like.",
+      ""
+     ],
+     [
+      "Let's meet outside the cinema at seven.",
+      "Saat yedide sinemanın önünde buluşalım.",
+      "Let's + yalın fiil; outside burada 'önünde' anlamındadır.",
+      ""
+     ]
+    ]
+   ]
+  }
+ ]
+}

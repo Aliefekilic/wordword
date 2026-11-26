@@ -1,0 +1,690 @@
+{
+  "A1": [
+    {
+      "title": "Tanışma",
+      "lessons": [
+        [
+          [
+            "Hallo, ich bin Ali.",
+            "Merhaba, ben Ali.",
+            "Almancada 'ich bin' (sein fiili) 'ben ...-im' anlamına gelir ve cümle kurmanın temelidir.",
+            ""
+          ],
+          [
+            "Wie heißt du?",
+            "Adın ne?",
+            "Heißen 'adlandırılmak/adı olmak' fiilidir; 'Wie' soru zamiriyle kullanılır.",
+            ""
+          ],
+          [
+            "Freut mich, Ali.",
+            "Tanıştığımıza memnun oldum, Ali.",
+            "Freut mich, tanışmada söylenen kısa ve samimi 'memnun oldum' kalıbıdır.",
+            ""
+          ],
+          [
+            "Freut mich auch.",
+            "Ben de memnun oldum.",
+            "Auch 'de/da' bağlacıdır; cümlenin sonuna ya da fiilden sonraya gelebilir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Woher kommst du?",
+            "Nerelisin?",
+            "Woher 'nereden' soru kelimesidir; kommen aus kalıbıyla memleket sorulur.",
+            ""
+          ],
+          [
+            "Ich komme aus der Türkei, und du?",
+            "Ben Türkiye'denim, ya sen?",
+            "Türkiye artikelli (die Türkei) bir ülke olduğu için 'aus der Türkei' denir.",
+            ""
+          ],
+          [
+            "Wie alt bist du?",
+            "Kaç yaşındasın?",
+            "Almancada yaş sein fiiliyle ve 'Wie alt' (ne kadar yaşlı) kalıbıyla sorulur.",
+            ""
+          ],
+          [
+            "Ich bin achtzehn Jahre alt.",
+            "On sekiz yaşındayım.",
+            "Yaş söylerken 'Jahre alt' denir; 'Jahre' tek başına bırakılmaz.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Aile ve arkadaşlar",
+      "lessons": [
+        [
+          [
+            "Das ist meine Schwester.",
+            "Bu benim kız kardeşim.",
+            "Das ist 'bu ...-dir' kalıbıdır; dişil isimlerde 'meine' iyelik sıfatı kullanılır.",
+            ""
+          ],
+          [
+            "Ihr Name ist Ayşe.",
+            "Onun adı Ayşe.",
+            "Ihr, kadın üçüncü şahıs için 'onun' anlamına gelen iyelik sıfatıdır.",
+            ""
+          ],
+          [
+            "Sie ist Studentin.",
+            "O bir üniversite öğrencisidir.",
+            "Kadın öğrenciler ve meslekler için ismin sonuna '-in' eki getirilir (Studentin).",
+            ""
+          ],
+          [
+            "Sie hat eine große Familie.",
+            "Onun büyük bir ailesi var.",
+            "Haben fiili 'sahip olmak' demektir; sie hat 'o sahiptir' çekimidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Er ist mein bester Freund.",
+            "O benim en iyi arkadaşımdır.",
+            "Bester Freund eril isim için 'en iyi arkadaş' tamlamasıdır.",
+            ""
+          ],
+          [
+            "Sie sind meine Eltern.",
+            "Onlar benim ebeveynlerimdir.",
+            "Eltern çoğul isimdir ('anne-baba'); 'sie sind' çoğul çekimidir.",
+            ""
+          ],
+          [
+            "Hast du Geschwister?",
+            "Hiç kardeşin var mı?",
+            "Geschwister hem kız hem erkek kardeşleri kapsayan 'kardeşler' sözcüğüdür.",
+            ""
+          ],
+          [
+            "Nein, aber ich habe zwei Schwestern.",
+            "Hayır, ama iki kız kardeşim var.",
+            "Aber 'ama/fakat' bağlacıdır; zwei 'iki' sayısıdır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Kafede ve restoranda",
+      "lessons": [
+        [
+          [
+            "Hallo, einen Tisch für zwei, bitte.",
+            "Merhaba, iki kişilik bir masa lütfen.",
+            "Für zwei 'iki kişi için' demektir; bitte 'lütfen' anlamındadır.",
+            ""
+          ],
+          [
+            "Hier ist die Speisekarte.",
+            "İşte menü.",
+            "Hier ist 'işte burada' anlamına gelen gösterme kalıbıdır.",
+            ""
+          ],
+          [
+            "Ich hätte gerne einen Kaffee, bitte.",
+            "Bir kahve rica ediyorum lütfen.",
+            "Ich hätte gerne 'rica ediyorum / isterdim' en kibar sipariş kalıbıdır.",
+            ""
+          ],
+          [
+            "Möchten Sie etwas Wasser?",
+            "Biraz su arzu eder misiniz?",
+            "Möchten Sie...? kibar 'ister misiniz?' ikram sorusudur.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Ich nehme die Hühnersuppe.",
+            "Tavuk çorbası alıyorum.",
+            "Nehmen (almak) fiili sipariş verirken 'ich nehme' şeklinde sıkça kullanılır.",
+            ""
+          ],
+          [
+            "Gibt es dazu Reis?",
+            "Yanında pilav var mı?",
+            "Es gibt 'var', dazu 'buna ek olarak / yanında' demektir.",
+            ""
+          ],
+          [
+            "Das Essen schmeckt sehr gut.",
+            "Yemek çok lezzetli.",
+            "Schmecken fiili yiyeceğin tadının güzel olduğunu belirtir.",
+            ""
+          ],
+          [
+            "Können wir bitte die Rechnung haben?",
+            "Hesabı alabilir miyiz lütfen?",
+            "Die Rechnung 'hesap' demektir; 'haben' ile kibarca istenir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Alışveriş",
+      "lessons": [
+        [
+          [
+            "Wie viel kostet dieses Hemd?",
+            "Bu gömlek ne kadar?",
+            "Wie viel kostet...? bir şeyin fiyatını sormanın temel yoludur.",
+            ""
+          ],
+          [
+            "Es kostet zwanzig Euro.",
+            "Yirmi avro.",
+            "Kosten fiili 'mal olmak / fiyatında olmak' demektir.",
+            ""
+          ],
+          [
+            "Haben Sie eine kleinere Größe?",
+            "Daha küçük bir bedeniniz var mı?",
+            "Größe 'giysi bedeni'dir; kleiner 'daha küçük' komparatifidir.",
+            ""
+          ],
+          [
+            "Ich nehme es, danke.",
+            "Bunu alıyorum, teşekkürler.",
+            "Es nötr zamirdir ve nötr olan Hemd (gömlek) sözcüğünün yerini tutar.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Wo kann ich bezahlen?",
+            "Nerede ödeyebilirim?",
+            "Bezahlen 'ödemek' fiilidir; modal fiil kann başa, bezahlen sona gelir.",
+            ""
+          ],
+          [
+            "Akzeptieren Sie Kreditkarten?",
+            "Kredi kartı kabul ediyor musunuz?",
+            "Kreditkarte 'kredi kartı' tamlamasıdır.",
+            ""
+          ],
+          [
+            "Leider nur Barzahlung.",
+            "Maalesef yalnızca nakit ödeme.",
+            "Barzahlung 'nakit ödeme' terimidir.",
+            ""
+          ],
+          [
+            "Kann ich bitte eine Tüte haben?",
+            "Bir poşet alabilir miyim lütfen?",
+            "Tüte 'poşet / kese kâğıdı' anlamına gelir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Yol sorma",
+      "lessons": [
+        [
+          [
+            "Gibt es hier in der Nähe eine Apotheke?",
+            "Buralarda yakın bir eczane var mı?",
+            "Gibt es...? 'Var mı?', in der Nähe 'yakında' demektir.",
+            ""
+          ],
+          [
+            "Ja, gehen Sie geradeaus und biegen Sie links ab.",
+            "Evet, düz gidin ve sola dönün.",
+            "Geradeaus 'düz', links abbiegen 'sola dönmek'tir.",
+            ""
+          ],
+          [
+            "Nehmen Sie die zweite Straße rechts.",
+            "Sağdaki ikinci caddeden girin.",
+            "Rechts 'sağ / sağda' yön ifadesidir.",
+            ""
+          ],
+          [
+            "Die Apotheke ist neben der Bank.",
+            "Eczane bankanın yanındadır.",
+            "Neben '+ dativ' konum bildiren 'yanında' edatıdır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Entschuldigung, wo ist der Bahnhof?",
+            "Affedersiniz, tren istasyonu nerede?",
+            "Entschuldigung 'affedersiniz' özür ve dikkat çekme sözüdür.",
+            ""
+          ],
+          [
+            "Ist es weit von hier?",
+            "Buradan uzak mı?",
+            "Weit von '...-den uzak' demektir.",
+            ""
+          ],
+          [
+            "Nein, es ist fünf Minuten entfernt.",
+            "Hayır, beş dakika mesafede.",
+            "Fünf Minuten entfernt 'beş dakika uzaklıkta' kalıbıdır.",
+            ""
+          ],
+          [
+            "Super, vielen Dank für Ihre Hilfe.",
+            "Harika, yardımınız için çok teşekkürler.",
+            "Vielen Dank für '... için çok teşekkürler' kalıbıdır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Günlük rutin",
+      "lessons": [
+        [
+          [
+            "Ich stehe um sieben Uhr auf.",
+            "Saat yedide kalkarım.",
+            "Aufstehen ayrılabilen fiildir; 'auf' cümlenin en sonuna gider.",
+            ""
+          ],
+          [
+            "Ich frühstücke zu Hause.",
+            "Evde kahvaltı yaparım.",
+            "Frühstücken doğrudan 'kahvaltı yapmak' fiilidir; zu Hause 'evde'dir.",
+            ""
+          ],
+          [
+            "Ich fahre mit dem Bus zur Schule.",
+            "Okula otobüsle giderim.",
+            "Mit dem Bus 'otobüsle' demektir; mit edatı Dativ gerektirir.",
+            ""
+          ],
+          [
+            "Ich komme um vier Uhr nach Hause.",
+            "Saat dörtte eve dönerim / gelirim.",
+            "Nach Hause 'eve doğru / eve' yönelme ifadesidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Um wie viel Uhr gehst du schlafen?",
+            "Saat kaçta uyumaya gidersin?",
+            "Um wie viel Uhr 'saat kaçta' soru kalıbıdır.",
+            ""
+          ],
+          [
+            "Ich gehe meistens um elf Uhr ins Bett.",
+            "Genellikle saat on birde yatağa giderim.",
+            "Meistens 'çoğunlukla', ins Bett 'yatağa' demektir.",
+            ""
+          ],
+          [
+            "Abends trinke ich nie Kaffee.",
+            "Akşamları asla kahve içmem.",
+            "Almancada zaman zarfı başa gelirse fiil (trinke) hemen ardından gelir.",
+            ""
+          ],
+          [
+            "Am Wochenende schlafe ich bis neun Uhr.",
+            "Hafta sonu saat dokuza kadar uyurum.",
+            "Bis '...-e kadar' sınır bildiren edattır.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ],
+  "A2": [
+    {
+      "title": "Seyahat ve ulaşım",
+      "lessons": [
+        [
+          [
+            "Ich hätte gerne eine Rückfahrkarte nach München.",
+            "Münih'e gidiş-dönüş bir bilet rica ediyorum.",
+            "Rückfahrkarte 'gidiş-dönüş bileti' anlamına gelir.",
+            ""
+          ],
+          [
+            "Wann fährt der nächste Zug ab?",
+            "Bir sonraki tren ne zaman hareket ediyor?",
+            "Abfahren 'hareket etmek/kalkmak' ayrılabilen fiilidir.",
+            ""
+          ],
+          [
+            "Der Zug fährt von Gleis vier ab.",
+            "Tren dört numaralı perondan kalkıyor.",
+            "Gleis tren istasyonlarında 'peron / ray hattı'dır.",
+            ""
+          ],
+          [
+            "Wir kommen vor dem Mittag am Flughafen an.",
+            "Öğleden önce havalimanına varacağız.",
+            "Ankommen 'varmak' fiilidir; vor dem Mittag 'öğleden önce'dir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Entschuldigung, ist dieser Platz noch frei?",
+            "Affedersiniz, bu yer hâlâ boş mu?",
+            "Frei 'boş/serbest', noch 'hâlâ' anlamındadır.",
+            ""
+          ],
+          [
+            "Ich habe meinen Bus verpasst, deshalb bin ich zu Fuß gegangen.",
+            "Otobüsümü kaçırdım, bu yüzden yürüyerek gittim.",
+            "Deshalb 'bu yüzden' bağlacıdır ve devrik cümle kurar.",
+            ""
+          ],
+          [
+            "Die U-Bahn ist viel schneller als der Bus.",
+            "Metro otobüsten çok daha hızlıdır.",
+            "Als karşılaştırmalarda '...-den/dan' anlamına gelir.",
+            ""
+          ],
+          [
+            "Ich fliege lieber, weil es Zeit spart.",
+            "Uçmayı tercih ederim çünkü zaman kazandırır.",
+            "Weil yan cümle bağlacıdır ve fiili (spart) cümlenin sonuna atar.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Otelde",
+      "lessons": [
+        [
+          [
+            "Ich habe eine Reservierung auf den Namen Ali.",
+            "Ali adına bir rezervasyonum var.",
+            "Auf den Namen '... adına' otel rezervasyon kalıbıdır.",
+            ""
+          ],
+          [
+            "Könnte ich ein Zimmer mit schöner Aussicht haben?",
+            "Güzel manzaralı bir oda alabilir miyim?",
+            "Zimmer mit Aussicht 'manzaralı oda' demektir.",
+            ""
+          ],
+          [
+            "Das Frühstück ist im Preis inbegriffen.",
+            "Kahvaltı fiyata dâhildir.",
+            "Im Preis inbegriffen 'fiyata dâhil' tamlamasıdır.",
+            ""
+          ],
+          [
+            "Wann muss man morgen auschecken?",
+            "Yarın odadan ne zaman çıkış yapmak gerekiyor?",
+            "Auschecken 'otelden çıkış yapmak' terimidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Das WLAN in meinem Zimmer funktioniert leider nicht.",
+            "Odamdaki kablosuz internet maalesef çalışmıyor.",
+            "Funktioniert nicht 'çalışmıyor / arızalı' demektir.",
+            ""
+          ],
+          [
+            "Könnten Sie jemanden schicken, der das repariert?",
+            "Bunu tamir edecek birini gönderebilir misiniz?",
+            "Reparieren 'tamir etmek, onarmak' fiilidir.",
+            ""
+          ],
+          [
+            "Das Zimmer war gestern Nacht viel zu laut.",
+            "Oda dün gece fazlasıyla gürültülüydü.",
+            "Viel zu laut 'fazlasıyla / çok gürültülü'dür.",
+            ""
+          ],
+          [
+            "Wir möchten gerne noch eine Nacht länger bleiben.",
+            "Bir gece daha uzun kalmak istiyoruz.",
+            "Länger bleiben 'daha uzun kalmak' fiilidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Sağlık ve doktor",
+      "lessons": [
+        [
+          [
+            "Ich fühle mich heute gar nicht wohl.",
+            "Bugün kendimi hiç iyi hissetmiyorum.",
+            "Sich wohlfühlen 'iyi/sıhhatli hissetmek' dönüşlü fiilidir.",
+            ""
+          ],
+          [
+            "Ich habe starke Kopfschmerzen und Fieber.",
+            "Şiddetli baş ağrım ve ateşim var.",
+            "Kopfschmerzen 'baş ağrısı', Fieber 'ateş'tir.",
+            ""
+          ],
+          [
+            "Seit wann haben Sie diese Schmerzen?",
+            "Bu ağrılarınız ne zamandan beri var?",
+            "Seit wann 'ne zamandan beri' soru kalıbıdır.",
+            ""
+          ],
+          [
+            "Sie haben vor zwei Tagen angefangen.",
+            "İki gün önce başladılar.",
+            "Anfangen 'başlamak' fiilidir; 'haben angefangen' geçmiş zamandır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Sie sollten sich ausruhen und viel Wasser trinken.",
+            "Dinlenmeli ve bol su içmelisiniz.",
+            "Sich ausruhen 'dinlenmek' dönüşlü fiilidir.",
+            ""
+          ],
+          [
+            "Nehmen Sie diese Tabletten zweimal täglich ein.",
+            "Bu hapları günde iki kez içiniz / alınız.",
+            "Einnehmen ilaç 'yutmak/içmek' ayrılabilen fiilidir.",
+            ""
+          ],
+          [
+            "Ich bin allergisch gegen Penicillin, passen Sie bitte auf.",
+            "Penisiline alerjim var, lütfen dikkat edin.",
+            "Allergisch gegen '...-e alerjik olmak' yapısıdır.",
+            ""
+          ],
+          [
+            "Wenn es schlimmer wird, kommen Sie morgen wieder.",
+            "Daha kötüleşirse yarın tekrar geliniz.",
+            "Wenn 'eğer' şart bağlacıdır ve fiili sona atar.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Hava durumu ve mevsimler",
+      "lessons": [
+        [
+          [
+            "Heute ist es ziemlich kalt und bewölkt.",
+            "Bugün hava oldukça soğuk ve bulutlu.",
+            "Bewölkt 'bulutlu', kalt 'soğuk' hava durumu sıfatlarıdır.",
+            ""
+          ],
+          [
+            "Wie ist das Wetter normalerweise im Winter?",
+            "Kışın hava normalde nasıldır?",
+            "Wie ist das Wetter? 'Hava nasıl?' temel sorusudur.",
+            ""
+          ],
+          [
+            "Im Januar schneit es gewöhnlich sehr viel.",
+            "Ocak ayında genellikle çok kar yağar.",
+            "Schneien 'kar yağmak' fiilidir.",
+            ""
+          ],
+          [
+            "Ich liebe den Frühling, weil alle Blumen blühen.",
+            "İlkbaharı seviyorum çünkü tüm çiçekler açıyor.",
+            "Blühen 'çiçek açmak' fiilidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Gestern hat es den ganzen Tag geregnet.",
+            "Dün bütün gün yağmur yağdı.",
+            "Regnen 'yağmur yağmak' fiilidir.",
+            ""
+          ],
+          [
+            "Morgen soll es wieder sonnig werden.",
+            "Yarın havanın yine güneşli olacağı söyleniyor.",
+            "Sonnig werden 'güneşli hâle gelmek'tir.",
+            ""
+          ],
+          [
+            "Der Sommer hier ist deutlich wärmer als der Frühling.",
+            "Burada yaz ilkbahardan belirgin şekilde daha sıcaktır.",
+            "Wärmer als '...-den daha sıcak' komparatifidir.",
+            ""
+          ],
+          [
+            "Nimm einen Schirm mit, sonst wirst du nass.",
+            "Yanına bir şemsiye al, yoksa ıslanırsın.",
+            "Mitnehmen 'yanına almak', nass werden 'ıslanmak'tır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Geçmişte olanlar",
+      "lessons": [
+        [
+          [
+            "Letztes Wochenende bin ich an den Strand gefahren.",
+            "Geçen hafta sonu sahile gittim.",
+            "Fahren hareket fiili olduğu için perfekt 'sein' (bin gefahren) ile kurulur.",
+            ""
+          ],
+          [
+            "Wir haben in einem kleinen Hotel übernachtet.",
+            "Küçük bir otelde geceledik / konakladık.",
+            "Übernachten 'gecelemek / konaklamak' fiilidir.",
+            ""
+          ],
+          [
+            "Das Wetter war herrlich, deshalb sind wir geschwommen.",
+            "Hava harikaydı, bu yüzden yüzdük.",
+            "Schwimmen 'yüzmek' fiilinin perfekt hâli 'sind geschwommen'dir.",
+            ""
+          ],
+          [
+            "Hast du dort eine schöne Zeit gehabt?",
+            "Orada güzel vakit geçirdin mi?",
+            "Eine schöne Zeit haben 'güzel vakit geçirmek'tir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Ich habe letzte Nacht überhaupt nicht gut geschlafen.",
+            "Dün gece hiç iyi uyuyamadım.",
+            "Überhaupt nicht 'hiç mi hiç / asla' olumsuzluk pekiştirir.",
+            ""
+          ],
+          [
+            "Mein Handy ging kaputt, darum konnte ich dich nicht anrufen.",
+            "Telefonum bozuldu, bu yüzden seni arayamadım.",
+            "Kaputtgehen 'bozulmak', anrufen 'telefonla aramak'tır.",
+            ""
+          ],
+          [
+            "Sie kaufte eine neue Tasche, aber sie war sehr teuer.",
+            "Yeni bir çanta satın aldı ama çok pahalıydı.",
+            "Kaufte geçmiş zaman (Präteritum) hikâye anlatımıdır.",
+            ""
+          ],
+          [
+            "Was hast du eigentlich nach dem Unterricht gemacht?",
+            "Dersten sonra doğrusu ne yaptın?",
+            "Nach dem Unterricht 'dersten sonra' Dativ yapısıdır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Planlar ve davetler",
+      "lessons": [
+        [
+          [
+            "Hast du am Samstagabend schon etwas vor?",
+            "Cumartesi akşamı için bir planın var mı?",
+            "Etwas vorhaben 'bir planı/niyeti olmak' kalıbıdır.",
+            ""
+          ],
+          [
+            "Ich gebe eine kleine Party bei mir zu Hause.",
+            "Kendi evimde küçük bir parti veriyorum.",
+            "Eine Party geben 'parti vermek' kalıbıdır.",
+            ""
+          ],
+          [
+            "Möchtest du auch vorbeikommen?",
+            "Sen de uğramak / gelmek ister misin?",
+            "Vorbeikommen 'uğramak, ziyaret etmek'tir.",
+            ""
+          ],
+          [
+            "Ich würde sehr gerne kommen, aber ich bin leider verabredet.",
+            "Çok gelmek isterdim ama maalesef randevum var.",
+            "Verabredet sein 'başkasıyla önceden sözleşmiş olmak'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Ich treffe mich um sechs Uhr mit meinen Freunden.",
+            "Saat altıda arkadaşlarımla buluşuyorum.",
+            "Sich treffen mit 'biriyle buluşmak' dönüşlü fiilidir.",
+            ""
+          ],
+          [
+            "Vielleicht schauen wir uns später einen Film an.",
+            "Belki daha sonra bir film izleriz.",
+            "Sich anschauen 'film izlemek/seyretmek'tir.",
+            ""
+          ],
+          [
+            "Ich kann ein paar Snacks mitbringen, wenn du möchtest.",
+            "İstersen birkaç atıştırmalık getirebilirim.",
+            "Mitbringen 'beraberinde getirmek' ayrılabilen fiildir.",
+            ""
+          ],
+          [
+            "Treffen wir uns doch um sieben vor dem Kino.",
+            "Saat yedide sinemanın önünde buluşalım bari.",
+            "Vor dem Kino 'sinemanın önünde' konum edatıdır.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ]
+}

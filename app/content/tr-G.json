@@ -1,0 +1,688 @@
+{
+  "G": [
+    {
+      "title": "Selamlaşma ve nezaket",
+      "lessons": [
+        [
+          [
+            "Afedersiniz, bana biraz yardımcı olabilir misiniz?",
+            "Excuse me, could you help me a little?",
+            "'Yardımcı olabilir misiniz?' nazik yardım kalıbıdır.",
+            ""
+          ],
+          [
+            "Gösterdiğiniz ilgi ve alaka için çok teşekkür ederim.",
+            "Thank you very much for your interest and attention.",
+            "'İlgi ve alaka' nezaket ikilemesidir.",
+            ""
+          ],
+          [
+            "Rica ederim, ne demek, vazifemiz.",
+            "You're welcome, don't mention it, our duty.",
+            "'Ne demek' Türkçede samimi 'rica ederim' karşılığıdır.",
+            ""
+          ],
+          [
+            "Kusura bakmayınız, ne söylediğinizi tam olarak anlayamadım.",
+            "Excuse me, I couldn't quite understand what you said.",
+            "'Kusura bakmayınız' özür beyanıdır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Biraz daha yavaş ve tane tane konuşabilir misiniz?",
+            "Could you speak a little slower and distinctively, please?",
+            "'Tane tane' anlaşılır biçimde konuşmaktır.",
+            ""
+          ],
+          [
+            "Efendim? Söylediğinizi bir kez daha tekrar eder misiniz?",
+            "Pardon? Could you repeat what you said once more?",
+            "'Efendim?' kibar tekrar isteme ünlemidir.",
+            ""
+          ],
+          [
+            "Acaba buralarda İngilizce bilen birisi var mı?",
+            "Is there someone who speaks English around here by any chance?",
+            "'Acaba' kibarlık katan soru sözüdür.",
+            ""
+          ],
+          [
+            "Gününüz nasıl geçiyor, her şey yolunda mı?",
+            "How is your day going, is everything alright?",
+            "'Her şey yolunda mı?' hâl hatır sormadır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Havalimanında",
+      "lessons": [
+        [
+          [
+            "Pasaportunuzu ve biniş kartınızı görebilir miyim lütfen?",
+            "May I see your passport and boarding pass, please?",
+            "'Biniş kartı' boarding pass karşılığıdır.",
+            ""
+          ],
+          [
+            "Ülkeyi ziyaret etmenizdeki esas amaç nedir?",
+            "What is the primary purpose of your visit to the country?",
+            "'Esas amaç' seyahat gayesidir.",
+            ""
+          ],
+          [
+            "Buraya sadece turistik seyahat ve tatil maksadıyla geldim.",
+            "I came here solely for touristic travel and holiday purposes.",
+            "'Maksadıyla' gayesiyle demektir.",
+            ""
+          ],
+          [
+            "Şehirde toplamda ne kadar süre konaklamayı planlıyorsunuz?",
+            "How long in total do you plan to stay in the city?",
+            "'Konaklamak' otelde/şehirde kalmaktır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Koltuk seçiminde cam kenarı mı yoksa koridor mu tercih edersiniz?",
+            "Do you prefer a window or aisle seat in seat selection?",
+            "'Cam kenarı' pencere tarafıdır.",
+            ""
+          ],
+          [
+            "Gümrük muayenesine beyan etmek istediğiniz bir eşyanız var mı?",
+            "Do you have any goods you want to declare for customs inspection?",
+            "'Gümrük muayenesi' customs checktir.",
+            ""
+          ],
+          [
+            "On iki numaralı uçağa biniş kapısı tam olarak nerededir?",
+            "Where exactly is boarding gate number twelve?",
+            "'Biniş kapısı' gate karşılığıdır.",
+            ""
+          ],
+          [
+            "Uçaktan inen kayıtlı bagajımı nereden teslim alabilirim?",
+            "Where can I pick up my checked baggage coming off the plane?",
+            "'Bagaj teslim' baggage claimdir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Taksi ve toplu taşıma",
+      "lessons": [
+        [
+          [
+            "Havalimanına lütfen, uçağa yetişmem gerekiyor.",
+            "To the airport, please, I need to catch the flight.",
+            "'Yetişmek' vaktinde varmaktır.",
+            ""
+          ],
+          [
+            "Bu güzergâh için yaklaşık taksi ücreti ne kadar tutar?",
+            "How much approximately does the taxi fare cost for this route?",
+            "'Taksi ücreti' taksi bedelidir.",
+            ""
+          ],
+          [
+            "Taksimetreyi açabilir misiniz rica etsem?",
+            "Could you turn on the taximeter, please?",
+            "'Taksimetre' ölçüm cihazıdır.",
+            ""
+          ],
+          [
+            "Para üstü sizde kalabilir, hayırlı işler.",
+            "You can keep the change, good day of work.",
+            "'Hayırlı işler' esnafa iyi dilek temennisidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Şehir merkezine giden tek yön bir bilet alabilir miyim?",
+            "Can I have a single ticket going to the city center?",
+            "'Tek yön bilet' one-way ticket karşılığıdır.",
+            ""
+          ],
+          [
+            "Kalkacak olan tren tam olarak hangi perondan hareket ediyor?",
+            "Which platform does the train about to leave depart from exactly?",
+            "'Peron' tren kalkış platformudur.",
+            ""
+          ],
+          [
+            "Bu belediye otobüsü doğrudan tarihi meydana uğruyor mu?",
+            "Does this city bus stop by the historical square directly?",
+            "'Uğramak' güzergâhtan geçmektir.",
+            ""
+          ],
+          [
+            "İneceğim durağa geldiğimizde bana haber verebilir misiniz?",
+            "Could you let me know when we arrive at the stop where I will get off?",
+            "'Haber vermek' bildirmektir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Otele giriş",
+      "lessons": [
+        [
+          [
+            "İnternet üzerinden adıma yapılmış bir oda rezervasyonu bulunuyor.",
+            "There is a room reservation made under my name over the internet.",
+            "'Adıma yapılmış' rezervasyon ibaresidir.",
+            ""
+          ],
+          [
+            "Rezervasyonunuz hangi isim ve soyisim adına kayıtlı acaba?",
+            "Under what first and last name is your reservation registered, I wonder?",
+            "'Kayıtlı olmak' sistemde görünmektir.",
+            ""
+          ],
+          [
+            "Buyrunuz, işte oda kartınız ve internet şifreniz.",
+            "Here you go, here is your room card and internet password.",
+            "'Buyrunuz' nezaket takdimidir.",
+            ""
+          ],
+          [
+            "Sabah kahvaltısı her gün saat yediden ona kadar açık büfedir.",
+            "Morning breakfast is buffet every day from seven to ten.",
+            "'Açık büfe' self-servis yemek düzenidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Yarın için biraz daha geç çıkış yapmamız mümkün olabilir mi?",
+            "Could it be possible for us to check out a bit later for tomorrow?",
+            "'Geç çıkış' late checkout karşılığıdır.",
+            ""
+          ],
+          [
+            "Odadaki klima ünitesi maalesef yeterince soğuk üflemiyor.",
+            "The air conditioning unit in the room unfortunately does not blow cold enough.",
+            "'Soğuk üflemek' klimanın çalışmasıdır.",
+            ""
+          ],
+          [
+            "Odamıza fazladan temiz banyo havlusu gönderebilir misiniz?",
+            "Could you send extra clean bath towels to our room?",
+            "'Banyo havlusu' otel eşyasıdır.",
+            ""
+          ],
+          [
+            "Odaları en geç saat kaçta boşaltmış olmamız gerekiyor?",
+            "By what time at the latest do we need to have vacated the rooms?",
+            "'Odayı boşaltmak' checkout yapmaktır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Restoranda sipariş",
+      "lessons": [
+        [
+          [
+            "İki kişi için cam kenarında ferah bir masa rica ediyoruz.",
+            "We request a spacious table by the window for two people.",
+            "'Cam kenarı ferah masa' restoran tercihidir.",
+            ""
+          ],
+          [
+            "Yemek listesini ve günün spesiyallerini görebilir miyiz?",
+            "May we see the menu and the specials of the day?",
+            "'Günün spesiyali' özel yemektir.",
+            ""
+          ],
+          [
+            "Ben tercihimi mevsim salatası ve ızgara levrekten yana kullanıyorum.",
+            "I use my preference in favor of seasonal salad and grilled sea bass.",
+            "'Tercih kullanmak' seçmektir.",
+            ""
+          ],
+          [
+            "Müsait bir vaktinizde hesabı masamıza getirebilir misiniz?",
+            "Could you bring the bill to our table at an available time of yours?",
+            "'Hesabı getirmek' ödeme istemidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Siparişinizi almaya hazır mısınız yoksa biraz daha bekleyelim mi?",
+            "Are you ready to take your order or shall we wait a bit more?",
+            "'Sipariş almak' garson hitabıdır.",
+            ""
+          ],
+          [
+            "İçecek olarak doğal madensuyu mu yoksa normal su mu arzu edersiniz?",
+            "As a beverage, would you like natural mineral water or regular water?",
+            "'Madensuyu' sodadır.",
+            ""
+          ],
+          [
+            "Sipariş ettiğim bu yemekte herhangi bir kabuklu deniz ürünü var mı?",
+            "Is there any shellfish in this food I ordered?",
+            "'Kabuklu deniz ürünü' alerjen maddedir.",
+            ""
+          ],
+          [
+            "Ceviz ve yer fıstığına karşı ileri derecede alerjim bulunmaktadır.",
+            "I have an advanced allergy against walnuts and peanuts.",
+            "'İleri derecede alerji' tıbbi hassasiyettir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Alışveriş ve pazarlık",
+      "lessons": [
+        [
+          [
+            "Vitrinde sergilenen bu ürünün etiket fiyatı ne kadardır?",
+            "How much is the tag price of this product displayed in the window?",
+            "'Etiket fiyatı' resmi bedeldir.",
+            ""
+          ],
+          [
+            "Elinizde bu modelin bir beden daha geniş olanı mevcut mu?",
+            "Do you have one size wider of this model available in your hand?",
+            "'Mevcut olmak' stokta bulunmaktır.",
+            ""
+          ],
+          [
+            "Soyunma kabininde üzerime deneyip bakmamda bir sakınca var mı?",
+            "Is there any harm in my trying it on in the fitting room?",
+            "'Soyunma kabini' deneme odasıdır.",
+            ""
+          ],
+          [
+            "Sadece vitrinlere göz gezdiriyorum, ilginiz için teşekkürler.",
+            "I'm just browsing the windows, thank you for your interest.",
+            "'Göz gezdirmek' bakınıp geçmektir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Bu fiyat benim ayırdığım bütçeyi oldukça aşıyor maalesef.",
+            "This price exceeds the budget I set aside quite a bit unfortunately.",
+            "'Bütçeyi aşmak' pahalı gelmektir.",
+            ""
+          ],
+          [
+            "Nakit ödeme yapsam fiyatta ufak bir ikram veya indirim yapar mısınız?",
+            "If I pay in cash, would you make a small treat or discount on the price?",
+            "'İkram/indirim yapmak' pazarlıktır.",
+            ""
+          ],
+          [
+            "Bu söylediğiniz rakam verebileceğiniz en son fiyat mıdır?",
+            "Is this figure you mentioned the absolute last price you can give?",
+            "'Son fiyat' pazarlık sınırıdır.",
+            ""
+          ],
+          [
+            "Pekâlâ, anlaştık sayılır, bu ürünü paket yapabilirsiniz.",
+            "Alright, we're considered agreed, you can wrap this product.",
+            "'Paket yapmak' satın almaktır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Yol tarifi",
+      "lessons": [
+        [
+          [
+            "Buralara en yakın belediye otobüsü durağı tam olarak nerededir?",
+            "Where exactly is the nearest municipal bus stop around here?",
+            "'Belediye otobüsü durağı' durak yeridir.",
+            ""
+          ],
+          [
+            "Işıklardan sonra hiç sapmadan dosdoğru ilerlemeye devam edin.",
+            "Continue advancing straight without turning at all after the lights.",
+            "'Dosdoğru ilerlemek' sapmadan gitmektir.",
+            ""
+          ],
+          [
+            "Trafik lambalarının bulunduğu köşeden hemen sola kıvrılın.",
+            "Bend immediately to the left from the corner where traffic lights are located.",
+            "'Sola kıvrılmak' dönmektir.",
+            ""
+          ],
+          [
+            "Aradığınız tarihi taş bina tam sağ kolunuzun üzerinde kalacaktır.",
+            "The historical stone building you are looking for will remain right on your right arm.",
+            "'Sağ kolunuzun üzerinde' sağ taraftır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Ana tren garına buradan yürüyerek gitmek çok mu mesafe tutar?",
+            "Does walking to the main train station from here take a lot of distance?",
+            "'Mesafe tutmak' uzak olmaktır.",
+            ""
+          ],
+          [
+            "Aheste bir yürüyüşle en fazla yedi sekiz dakikanızı alacaktır.",
+            "With a leisurely walk, it will take at most seven to eight minutes of yours.",
+            "'Aheste yürüyüş' yavaş tempolu adımdır.",
+            ""
+          ],
+          [
+            "Güzergâhı telefonumdaki harita üzerinde parmağınızla gösterebilir misiniz?",
+            "Could you show the route on the map on my phone with your finger?",
+            "'Güzergâhı göstermek' rota tarifidir.",
+            ""
+          ],
+          [
+            "Yaya geçidini kullanarak caddenin karşısına emniyetle geçiniz.",
+            "Cross to the opposite side of the avenue safely using the pedestrian crossing.",
+            "'Yaya geçidi' güvenli geçiştir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Para ve ödeme",
+      "lessons": [
+        [
+          [
+            "Hesabı banka kartıyla temassız olarak ödemek mümkün mü?",
+            "Is it possible to pay the bill contactless with a bank card?",
+            "'Temassız ödeme' contactless ödemedir.",
+            ""
+          ],
+          [
+            "Ödemenizi nakit kâğıt parayla mı yoksa kartla mı yapacaksınız?",
+            "Will you make your payment with cash paper money or with card?",
+            "'Kâğıt para' banknottur.",
+            ""
+          ],
+          [
+            "POS cihazınız temassız ödeme teknolojisini destekliyor mu?",
+            "Does your POS device support contactless payment technology?",
+            "'POS cihazı' kart okuyucudur.",
+            ""
+          ],
+          [
+            "Buyrunuz para üstünüz ve yazar kasa fişiniz burada.",
+            "Here is your change and cash register receipt right here.",
+            "'Yazar kasa fişi' resmi makbuzdur.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Civarda güvenilir bir döviz bürosu nerede bulabilirim?",
+            "Where can I find a reliable exchange office in the neighborhood?",
+            "'Döviz bürosu' para bozdurma yeridir.",
+            ""
+          ],
+          [
+            "Masa servis ücreti toplam hesap tutarına önceden eklenmiş mi?",
+            "Has the table service fee been added to the total bill amount beforehand?",
+            "'Servis ücreti' garsoniye bedelidir.",
+            ""
+          ],
+          [
+            "Şirket adına kayıtlı ayrıntılı bir KDV faturası düzenleyebilir misiniz?",
+            "Could you issue a detailed VAT invoice registered in the name of the company?",
+            "'KDV faturası' resmi vergi belgesidir.",
+            ""
+          ],
+          [
+            "Sanırım hesap toplamında küçük bir toplama hatası yapılmış.",
+            "I think a small addition error was made in the bill total.",
+            "'Hesap toplamı' adisyondur.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Sağlık ve eczane",
+      "lessons": [
+        [
+          [
+            "Dünden beri kendimde şiddetli bir halsizlik hissediyorum.",
+            "I've been feeling severe weakness in myself since yesterday.",
+            "'Halsizlik' takatsizlik hissidir.",
+            ""
+          ],
+          [
+            "Şakaklarımda zonklayıcı ve dinmeyen bir baş ağrısı var.",
+            "There is a throbbing and unceasing headache in my temples.",
+            "'Zonklayıcı baş ağrısı' nabız gibi atan ağrıdır.",
+            ""
+          ],
+          [
+            "Bu gece hangi mahalle eczanesinin nöbetçi olduğunu biliyor musunuz?",
+            "Do you know which neighborhood pharmacy is on duty tonight?",
+            "'Nöbetçi eczane' gece açık eczanedir.",
+            ""
+          ],
+          [
+            "Boğaz yanması ve gribe karşı reçetesiz etkili bir pastiliniz var mı?",
+            "Do you have an over-the-counter effective lozenge against throat burn and flu?",
+            "'Reçetesiz pastil' boğaz ilacıdır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Vakit kaybetmeden uzman bir hekime muayene olmam gerekiyor.",
+            "I need to be examined by a specialist physician without wasting time.",
+            "'Muayene olmak' hekime görünmektir.",
+            ""
+          ],
+          [
+            "Ağrının tam olarak nerede yoğunlaştığını tarif edebilir misiniz?",
+            "Could you describe where exactly the pain is concentrated?",
+            "'Ağrının yoğunlaşması' sancı merkezidir.",
+            ""
+          ],
+          [
+            "Bu ilacı her sekiz saatte bir bol ılık suyla alınız.",
+            "Take this medicine every eight hours with plenty of warm water.",
+            "'Bol ılık su' ilaç alma tavsiyesidir.",
+            ""
+          ],
+          [
+            "Ateşim otuz sekiz buçuk dereceye yükseldi ve kuru öksürüğüm var.",
+            "My fever rose to thirty-eight and a half degrees and I have a dry cough.",
+            "'Kuru öksürük' balgamsız öksürüktür.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Acil durumlar",
+      "lessons": [
+        [
+          [
+            "Lütfen acele edin, burada acil yardıma ihtiyacımız var!",
+            "Please hurry, we need emergency help here!",
+            "'Acil yardım' 112 servisidir.",
+            ""
+          ],
+          [
+            "Vakit kaybetmeden derhâl bir ambulans çağırın lütfen!",
+            "Please call an ambulance immediately without wasting time!",
+            "'Ambulans çağırmak' can kurtarandır.",
+            ""
+          ],
+          [
+            "İçinde pasaportum ve vizelerimin olduğu çantamı kaybettim.",
+            "I lost my bag with my passport and visas inside.",
+            "'Çanta kaybetmek' zayiattır.",
+            ""
+          ],
+          [
+            "Buranın en yakın emniyet müdürlüğü veya polis merkezi nerededir?",
+            "Where is the nearest police department or police center of here?",
+            "'Polis merkezi' karakoldur.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Kalabalık otobüste cüzdanımı cebimden çekip çalmışlar.",
+            "They pulled and stole my wallet from my pocket on the crowded bus.",
+            "'Yankesicilik' cepten hırsızlıktır.",
+            ""
+          ],
+          [
+            "Lütfen vakit kaybetmeksizin polise ihbarda bulunur musunuz?",
+            "Could you please report to the police without losing time?",
+            "'İhbarda bulunmak' polise bildirmektir.",
+            ""
+          ],
+          [
+            "Kavşakta iki aracın karıştığı yaralanmalı bir trafik kazası oldu.",
+            "There was an injury traffic accident involving two vehicles at the intersection.",
+            "'Trafik kazası' çarpışmadır.",
+            ""
+          ],
+          [
+            "Tamamen kayboldum, bana doğru yolu bulmamda refakat edebilir misiniz?",
+            "I'm completely lost, could you escort me in finding the right way?",
+            "'Refakat etmek' eşlik etmektir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Telefon, internet ve SIM kart",
+      "lessons": [
+        [
+          [
+            "Mekânınızda misafirler için ücretsiz kablosuz internet var mı?",
+            "Is there free Wi-Fi for guests in your venue?",
+            "'Ücretsiz kablosuz internet' free Wi-Fi karşılığıdır.",
+            ""
+          ],
+          [
+            "Rica etsem internete bağlanabilmemiz için kablosuz ağ şifresini söyler misiniz?",
+            "If I may ask, would you tell the Wi-Fi password so we can connect to the internet?",
+            "'Ağ şifresi' bağlantı anahtarıdır.",
+            ""
+          ],
+          [
+            "Turistler için uygun fiyatlı ön ödemeli bir telefon hattı almak istiyorum.",
+            "I want to buy an affordable prepaid phone line for tourists.",
+            "'Ön ödemeli hat' faturasız SIM karttır.",
+            ""
+          ],
+          [
+            "Bol miktarda mobil internet kotası içeren hazır kart paketleriniz var mı?",
+            "Do you have prepaid card packages containing plenty of mobile internet quota?",
+            "'Mobil internet kotası' veri paketidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Bu satın alacağım pakete kaç gigabayt hızlı internet dâhildir?",
+            "How many gigabytes of fast internet are included in this package I will buy?",
+            "'Pakete dâhil' içeriktir.",
+            ""
+          ],
+          [
+            "Hattı telefonuma takıp aktivasyonunu yapma nezaketini gösterir misiniz?",
+            "Would you show the kindness of inserting the line into my phone and doing its activation?",
+            "'Aktivasyon yapmak' hattı açmaktır.",
+            ""
+          ],
+          [
+            "Telefonum burada hiçbir baz istasyonundan çekim sinyali alamıyor.",
+            "My phone cannot get reception signal from any base station here.",
+            "'Çekim sinyali' şebeke durumudur.",
+            ""
+          ],
+          [
+            "Müsait bir priziniz varsa telefonumu kısa süre şarja takabilir miyim?",
+            "If you have an available outlet, could I plug my phone into charge for a short time?",
+            "'Şarja takmak' pili doldurmaktır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Gezilecek yerler",
+      "lessons": [
+        [
+          [
+            "Tarihi müze sabahları ziyarete tam olarak saat kaçta açılıyor?",
+            "What time exactly does the historical museum open for visits in the mornings?",
+            "'Ziyarete açılmak' kapılarını açmaktır.",
+            ""
+          ],
+          [
+            "Kişi başı normal yetişkin müze giriş bileti ücreti ne kadardır?",
+            "How much is the normal adult museum entrance ticket fee per person?",
+            "'Giriş bileti' bilet bedelidir.",
+            ""
+          ],
+          [
+            "Öğrenciler ve kalabalık gruplar için özel indirim uygulanıyor mu?",
+            "Is a special discount applied for students and crowded groups?",
+            "'Özel indirim' tenzilattır.",
+            ""
+          ],
+          [
+            "Giriş biletlerini beklemeden gişeden mi yoksa internetten mi temin etmeliyiz?",
+            "Should we obtain the entrance tickets from the box office or from the internet without waiting?",
+            "'Temin etmek' satın almaktır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Rica etsem hepimizin bir arada olduğu bir hatıra fotoğrafı çekebilir misiniz?",
+            "If I may ask, could you take a souvenir photo where all of us are together?",
+            "'Hatıra fotoğrafı' anı karesidir.",
+            ""
+          ],
+          [
+            "Tarihi mekânları gezdiren lisanslı Türkçe rehberli turlarınız bulunuyor mu?",
+            "Do you have licensed Turkish guided tours taking visitors around historical venues?",
+            "'Rehberli tur' guided tour karşılığıdır.",
+            ""
+          ],
+          [
+            "Bu antik şehri keşfetmek için bize özellikle hangi yürüyüş rotasını tavsiye edersiniz?",
+            "Which walking route in particular would you recommend to us to discover this ancient city?",
+            "'Yürüyüş rotası' gezi parkurudur.",
+            ""
+          ],
+          [
+            "Buralarda mutlaka görülmesi gereken en görkemli simge yapılar hangileridir?",
+            "Which are the most magnificent landmark buildings that must definitely be seen around here?",
+            "'Simge yapı' landmark anıttır.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ]
+}

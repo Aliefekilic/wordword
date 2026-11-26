@@ -1,0 +1,812 @@
+{
+ "A1": [
+  {
+   "title": "Giysiler ve renkler",
+   "lessons": [
+    [
+     [
+      "На мне синяя куртка.",
+      "Üzerimde mavi bir ceket var.",
+      "На мне 'üzerimde' demektir; куртка dişil olduğu için синяя de dişil biçimdedir.",
+      "Na mne sinyaya kurtka."
+     ],
+     [
+      "У тебя красивое платье.",
+      "Güzel bir elbisen var.",
+      "Платье nötr bir isimdir, bu yüzden sıfat da красивое nötr biçimde gelir.",
+      "U tebya krasivoye platye."
+     ],
+     [
+      "Я ношу чёрные джинсы.",
+      "Siyah kot pantolon giyiyorum.",
+      "Джинсы hep çoğuldur; bu yüzden sıfat чёрные de çoğul biçimdedir.",
+      "Ya noshu chyornyye dzhinsy."
+     ],
+     [
+      "Эта шапка тёплая.",
+      "Bu bere sıcak tutuyor.",
+      "Эта dişil isimlerle kullanılan 'bu'dur; erkek için этот, nötr için это gelir.",
+      "Eta shapka tyoplaya."
+     ]
+    ],
+    [
+     [
+      "Какого цвета твоя сумка?",
+      "Çantanın rengi ne?",
+      "Какого цвета 'hangi renkte' demektir; цвета genitif hâlindedir.",
+      "Kakovo tsveta tvoya sumka?"
+     ],
+     [
+      "Мне нравится зелёный шарф.",
+      "Yeşil atkıyı beğeniyorum.",
+      "Нравиться ile beğenen kişi datifte (мне), beğenilen şey ise özne olur.",
+      "Mne nravitsya zelyonyy sharf."
+     ],
+     [
+      "Белые кроссовки стоят дорого.",
+      "Beyaz spor ayakkabılar pahalı.",
+      "Кроссовки çoğul olduğu için fiil de çoğul çekilir: стоят.",
+      "Belyye krossovki stoyat dorogo."
+     ],
+     [
+      "Сегодня холодно, надень шапку и перчатки.",
+      "Bugün hava soğuk, bere ve eldiven tak.",
+      "Надень ты için emir kipidir; giysi için надеть fiili kullanılır.",
+      "Segodnya kholodno, naden shapku i perchatki."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Ev ve odalar",
+   "lessons": [
+    [
+     [
+      "Это наша квартира.",
+      "Bu bizim daire.",
+      "Наш iyelik sıfatı cinse göre değişir: наш, наша, наше, наши.",
+      "Eto nasha kvartira."
+     ],
+     [
+      "В квартире три комнаты.",
+      "Dairede üç oda var.",
+      "İki, üç, dört'ten sonra isim tekil genitif alır: комнаты.",
+      "V kvartire tri komnaty."
+     ],
+     [
+      "Кухня маленькая, но светлая.",
+      "Mutfak küçük ama aydınlık.",
+      "Но 'ama' demektir ve her zaman virgülden sonra gelir.",
+      "Kukhnya malenkaya, no svetlaya."
+     ],
+     [
+      "Ванная там, слева.",
+      "Banyo şurada, solda.",
+      "Слева 'solda' demektir; hareket için налево 'sola' kullanılır.",
+      "Vannaya tam, sleva."
+     ]
+    ],
+    [
+     [
+      "В моей комнате есть кровать и стол.",
+      "Odamda bir yatak ve bir masa var.",
+      "Rusçada 'var' demek için есть kullanılır; в моей комнате prepozisyonel hâldedir.",
+      "V moyey komnate yest krovat i stol."
+     ],
+     [
+      "Диван стоит у окна.",
+      "Kanepe pencerenin yanında duruyor.",
+      "У + genitif 'yanında' anlamı verir: окна, окно sözcüğünün genitifidir.",
+      "Divan stoit u okna."
+     ],
+     [
+      "Кошка спит на диване.",
+      "Kedi kanepede uyuyor.",
+      "На + prepozisyonel yer bildirir: на диване 'kanepenin üstünde'.",
+      "Koshka spit na divane."
+     ],
+     [
+      "Мы смотрим телевизор в гостиной.",
+      "Oturma odasında televizyon izliyoruz.",
+      "Гостиная sıfat gibi çekimlenen bir isimdir; в гостиной dişil prepozisyonel biçimidir.",
+      "My smotrim televizor v gostinoy."
+     ]
+    ]
+   ]
+  }
+ ],
+ "A2": [
+  {
+   "title": "Hobiler ve spor",
+   "lessons": [
+    [
+     [
+      "В свободное время я люблю читать и гулять.",
+      "Boş zamanımda okumayı ve gezmeyi severim.",
+      "В свободное время 'boş zamanda' demektir; любить + mastar 'yapmayı sevmek'.",
+      "V svobodnoye vremya ya lyublyu chitat i gulyat."
+     ],
+     [
+      "Раньше я играл в футбол, а теперь хожу в бассейн.",
+      "Eskiden futbol oynardım, şimdi yüzme havuzuna gidiyorum.",
+      "Играть в + akuzatif spor ve oyunlar için kullanılır; раньше ile теперь karşıtlık kurar.",
+      "Ranshe ya igral v futbol, a teper khozhu v basseyn."
+     ],
+     [
+      "Моя сестра занимается танцами уже два года.",
+      "Kız kardeşim iki yıldır dans ediyor.",
+      "Заниматься + enstrümental: танцами; уже два года süregelen bir durumu belirtir.",
+      "Moya sestra zanimayetsya tantsami uzhe dva goda."
+     ],
+     [
+      "Хочешь пойти со мной на концерт в субботу?",
+      "Cumartesi benimle konsere gitmek ister misin?",
+      "Со мной 'benimle' demektir; gün adı için в + akuzatif kullanılır: в субботу.",
+      "Khochesh poyti so mnoy na kontsert v subbotu?"
+     ]
+    ],
+    [
+     [
+      "Мой брат коллекционирует старые монеты.",
+      "Erkek kardeşim eski paralar biriktiriyor.",
+      "Монеты çoğul akuzatiftir; cansız isimlerde akuzatif yalın hâlle aynıdır.",
+      "Moy brat kollektsioniruyet staryye monety."
+     ],
+     [
+      "Мне интересно рисовать, но у меня плохо получается.",
+      "Resim yapmak ilgimi çekiyor ama pek becermiyorum.",
+      "У меня получается 'başarıyorum' demektir; beceri kişisi у меня ile gösterilir.",
+      "Mne interesno risovat, no u menya plokho poluchayetsya."
+     ],
+     [
+      "Вчера мы катались на велосипедах в парке.",
+      "Dün parkta bisiklete bindik.",
+      "Кататься на + prepozisyonel: araçla keyif için gezmek anlamına gelir.",
+      "Vchera my katalis na velosipedakh v parke."
+     ],
+     [
+      "Если завтра будет хорошая погода, поедем на рыбалку.",
+      "Yarın hava güzel olursa balığa gideriz.",
+      "Rusçada koşul cümlesinde de gelecek zaman kullanılır: если будет.",
+      "Yesli zavtra budet khoroshaya pogoda, poyedem na rybalku."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Postane ve banka",
+   "lessons": [
+    [
+     [
+      "Мне нужно отправить посылку в Стамбул.",
+      "İstanbul'a bir koli göndermem gerekiyor.",
+      "Отправить tamamlanmış görünüştür; в + akuzatif yön bildirir.",
+      "Mne nuzhno otpravit posylku v Stambul."
+     ],
+     [
+      "Сколько стоит отправить это письмо за границу?",
+      "Bu mektubu yurt dışına göndermek ne kadar?",
+      "За границу 'yurt dışına' (yön), за границей 'yurt dışında' (yer) demektir.",
+      "Skolko stoit otpravit eto pismo za granitsu?"
+     ],
+     [
+      "Заполните бланк и напишите адрес здесь.",
+      "Formu doldurun ve adresi buraya yazın.",
+      "Заполните ve напишите вы için tamamlanmış görünüşte emir kipidir.",
+      "Zapolnite blank i napishite adres zdes."
+     ],
+     [
+      "Посылка придёт через пять дней.",
+      "Koli beş gün sonra gelir.",
+      "Через + akuzatif 'şu andan itibaren ... sonra' anlamı verir.",
+      "Posylka pridyot cherez pyat dney."
+     ]
+    ],
+    [
+     [
+      "Я хочу открыть счёт в банке.",
+      "Bankada hesap açmak istiyorum.",
+      "Хотеть + mastar; в банке 'bankada' prepozisyonel hâldedir.",
+      "Ya khochu otkryt schyot v banke."
+     ],
+     [
+      "Банкомат не принимает мою карту.",
+      "Bankamatik kartımı kabul etmiyor.",
+      "Dişil akuzatifte -а sonu -у olur: моя карта, мою карту.",
+      "Bankomat ne prinimayet moyu kartu."
+     ],
+     [
+      "Можно обменять евро на рубли?",
+      "Avroyu rubleye çevirebilir miyim?",
+      "Обменять X на Y 'X'i Y ile değiştirmek' demektir; на + akuzatif.",
+      "Mozhno obmenyat yevro na rubli?"
+     ],
+     [
+      "Я потерял карту и хочу её заблокировать.",
+      "Kartımı kaybettim ve bloke ettirmek istiyorum.",
+      "Её dişil 'onu'dur; потерял erkek konuşurken kullanılan geçmiş biçimdir.",
+      "Ya poteryal kartu i khochu yeyo zablokirovat."
+     ]
+    ]
+   ]
+  }
+ ],
+ "B1": [
+  {
+   "title": "Ev kiralama ve komşuluk",
+   "lessons": [
+    [
+     [
+      "Я ищу квартиру, которую можно снять на год.",
+      "Bir yıllığına kiralayabileceğim bir daire arıyorum.",
+      "Которую dişil akuzatiftir, çünkü квартиру ile cins ve hâl bakımından uyuşur.",
+      "Ya ishchu kvartiru, kotoruyu mozhno snyat na god."
+     ],
+     [
+      "В договоре сказано, что коммунальные услуги оплачивает арендатор.",
+      "Sözleşmede aidat ve faturaları kiracının ödediği yazıyor.",
+      "Сказано nötr kısa edilgen sıfat-fiildir; 'yazılmış, denilmiş' anlamına gelir.",
+      "V dogovore skazano, chto kommunal'nyye uslugi oplachivayet arendator."
+     ],
+     [
+      "Залог вернут, если мы не повредим мебель.",
+      "Mobilyalara zarar vermezsek depozito iade edilir.",
+      "Вернут öznesi belirsiz üçüncü çoğul şahıstır ve Türkçedeki edilgen anlamı verir.",
+      "Zalog vernut, yesli my ne povredim mebel'."
+     ],
+     [
+      "Хозяин пообещал починить кран до конца недели.",
+      "Ev sahibi musluğu hafta sonuna kadar tamir edeceğine söz verdi.",
+      "До + genitif 'e kadar' demektir: до конца недели.",
+      "Khozyain poobeshchal pochinit' kran do kontsa nedeli."
+     ]
+    ],
+    [
+     [
+      "Соседи сверху шумят по ночам, и я не могу уснуть.",
+      "Üst komşular geceleri gürültü yapıyor, uyuyamıyorum.",
+      "По ночам: по + çoğul datif tekrarlanan zamanı bildirir, 'geceleri'.",
+      "Sosedi sverkhu shumyat po nocham, i ya ne mogu usnut'."
+     ],
+     [
+      "Не могли бы вы сделать музыку потише?",
+      "Müziği biraz kısar mısınız?",
+      "Не могли бы вы çok nazik bir rica kalıbıdır; потише 'biraz daha sessiz'.",
+      "Ne mogli by vy sdelat' muzyku potishe?"
+     ],
+     [
+      "Мы познакомились с соседкой, когда она принесла нам пирог.",
+      "Komşumuzla, bize turta getirdiğinde tanıştık.",
+      "Познакомиться с + enstrümental: с соседкой, yani 'komşuyla tanışmak'.",
+      "My poznakomilis' s sosedkoy, kogda ona prinesla nam pirog."
+     ],
+     [
+      "Хорошо, что в нашем доме есть лифт, ведь мы живём на девятом этаже.",
+      "Evimizde asansör olması iyi, çünkü dokuzuncu katta oturuyoruz.",
+      "Sıra sayıları sıfat gibi çekilir: на девятом этаже prepozisyonel hâldedir.",
+      "Khorosho, chto v nashem dome yest' lift, ved' my zhivyom na devyatom etazhe."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Şikâyet ve iade",
+   "lessons": [
+    [
+     [
+      "Я купил этот чайник на прошлой неделе, но он уже не работает.",
+      "Bu çaydanlığı geçen hafta aldım ama artık çalışmıyor.",
+      "На прошлой неделе: zaman bildiren на + prepozisyonel, 'geçen hafta'.",
+      "Ya kupil etot chaynik na proshloy nedele, no on uzhe ne rabotayet."
+     ],
+     [
+      "Можно ли вернуть товар, если он мне не подошёл?",
+      "Ürün bana uymadıysa iade edebilir miyim?",
+      "Можно ли 'mümkün mü' demenin biraz daha resmî bir yoludur; подошёл 'uydu, yaradı'.",
+      "Mozhno li vernut' tovar, yesli on mne ne podoshyol?"
+     ],
+     [
+      "Сохраните чек: без него деньги вам не вернут.",
+      "Fişi saklayın, onsuz paranız iade edilmez.",
+      "Edat sonrası zamirin başına н- gelir: без него (без + genitif).",
+      "Sokhranite chek: bez nego den'gi vam ne vernut."
+     ],
+     [
+      "К сожалению, на этот товар гарантия не распространяется.",
+      "Maalesef bu ürünü garanti kapsamıyor.",
+      "Распространяться на + akuzatif 'kapsamak' demektir; Türkçeden farklı olarak ürün akuzatiftedir.",
+      "K sozhaleniyu, na etot tovar garantiya ne rasprostranyayetsya."
+     ]
+    ],
+    [
+     [
+      "Я хотел бы подать жалобу на качество обслуживания.",
+      "Hizmet kalitesi hakkında şikâyette bulunmak istiyorum.",
+      "Хотел бы şart kipiyle nazik bir istektir; жалоба на + akuzatif 'şikâyet'.",
+      "Ya khotel by podat' zhalobu na kachestvo obsluzhivaniya."
+     ],
+     [
+      "Вместо заказанной пиццы нам принесли совсем другую.",
+      "Sipariş ettiğimiz pizza yerine bize tamamen başka bir pizza getirdiler.",
+      "Вместо + genitif 'yerine'; заказанной edilgen sıfat-fiildir, 'sipariş edilmiş'.",
+      "Vmesto zakazannoy pitstsy nam prinesli sovsem druguyu."
+     ],
+     [
+      "Менеджер извинился и предложил скидку на следующий заказ.",
+      "Müdür özür diledi ve bir sonraki siparişte indirim önerdi.",
+      "Извиниться her zaman -ся ile kullanılır ve 'özür dilemek' anlamına gelir.",
+      "Menedzher izvinilsya i predlozhil skidku na sleduyushchiy zakaz."
+     ],
+     [
+      "Если проблему не решат, я обращусь в службу защиты прав потребителей.",
+      "Sorun çözülmezse tüketici hakları koruma servisine başvuracağım.",
+      "Обратиться в + akuzatif 'bir kuruma başvurmak'; не решат belirsiz özneli üçüncü çoğuldur.",
+      "Yesli problemu ne reshat, ya obrashchus' v sluzhbu zashchity prav potrebiteley."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Kitap, film ve müzik",
+   "lessons": [
+    [
+     [
+      "Недавно я прочитал роман, который невозможно было отложить.",
+      "Geçenlerde elimden bırakamadığım bir roman okudum.",
+      "Невозможно было + mastar geçmişte 'imkânsızdı' demektir; отложить 'kenara koymak'.",
+      "Nedavno ya prochital roman, kotoryy nevozmozhno bylo otlozhit'."
+     ],
+     [
+      "Фильм оказался интереснее, чем я ожидал.",
+      "Film beklediğimden daha ilginç çıktı.",
+      "Оказаться 'ortaya çıkmak' demektir; чем я ожидал 'beklediğimden' karşılaştırmasını kurar.",
+      "Fil'm okazalsya interesneye, chem ya ozhidal."
+     ],
+     [
+      "Мне больше нравятся книги, по которым потом снимают фильмы.",
+      "Daha çok, sonradan filme çekilen kitapları severim.",
+      "Снимать фильм по книге 'kitaba dayanarak film çekmek' demektir; по + datif.",
+      "Mne bol'she nravyatsya knigi, po kotorym potom snimayut fil'my."
+     ],
+     [
+      "Я не любитель классики, зато обожаю джаз.",
+      "Klasik müzik meraklısı değilim ama caza bayılırım.",
+      "Зато 'ama karşılığında' demektir; bir eksikliği başka bir artıyla dengeler.",
+      "Ya ne lyubitel' klassiki, zato obozhayu dzhaz."
+     ]
+    ],
+    [
+     [
+      "Билеты на концерт раскупили за один день.",
+      "Konser biletleri bir günde tükendi.",
+      "За + akuzatif 'içinde' anlamı verir; раскупили öznesi belirsiz çoğul şahıstır.",
+      "Bilety na kontsert raskupili za odin den'."
+     ],
+     [
+      "Этот певец популярен не только в России, но и за рубежом.",
+      "Bu şarkıcı yalnızca Rusya'da değil yurt dışında da popüler.",
+      "Не только ..., но и ... 'yalnızca ... değil, ... da' kalıbıdır; популярен kısa sıfattır.",
+      "Etot pevets populyaren ne tol'ko v Rossii, no i za rubezhom."
+     ],
+     [
+      "Пока я слушал музыку, я совсем забыл о времени.",
+      "Müzik dinlerken zamanı tamamen unuttum.",
+      "Забыть о + prepozisyonel 'bir şeyi unutmak'; пока eşzamanlı eylemi bildirir.",
+      "Poka ya slushal muzyku, ya sovsem zabyl o vremeni."
+     ],
+     [
+      "Посоветуйте что-нибудь почитать на русском языке для начинающих.",
+      "Rusça başlangıç seviyesi için okunacak bir şey önerir misiniz?",
+      "-нибудь 'herhangi' anlamı katar; почитать 'biraz okumak'.",
+      "Posovetuyte chto-nibud' pochitat' na russkom yazyke dlya nachinayushchikh."
+     ]
+    ]
+   ]
+  }
+ ],
+ "B2": [
+  {
+   "title": "Medya ve sosyal medya",
+   "lessons": [
+    [
+     [
+      "Социальные сети превратились в основной источник новостей для молодёжи.",
+      "Sosyal ağlar gençler için başlıca haber kaynağına dönüştü.",
+      "Превратиться в + akuzatif 'dönüşmek' demektir; fiil -ся ile biter.",
+      "Sotsial'nyye seti prevratilis' v osnovnoy istochnik novostey dlya molodyozhi."
+     ],
+     [
+      "Алгоритмы подбирают контент так, что мы редко видим мнения, отличные от наших.",
+      "Algoritmalar içeriği öyle seçiyor ki bizimkinden farklı görüşleri nadiren görüyoruz.",
+      "Отличные от + genitif 'şundan farklı' demektir; так, что 'öyle ki' sonucu bağlar.",
+      "Algoritmy podbirayut kontent tak, chto my redko vidim mneniya, otlichnyye ot nashikh."
+     ],
+     [
+      "Прежде чем делиться сенсационной новостью, следует проверить, не фейк ли это.",
+      "Sansasyonel bir haberi paylaşmadan önce sahte olup olmadığını kontrol etmek gerekir.",
+      "Не ... ли 'acaba ... değil mi' diye dolaylı soru kurar; следует + mastar 'gerekir'.",
+      "Prezhde chem delit'sya sensatsionnoy novost'yu, sleduyet proverit', ne feyk li eto."
+     ],
+     [
+      "Журналисты вынуждены гнаться за кликами, из-за чего страдает качество материалов.",
+      "Gazeteciler tıklanma peşinde koşmak zorunda kalıyor, bu yüzden içeriklerin kalitesi düşüyor.",
+      "Из-за чего 'bu yüzden' önceki cümlenin tamamına gönderme yapar.",
+      "Zhurnalisty vynuzhdeny gnat'sya za klikami, iz-za chego stradayet kachestvo materialov."
+     ]
+    ],
+    [
+     [
+      "Нельзя безоговорочно доверять информации, у которой нет указанного источника.",
+      "Kaynağı belirtilmemiş bilgiye koşulsuz güvenilmez.",
+      "Доверять + datif ister: информации; у которой нет 'ki ... yok' anlamındadır.",
+      "Nel'zya bezogovorochno doveryat' informatsii, u kotoroy net ukazannovo istochnika."
+     ],
+     [
+      "Блогеры, у которых миллионы подписчиков, фактически формируют общественное мнение.",
+      "Milyonlarca takipçisi olan blog yazarları fiilen kamuoyunu şekillendiriyor.",
+      "У которых 'ki onların ... var' demektir ve sahiplik bildiren ilgi cümlesi kurar.",
+      "Blogery, u kotorykh milliony podpischikov, fakticheski formiruyut obshchestvennoye mneniye."
+     ],
+     [
+      "Не успел вспыхнуть скандал, как о нём уже писали все издания.",
+      "Skandal patlak verir vermez bütün yayınlar bunu yazmaya başlamıştı bile.",
+      "Не успел ..., как ... 'henüz ... olmuştu ki' kalıbıdır; о нём prepozisyonel zamirdir.",
+      "Ne uspel vspykhnut' skandal, kak o nyom uzhe pisali vse izdaniya."
+     ],
+     [
+      "Хотя реклама и кажется безобидной, она незаметно влияет на наши решения.",
+      "Reklam zararsız görünse de kararlarımızı fark ettirmeden etkiler.",
+      "Влиять на + akuzatif 'etkilemek' demektir; хотя 'her ne kadar' anlamındadır.",
+      "Khotya reklama i kazhetsya bezobidnoy, ona nezametno vliyayet na nashi resheniya."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Kişisel finans ve yatırım",
+   "lessons": [
+    [
+     [
+      "Эксперты советуют откладывать не менее десяти процентов от дохода.",
+      "Uzmanlar gelirin en az yüzde onunu kenara koymayı öneriyor.",
+      "Советовать + mastar; genel öğütte bitmemiş görünüş (откладывать) tercih edilir.",
+      "Eksperty sovetuyut otkladyvat' ne meneye desyati protsentov ot dokhoda."
+     ],
+     [
+      "Из-за инфляции сбережения, лежащие на счёте, постепенно обесцениваются.",
+      "Enflasyon yüzünden hesapta duran birikimler giderek değer kaybediyor.",
+      "Лежащие şimdiki zaman sıfat-fiilidir; 'duran' anlamında isme bağlanır.",
+      "Iz-za inflyatsii sberezheniya, lezhashchiye na schyote, postepenno obestsenivayutsya."
+     ],
+     [
+      "Брать кредит имеет смысл только тогда, когда вы уверены, что сможете его погасить.",
+      "Kredi çekmenin anlamı ancak geri ödeyebileceğinizden emin olduğunuzda vardır.",
+      "Иметь смысл + mastar 'anlamlı olmak'; только тогда, когда 'ancak ... zaman'.",
+      "Brat' kredit imeyet smysl tol'ko togda, kogda vy uvereny, chto smozhete yego pogasit'."
+     ],
+     [
+      "Диверсификация портфеля помогает снизить риски, не жертвуя доходностью.",
+      "Portföy çeşitlendirmesi getiriden fedakârlık etmeden riski azaltmaya yardım eder.",
+      "Жертвуя zarf-fiildir; жертвовать + enstrümental 'bir şeyden fedakârlık etmek'.",
+      "Diversifikatsiya portfelya pomogayet snizit' riski, ne zhertvuya dokhodnost'yu."
+     ]
+    ],
+    [
+     [
+      "Если бы я начал копить раньше, сейчас у меня была бы подушка безопасности.",
+      "Daha erken birikim yapmaya başlasaydım şimdi bir güvencem olurdu.",
+      "Подушка безопасности mecazen 'mali güvence, acil durum fonu' anlamına gelir.",
+      "Yesli by ya nachal kopit' ran'she, seychas u menya byla by podushka bezopasnosti."
+     ],
+     [
+      "Цены на жильё выросли настолько, что многим молодым семьям ипотека недоступна.",
+      "Konut fiyatları o kadar arttı ki birçok genç aile için mortgage erişilemez hâle geldi.",
+      "Kişi datiftedir (многим семьям); недоступна kısa sıfat olarak ipoteka ile uyuşur.",
+      "Tseny na zhil'yo vyrosli nastol'ko, chto mnogim molodym sem'yam ipoteka nedostupna."
+     ],
+     [
+      "Налоговый вычет позволяет вернуть часть денег, потраченных на лечение или учёбу.",
+      "Vergi indirimi, tedaviye ya da eğitime harcanan paranın bir kısmını geri almaya olanak tanır.",
+      "Потраченных geçmiş edilgen sıfat-fiildir; денег çoğul genitif olduğu için bu biçimde gelir.",
+      "Nalogovyy vychet pozvolyayet vernut' chast' deneg, potrachennykh na lecheniye ili uchyobu."
+     ],
+     [
+      "Прежде чем вкладывать деньги, нужно понимать, за счёт чего обещана высокая доходность.",
+      "Para yatırmadan önce yüksek getirinin neye dayanarak vaat edildiğini anlamak gerekir.",
+      "За счёт + genitif 'sayesinde, ... karşılığında' demektir; обещана kısa edilgen biçimdir.",
+      "Prezhde chem vkladyvat' den'gi, nuzhno ponimat', za schyot chego obeshchana vysokaya dokhodnost'."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Kültürler arası iletişim",
+   "lessons": [
+    [
+     [
+      "То, что в одной стране считается вежливым, в другой может показаться грубым.",
+      "Bir ülkede nazik sayılan şey bir başkasında kaba görünebilir.",
+      "То, что 'şey ki' demektir ve cümleyi özne yapar; считаться + enstrümental 'sayılmak'.",
+      "To, chto v odnoy strane schitayetsya vezhlivym, v drugoy mozhet pokazat'sya grubym."
+     ],
+     [
+      "Переехав в другую страну, я столкнулся с языковым барьером и непривычными обычаями.",
+      "Başka bir ülkeye taşınınca dil bariyeri ve alışılmadık âdetlerle karşılaştım.",
+      "Переехав zarf-fiildir; столкнуться с + enstrümental 'ile karşılaşmak' demektir.",
+      "Pereyekhav v druguyu stranu, ya stolknulsya s yazykovym bar'yerom i neprivychnymi obychayami."
+     ],
+     [
+      "Дело не только в словах: жесты и интонация нередко говорят больше.",
+      "Mesele yalnızca sözcüklerde değil: jestler ve tonlama çoğu zaman daha fazlasını söyler.",
+      "Дело в + prepozisyonel 'mesele şudur ki' anlamında kullanılır.",
+      "Delo ne tol'ko v slovakh: zhesty i intonatsiya neredko govoryat bol'she."
+     ],
+     [
+      "Чтобы избежать недоразумений, полезно заранее узнать, как принято вести себя в гостях.",
+      "Yanlış anlamalardan kaçınmak için misafirlikte nasıl davranıldığını önceden öğrenmek yararlıdır.",
+      "Принято 'âdet olan, uygun görülen' demektir ve toplumsal normu anlatır.",
+      "Chtoby izbezhat' nedorazumeniy, polezno zaraneye uznat', kak prinyato vesti sebya v gostyakh."
+     ]
+    ],
+    [
+     [
+      "Многие русские считают, что приходить в гости с пустыми руками неприлично.",
+      "Birçok Rus, misafirliğe eli boş gitmeyi ayıp sayar.",
+      "С пустыми руками 'eli boş' demektir; неприлично kişisiz yüklemdir.",
+      "Mnogiye russkiye schitayut, chto prikhodit' v gosti s pustymi rukami neprilichno."
+     ],
+     [
+      "Прямота в общении ценится здесь выше, чем умение уклоняться от острых тем.",
+      "Burada iletişimde açık sözlülük, hassas konulardan sıyrılma becerisinden daha çok değer görür.",
+      "Ценится -ся ile edilgen anlam verir; выше, чем 'daha yüksek ... -den'.",
+      "Pryamota v obshchenii tsenitsya zdes' vyshe, chem umeniye uklonyat'sya ot ostrykh tem."
+     ],
+     [
+      "Я привык к тому, что соседи здороваются даже с незнакомыми людьми.",
+      "Komşuların tanımadıkları insanlara bile selam vermesine alıştım.",
+      "Привыкнуть к тому, что ... 'şuna alışmak' için к + datif kullanılır.",
+      "Ya privyk k tomu, chto sosedi zdorovayutsya dazhe s neznakomymi lyud'mi."
+     ],
+     [
+      "Какими бы разными мы ни были, нас объединяет желание понять друг друга.",
+      "Ne kadar farklı olursak olalım, bizi birbirimizi anlama isteği birleştirir.",
+      "Какими бы ... ни 'ne kadar ... olursa olsun' demektir; ни kelimesi olumsuzluk değildir.",
+      "Kakimi by raznymi my ni byli, nas obyedinyayet zhelaniye ponyat' drug druga."
+     ]
+    ]
+   ]
+  }
+ ],
+ "C1": [
+  {
+   "title": "Felsefe ve etik ikilemler",
+   "lessons": [
+    [
+     [
+      "Нравственный выбор редко сводится к противостоянию добра и зла; чаще приходится выбирать из двух зол.",
+      "Ahlaki seçim nadiren iyi ile kötünün çatışmasına indirgenir; çoğu zaman iki kötüden birini seçmek gerekir.",
+      "Сводиться к + datif 'indirgenmek'; приходится + mastar zorunluluk bildirir.",
+      "Nravstvennyy vybor redko svoditsya k protivostoyaniyu dobra i zla; chashche prikhoditsya vybirat' iz dvukh zol."
+     ],
+     [
+      "Если цель оправдывает средства, то где проходит граница, за которой начинается произвол?",
+      "Amaç araçları meşrulaştırıyorsa keyfîliğin başladığı sınır nerede?",
+      "За которой: за + enstrümental 'ötesinde'; граница dişil olduğu için которой dişildir.",
+      "Yesli tsel' opravdyvayet sredstva, to gde prokhodit granitsa, za kotoroy nachinayetsya proizvol?"
+     ],
+     [
+      "Нельзя требовать от человека добродетели, не создав условий, в которых она возможна.",
+      "Erdemin mümkün olduğu koşulları yaratmadan insandan erdem beklenemez.",
+      "Не создав olumsuz zarf-fiildir; требовать от + genitif 'birinden talep etmek'.",
+      "Nel'zya trebovat' ot cheloveka dobrodeteli, ne sozdav usloviy, v kotorykh ona vozmozhna."
+     ],
+     [
+      "Свобода воли — это иллюзия или то, без чего ответственность теряет смысл?",
+      "İrade özgürlüğü bir yanılsama mı, yoksa onsuz sorumluluğun anlamını yitirdiği bir şey mi?",
+      "То, без чего 'onsuz olmayan şey' demektir; без + genitif, что genitifte чего olur.",
+      "Svoboda voli — eto illyuziya ili to, bez chego otvetstvennost' teryayet smysl?"
+     ]
+    ],
+    [
+     [
+      "Моральная позиция, не подкреплённая поступками, остаётся лишь красивой декларацией.",
+      "Eylemlerle desteklenmeyen ahlaki tutum, güzel bir beyandan öteye geçmez.",
+      "Не подкреплённая olumsuz edilgen sıfat-fiildir; остаётся + enstrümental 'olarak kalır'.",
+      "Moral'naya pozitsiya, ne podkreplyonnaya postupkami, ostayotsya lish' krasivoy deklaratsiyey."
+     ],
+     [
+      "Ссылаясь на обстоятельства, мы нередко снимаем с себя ответственность за собственный выбор.",
+      "Koşullara başvurarak çoğu zaman kendi seçimimizin sorumluluğunu üzerimizden atarız.",
+      "Снимать с себя ответственность 'sorumluluğu üzerinden atmak' sabit bir kalıptır.",
+      "Ssylayas' na obstoyatel'stva, my neredko snimayem s sebya otvetstvennost' za sobstvennyy vybor."
+     ],
+     [
+      "Даже самый убедительный довод не освобождает нас от обязанности проверить его допущения.",
+      "En ikna edici argüman bile bizi varsayımlarını sınama yükümlülüğünden kurtarmaz.",
+      "Освобождать от + genitif 'bir yükümlülükten kurtarmak' demektir: от обязанности.",
+      "Dazhe samyy ubeditel'nyy dovod ne osvobozhdayet nas ot obyazannosti proverit' yego dopushcheniya."
+     ],
+     [
+      "Этика начинается там, где заканчивается удобство.",
+      "Etik, rahatlığın bittiği yerde başlar.",
+      "Там, где 'tam olarak şu yerde' diyen ilgi yapısı, aforizmalarda sık kullanılır.",
+      "Etika nachinayetsya tam, gde zakanchivayetsya udobstvo."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Resmî ve gündelik üslup",
+   "lessons": [
+    [
+     [
+      "В разговорной речи мы скажем «давай на ты», а в официальной обстановке сохраняем обращение на «вы».",
+      "Konuşma dilinde \"senli benli olalım\" deriz, resmî ortamda ise \"siz\" hitabını koruruz.",
+      "Давай на «ты» 'senli benli olalım' demektir; обращение на «вы» 'siz diye hitap'.",
+      "V razgovornoy rechi my skazhem \"davay na ty\", a v ofitsial'noy obstanovke sokhranyayem obrashcheniye na \"vy\"."
+     ],
+     [
+      "Вместо разговорного «чё» в деловом письме уместно написать «что», а вместо «короче» — «таким образом».",
+      "Gündelik \"чё\" yerine iş yazışmasında \"что\", \"короче\" yerine ise \"таким образом\" yazmak yerindedir.",
+      "Уместно 'yerinde, uygun' anlamında kişisiz bir yüklemdir; вместо + genitif 'yerine'.",
+      "Vmesto razgovornovo \"chyo\" v delovom pis'me umestno napisat' \"chto\", a vmesto \"koroche\" — \"takim obrazom\"."
+     ],
+     [
+      "Фраза «я вынужден отказаться» звучит сдержаннее и весомее, чем простое «не хочу».",
+      "\"Reddetmek zorundayım\" ifadesi sade \"istemiyorum\"dan daha ölçülü ve ağır durur.",
+      "Вынужден 'mecbur kalmış' demektir; erkek konuşur, kadın için вынуждена denir.",
+      "Fraza \"ya vynuzhden otkazat'sya\" zvuchit sderzhanneye i vesomeye, chem prostoye \"ne khochu\"."
+     ],
+     [
+      "Канцеляризмы вроде «в целях осуществления» утяжеляют текст, и хороший редактор их безжалостно вычёркивает.",
+      "\"В целях осуществления\" gibi bürokratik kalıplar metni ağırlaştırır; iyi bir editör bunları acımasızca çizer.",
+      "Канцеляризм resmî yazışma dilinin kalıplaşmış ifadesidir; их akuzatif çoğul 'onları'.",
+      "Kantselyarizmy vrode \"v tselyakh osushchestvleniya\" utyazhelyayut tekst, i khoroshiy redaktor ikh bezzhalostno vycherkivayet."
+     ]
+    ],
+    [
+     [
+      "Обращение «товарищ» сегодня воспринимается либо как ирония, либо как дань истории.",
+      "\"Товарищ\" hitabı bugün ya ironi ya da tarihe bir saygı olarak algılanır.",
+      "Либо ... либо ... 'ya ... ya da' demektir; воспринимается как 'olarak algılanır'.",
+      "Obrashcheniye \"tovarishch\" segodnya vosprinimayetsya libo kak ironiya, libo kak dan' istorii."
+     ],
+     [
+      "К старшим по возрасту принято обращаться по имени и отчеству, даже если вы давно знакомы.",
+      "Yaşça büyüklere, uzun zamandır tanışsanız bile ad ve baba adıyla hitap etmek âdettir.",
+      "Отчество baba adından türeyen ara addır; по + datif 'ile' anlamıyla hitap biçimini gösterir.",
+      "K starshim po vozrastu prinyato obrashchat'sya po imeni i otchestvu, dazhe yesli vy davno znakomy."
+     ],
+     [
+      "В электронном письме коллеге допустим непринуждённый тон, но начальству лучше писать строже.",
+      "Meslektaşa yazılan e-postada rahat bir ton kabul edilebilir, ama üstlere daha ciddi yazmak daha iyidir.",
+      "Допустим 'kabul edilebilir' anlamında kısa sıfattır; коллеге ve начальству alıcıyı datifle gösterir.",
+      "V elektronnom pis'me kollege dopustim neprinuzhdyonnyy ton, no nachal'stvu luchshe pisat' strozhe."
+     ],
+     [
+      "Сленг молодёжи быстро устаревает: слово, ещё вчера казавшееся модным, сегодня вызывает улыбку.",
+      "Gençlerin argosu çabuk eskir: daha dün moda görünen sözcük bugün gülümseme uyandırıyor.",
+      "Казавшееся geçmiş zaman sıfat-fiilidir; 'görünmüş olan' anlamıyla slovo ile uyuşur.",
+      "Sleng molodyozhi bystro ustarevayet: slovo, yeshchyo vchera kazavsheyesya modnym, segodnya vyzyvayet ulybku."
+     ]
+    ]
+   ]
+  }
+ ],
+ "C2": [
+  {
+   "title": "Retorik ve polemik",
+   "lessons": [
+    [
+     [
+      "Риторический вопрос не требует ответа: он придаёт утверждению вид сомнения и тем самым лишает оппонента возможности возразить.",
+      "Retorik soru cevap istemez; ifadeye şüphe görünümü verir ve böylece karşı tarafın itiraz etme imkânını elinden alır.",
+      "Лишать + akuzatif + genitif 'birini bir şeyden yoksun bırakmak'; тем самым 'bununla'.",
+      "Ritoricheskiy vopros ne trebuyet otveta: on pridayot utverzhdeniyu vid somneniya i tem samym lishayet opponenta vozmozhnosti vozrazit'."
+     ],
+     [
+      "Умелый полемист переформулирует довод противника так, чтобы тот стал заведомо уязвимым.",
+      "Usta bir polemikçi, rakibin argümanını baştan savunmasız kalacak biçimde yeniden ifade eder.",
+      "Так, чтобы + geçmiş biçim (стал) 'öyle ki ... olsun' diye amaç ve sonuç bildirir.",
+      "Umelyy polemist pereformuliruyet dovod protivnika tak, chtoby tot stal zavedomo uyazvimym."
+     ],
+     [
+      "Апелляция к авторитету подменяет аргумент: «так считает профессор» ещё не означает «так оно и есть».",
+      "Otoriteye başvurmak argümanın yerini alır: \"profesör öyle düşünüyor\" henüz \"gerçekten de öyle\" demek değildir.",
+      "Так оно и есть 'gerçekten de öyle' demektir; оно burada vurgu için konmuştur.",
+      "Apellyatsiya k avtoritetu podmenyayet argument: \"tak schitayet professor\" yeshchyo ne oznachayet \"tak ono i yest'\"."
+     ],
+     [
+      "Ирония — оружие обоюдоострое: слушатель, не уловивший подтекста, принимает насмешку за похвалу.",
+      "İroni iki ucu keskin bir silahtır: alt metni yakalayamayan dinleyici alayı övgü sanır.",
+      "Принимать X за Y 'X'i Y sanmak' demektir; не уловивший olumsuz sıfat-fiildir.",
+      "Ironiya — oruzhiye oboyudoostroye: slushatel', ne ulovivshiy podteksta, prinimayet nasmeshku za pokhvalu."
+     ]
+    ],
+    [
+     [
+      "Намеренный повтор, к которому прибегает оратор, служит средством нарастающего напряжения.",
+      "Hatibin başvurduğu kasıtlı tekrar, artan gerilimin aracı olarak işler.",
+      "Прибегать к + datif 'başvurmak' demektir; к которому повтор ile uyuşur.",
+      "Namerennyy povtor, k kotoromu pribegayet orator, sluzhit sredstvom narastayushchevo napryazheniya."
+     ],
+     [
+      "Давление на жалость — приём старый, но всё ещё безотказный: он обезоруживает прежде, чем успеваешь возразить.",
+      "Acımaya oynamak eski ama hâlâ işe yarayan bir hamledir: daha itiraz edemeden insanı silahsızlandırır.",
+      "Успеваешь ikinci tekil şahıstır ama genel kişiyi anlatır; обезоруживать 'silahsızlandırmak'.",
+      "Davleniye na zhalost' — priyom staryy, no vsyo yeshchyo bezotkaznyy: on obezoruzhivayet prezhde, chem uspevayesh' vozrazit'."
+     ],
+     [
+      "Сказав «при всём уважении», оратор обычно собирается сказать нечто совершенно неуважительное.",
+      "\"Bütün saygımla\" diyen hatip genellikle son derece saygısız bir şey söylemeye hazırlanır.",
+      "Нечто 'bir şey' demektir ve yüksek üsluba aittir; собираться + mastar 'niyetlenmek'.",
+      "Skazav \"pri vsyom uvazhenii\", orator obychno sobirayetsya skazat' nechto sovershenno neuvazhitel'noye."
+     ],
+     [
+      "Подлинное красноречие измеряется не обилием слов, а умением вовремя замолчать.",
+      "Gerçek belagat sözcük bolluğuyla değil, zamanında susabilme becerisiyle ölçülür.",
+      "Измеряется + enstrümental: 'ile ölçülür'; не ..., а ... karşıtlık kurar.",
+      "Podlinnoye krasnorechiye izmeryayetsya ne obiliyem slov, a umeniyem vovremya zamolchat'."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "İma ve örtük anlam",
+   "lessons": [
+    [
+     [
+      "«Ну, это интересный выбор», — сказал он, и по тону было ясно, что выбор ему не понравился.",
+      "\"Eh, ilginç bir seçim\" dedi; tondan seçimi beğenmediği belliydi.",
+      "Интересный burada nezaket kılıfında bir eleştiridir; не понравился: ему datifle kişiyi gösterir.",
+      "\"Nu, eto interesnyy vybor\", — skazal on, i po tonu bylo yasno, chto vybor yemu ne ponravilsya."
+     ],
+     [
+      "Фраза «мы вам перезвоним» в устах работодателя нередко означает вежливый отказ.",
+      "İşverenin ağzından \"size geri döneriz\" çoğu zaman kibar bir ret anlamına gelir.",
+      "В устах + genitif 'ağzından' demektir ve yüksek üsluba ait bir kalıptır.",
+      "Fraza \"my vam perezvonim\" v ustakh rabotodatelya neredko oznachayet vezhlivyy otkaz."
+     ],
+     [
+      "Одно и то же «ладно» может прозвучать как согласие, смирение или скрытый упрёк.",
+      "Aynı \"ладно\" sözcüğü kabul, boyun eğme ya da gizli bir sitem gibi duyulabilir.",
+      "Одно и то же 'aynı şey' demektir; прозвучать tamamlanmış görünüşle 'tınlamak' anlamındadır.",
+      "Odno i to zhe \"ladno\" mozhet prozvuchat' kak soglasiye, smireniye ili skrytyy upryok."
+     ],
+     [
+      "Ему не отказали прямо, но в сухом «рассмотрим вашу заявку» слышалось нежелание продолжать разговор.",
+      "Ona doğrudan ret verilmedi, ama \"başvurunuzu değerlendireceğiz\" gibi kuru bir cümlede konuşmayı sürdürme isteksizliği seziliyordu.",
+      "Отказать кому 'birine ret vermek' datif ister; слышалось kişisiz geçmiş zamandır.",
+      "Yemu ne otkazali pryamo, no v sukhom \"rassmotrim vashu zayavku\" slyshalos' nezhelaniye prodolzhat' razgovor."
+     ]
+    ],
+    [
+     [
+      "Умолчание порой красноречивее признания: то, о чём не сказано, читатель достраивает сам.",
+      "Söylememek bazen itiraftan daha çok şey anlatır: söylenmeyeni okur kendisi tamamlar.",
+      "То, о чём 'söz edilmeyen şey' demektir; красноречивее karşılaştırma biçimidir.",
+      "Umolchaniye poroy krasnorechiveye priznaniya: to, o chyom ne skazano, chitatel' dostraivayet sam."
+     ],
+     [
+      "Между «упрямый» и «настойчивый» разница не в фактах, а в том, симпатизируем ли мы человеку.",
+      "\"İnatçı\" ile \"azimli\" arasındaki fark olgularda değil, o kişiye sempati duyup duymadığımızdadır.",
+      "Разница в + prepozisyonel 'fark ...'dedir; ли dolaylı soruda 'olup olmadığı' anlamı verir.",
+      "Mezhdu \"upryamyy\" i \"nastoychivyy\" raznitsa ne v faktakh, a v tom, simpatiziruyem li my cheloveku."
+     ],
+     [
+      "Говорящий, назвавший провал «непростым опытом», явно надеется смягчить удар и сохранить лицо.",
+      "Başarısızlığa \"kolay olmayan bir deneyim\" diyen konuşmacı, açıkça darbeyi yumuşatmayı ve yüzünü korumayı umuyor.",
+      "Сохранить лицо 'itibarını korumak' sabit bir kalıptır; назвавший 'adlandırmış olan' demektir.",
+      "Govoryashchiy, nazvavshiy proval \"neprostym opytom\", yavno nadeyetsya smyagchit' udar i sokhranit' litso."
+     ],
+     [
+      "Недомолвки, паузы и многозначительные взгляды часто говорят собеседнику больше, чем самая подробная речь.",
+      "Yarım bırakılan sözler, duraksamalar ve anlamlı bakışlar çoğu zaman en ayrıntılı konuşmadan daha fazlasını anlatır.",
+      "Недомолвка 'yarım bırakılmış, ima edilen söz' demektir; больше, чем 'olduğundan fazla' karşılaştırır.",
+      "Nedomolvki, pauzy i mnogoznachitel'nyye vzglyady chasto govoryat sobesedniku bol'she, chem samaya podrobnaya rech'."
+     ]
+    ]
+   ]
+  }
+ ]
+}

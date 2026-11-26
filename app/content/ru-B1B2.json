@@ -1,0 +1,576 @@
+{
+ "B1": [
+  {
+   "title": "İş görüşmesi ve iş hayatı",
+   "lessons": [
+    [
+     [
+      "Я хочу работать в вашей компании.",
+      "Sizin şirketinizde çalışmak istiyorum.",
+      "В вашей компании: в + prepozisyonel hâli (предложный), sonek -и.",
+      "Ya khochu rabotat' v vashey kompanii."
+     ],
+     [
+      "Вчера я отправил резюме и ждал ответа.",
+      "Dün özgeçmişimi gönderdim ve cevap bekledim.",
+      "Отправил tamamlanmış, ждал süreç bildiren bitmemiş görünüştür.",
+      "Vchera ya otpravil rezyume i zhdal otveta."
+     ],
+     [
+      "Когда меня пригласили на собеседование, я очень обрадовался.",
+      "Beni görüşmeye çağırdıklarında çok sevindim.",
+      "Когда ile zaman yan cümlesi kurulur; на + akuzatif yönü gösterir.",
+      "Kogda menya priglasili na sobesedovaniye, ya ochen' obradovalsya."
+     ],
+     [
+      "Если вы возьмёте меня на работу, я буду стараться каждый день.",
+      "Beni işe alırsanız her gün çabalayacağım.",
+      "Если + gelecek zaman; ana cümlede буду + bitmemiş mastar gelir.",
+      "Yesli vy voz'myote menya na rabotu, ya budu starat'sya kazhdyy den'."
+     ]
+    ],
+    [
+     [
+      "Мой начальник просит меня прийти пораньше.",
+      "Müdürüm benden biraz erken gelmemi istiyor.",
+      "Просить + akuzatif + mastar; прийти ön ekli hareket fiilidir.",
+      "Moy nachal'nik prosit menya priyti poran'she."
+     ],
+     [
+      "Я работаю в офисе, но иногда работаю дома.",
+      "Ofiste çalışıyorum ama ara sıra evde çalışıyorum.",
+      "В офисе: prepozisyonel hâli (предложный) -е eki ile kurulur.",
+      "Ya rabotayu v ofise, no inogda rabotayu doma."
+     ],
+     [
+      "Мне нужно закончить отчёт до того, как придёт клиент.",
+      "Müşteri gelmeden önce raporu bitirmem gerekiyor.",
+      "До того как + tamamlanmış gelecek, Türkçedeki -meden önce gibidir.",
+      "Mne nuzhno zakonchit' otchyot do togo, kak pridyot kliyent."
+     ],
+     [
+      "Зарплата у меня небольшая, зато коллеги очень дружные.",
+      "Maaşım yüksek değil ama iş arkadaşlarım çok dostane.",
+      "Зато, olumsuzluğu dengeleyen artı için kullanılan bağlaçtır.",
+      "Zarplata u menya nebol'shaya, zato kollegi ochen' druzhnyye."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Okul ve eğitim",
+   "lessons": [
+    [
+     [
+      "Я учусь в университете на втором курсе.",
+      "Üniversitede ikinci sınıfta okuyorum.",
+      "Учусь -ся'li fiildir; в университете, на курсе prepozisyonel hâlindedir.",
+      "Ya uchus' v universitete na vtorom kurse."
+     ],
+     [
+      "В прошлом году я сдал экзамен по математике.",
+      "Geçen yıl matematik sınavını verdim.",
+      "Сдать экзамен başarıyla geçmek demektir; по + prepozisyonel hâli.",
+      "V proshlom godu ya sdal ekzamen po matematike."
+     ],
+     [
+      "Чтобы поступить в университет, нужно хорошо подготовиться.",
+      "Üniversiteye girmek için iyi hazırlanmak gerekir.",
+      "Чтобы + mastar amaç bildirir; поступить в + akuzatif.",
+      "Shtoby postupit' v universitet, nuzhno khorosho podgotovit'sya."
+     ],
+     [
+      "Учительница так понятно показала решение, что все сразу поняли.",
+      "Öğretmen çözümü o kadar anlaşılır gösterdi ki herkes hemen anladı.",
+      "Так..., что yapısı sonuç bildirir: o kadar ki.",
+      "Uchitel'nitsa tak ponyatno pokazala resheniye, shto vse srazu ponyali."
+     ]
+    ],
+    [
+     [
+      "Сегодня я должен сделать домашнее задание.",
+      "Bugün ödevimi yapmam gerekiyor.",
+      "Сделать tamamlanmış görünüştür; işin bitirilmesini vurgular.",
+      "Sevodnya ya dolzhen sdelat' domashneye zadaniye."
+     ],
+     [
+      "Мы с одноклассниками часто готовимся к экзаменам вместе.",
+      "Sınıf arkadaşlarımla sık sık sınavlara birlikte hazırlanırız.",
+      "С + araç hâli (с одноклассниками), к + datif (к экзаменам).",
+      "My s odnoklassnikami chasto gotovimsya k ekzamenam vmeste."
+     ],
+     [
+      "Если я не пойму правило, я спрошу у преподавателя.",
+      "Kuralı anlamazsam öğretmene sorarım.",
+      "Спросить у + genitif: у преподавателя.",
+      "Yesli ya ne poymu pravilo, ya sproshu u prepodavatelya."
+     ],
+     [
+      "Когда я закончу школу, я хочу поехать учиться за границу.",
+      "Okulu bitirdiğimde yurt dışına okumaya gitmek istiyorum.",
+      "Когда + tamamlanmış gelecek; за границу yön bildirir.",
+      "Kogda ya zakonchu shkolu, ya khochu poyekhat' uchit'sya za granitsu."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Teknoloji ve internet",
+   "lessons": [
+    [
+     [
+      "Я каждый день пользуюсь телефоном и интернетом.",
+      "Her gün telefon ve internet kullanıyorum.",
+      "Пользоваться + araç hâli: телефоном, интернетом.",
+      "Ya kazhdyy den' pol'zuyus' telefonom i internetom."
+     ],
+     [
+      "Вчера у меня сломался компьютер, и я не мог работать.",
+      "Dün bilgisayarım bozuldu ve çalışamadım.",
+      "Сломался -ся ile kendiliğinden bozulmayı anlatır; у меня sahiplik.",
+      "Vchera u menya slomalsya komp'yuter, i ya ne mog rabotat'."
+     ],
+     [
+      "Я скачал новое приложение, чтобы учить слова быстрее.",
+      "Kelimeleri daha hızlı öğrenmek için yeni bir uygulama indirdim.",
+      "Чтобы + mastar amaç bildirir; скачал tamamlanmış görünüştür.",
+      "Ya skachal novoye prilozheniye, shtoby uchit' slova bystreye."
+     ],
+     [
+      "Не говори никому пароль, иначе кто-нибудь войдёт в твой аккаунт.",
+      "Şifreni kimseye söyleme, yoksa biri hesabına girer.",
+      "Olumsuz emirde (не говори) bitmemiş görünüş kullanılır.",
+      "Ne govori nikomu parol', inache kto-nibud' voydyot v tvoy akkaunt."
+     ]
+    ],
+    [
+     [
+      "Мне нравится смотреть видео в интернете.",
+      "İnternette video izlemeyi seviyorum.",
+      "Мне нравится + mastar: kişi datif hâlinde (мне) söylenir.",
+      "Mne nravitsya smotret' video v internete."
+     ],
+     [
+      "Мой друг показал мне, как пользоваться этой программой.",
+      "Arkadaşım bana bu programı nasıl kullanacağımı gösterdi.",
+      "Этой программой: dişil araç hâli, sonek -ой.",
+      "Moy drug pokazal mne, kak pol'zovat'sya etoy programmoy."
+     ],
+     [
+      "Я думаю, что искусственный интеллект скоро изменит многие профессии.",
+      "Bence yapay zekâ yakında birçok mesleği değiştirecek.",
+      "Изменит tamamlanmış gelecek; что ile yan cümle bağlanır.",
+      "Ya dumayu, shto iskusstvennyy intellekt skoro izmenit mnogiye professii."
+     ],
+     [
+      "Хотя технологии помогают нам, нельзя проводить весь день перед экраном.",
+      "Teknoloji bize yardım etse de bütün günü ekran karşısında geçirmemek gerekir.",
+      "Нельзя + bitmemiş mastar yasak bildirir; перед + araç hâli.",
+      "Khotya tekhnologii pomogayut nam, nel'zya provodit' ves' den' pered ekranom."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Fikir bildirme",
+   "lessons": [
+    [
+     [
+      "По-моему, этот фильм очень интересный.",
+      "Bence bu film çok ilginç.",
+      "По-моему sabit bir kalıptır, bence anlamına gelir; hâl eki almaz.",
+      "Po-moyemu, etot fil'm ochen' interesnyy."
+     ],
+     [
+      "Я считаю, что каждый человек должен уметь плавать.",
+      "Bence herkes yüzmeyi bilmeli.",
+      "Должен + mastar zorunluluk bildirir; считаю, что fikir açar.",
+      "Ya schitayu, shto kazhdyy chelovek dolzhen umet' plavat'."
+     ],
+     [
+      "Я не согласен с тобой, потому что это слишком дорого.",
+      "Seninle aynı fikirde değilim, çünkü bu çok pahalı.",
+      "Согласен с + araç hâli (с тобой); потому что nedeni bildirir.",
+      "Ya ne soglasen s toboy, potomu shto eto slishkom dorogo."
+     ],
+     [
+      "Мне кажется, лучше поехать туда на поезде, чем на автобусе.",
+      "Bence oraya otobüsle değil trenle gitmek daha iyi.",
+      "Чем karşılaştırmada -den anlamı verir; на + prepozisyonel hâli araç için.",
+      "Mne kazhetsya, luchshe poyekhat' tuda na poyezde, chem na avtobuse."
+     ]
+    ],
+    [
+     [
+      "Что ты думаешь об этой идее?",
+      "Bu fikir hakkında ne düşünüyorsun?",
+      "Думать о + prepozisyonel hâli; ünlüden önce об kullanılır.",
+      "Shto ty dumayesh' ob etoy ideye?"
+     ],
+     [
+      "Я бы хотел обсудить это с вами подробнее.",
+      "Bunu sizinle daha ayrıntılı konuşmak isterim.",
+      "Я бы хотел nazik bir istek kalıbıdır; с вами araç hâlidir.",
+      "Ya by khotel obsudit' eto s vami podrobneye."
+     ],
+     [
+      "Если честно, я никогда не любил зиму.",
+      "Dürüst olmak gerekirse kışı hiç sevmedim.",
+      "Никогда не birlikte kullanılır; Rusçada çift olumsuz doğrudur.",
+      "Yesli chestno, ya nikogda ne lyubil zimu."
+     ],
+     [
+      "Мой брат уверен, что учиться никогда не поздно.",
+      "Kardeşim öğrenmenin hiçbir zaman geç olmadığından emin.",
+      "Уверен, что kalıbı eminlik bildirir; уверен kısa sıfattır.",
+      "Moy brat uveren, shto uchit'sya nikogda ne pozdno."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Deneyimler ve hatıralar",
+   "lessons": [
+    [
+     [
+      "Летом я ездил к бабушке в деревню.",
+      "Yazın büyükannemin yanına köye gittim.",
+      "Ездил çok yönlü fiildir, gidip gelmeyi anlatır; в деревню yöndür.",
+      "Letom ya yezdil k babushke v derevnyu."
+     ],
+     [
+      "Когда я был маленьким, мы каждое лето ходили на море.",
+      "Küçükken her yaz denize giderdik.",
+      "Был маленьким: araç hâli; ходили tekrarlanan eylemi anlatır.",
+      "Kogda ya byl malen'kim, my kazhdoye leto khodili na more."
+     ],
+     [
+      "Я никогда не забуду, как мы впервые поехали в горы.",
+      "İlk kez dağlara gittiğimizi hiç unutmayacağım.",
+      "Забуду tamamlanmış gelecektir; никогда не çift olumsuz yapar.",
+      "Ya nikogda ne zabudu, kak my vpervyye poyekhali v gory."
+     ],
+     [
+      "Пока мы шли по лесу, начался дождь, и нам пришлось вернуться.",
+      "Ormanda yürürken yağmur başladı ve geri dönmek zorunda kaldık.",
+      "Пока + bitmemiş fiil süreci verir; нам пришлось zorunluluk bildirir.",
+      "Poka my shli po lesu, nachalsya dozhd', i nam prishlos' vernut'sya."
+     ]
+    ],
+    [
+     [
+      "В детстве я мечтал стать врачом.",
+      "Çocukken doktor olmayı hayal ederdim.",
+      "Стать + araç hâli: стать врачом, doktor olmak demektir.",
+      "V detstve ya mechtal stat' vrachom."
+     ],
+     [
+      "Недавно я случайно встретил старого друга на улице.",
+      "Geçenlerde sokakta tesadüfen eski bir arkadaşımla karşılaştım.",
+      "Canlı varlıkta akuzatif, genitif gibidir: старого друга.",
+      "Nedavno ya sluchayno vstretil starovo druga na ulitse."
+     ],
+     [
+      "Я до сих пор помню свой первый день в школе.",
+      "Okuldaki ilk günümü hâlâ hatırlıyorum.",
+      "До сих пор hâlâ anlamında kalıp bir ifadedir; свой sahibi belirtir.",
+      "Ya do sikh por pomnyu svoy pervyy den' v shkole."
+     ],
+     [
+      "Благодаря этой поездке я понял, как много значит семья.",
+      "Bu yolculuk sayesinde ailenin ne kadar önemli olduğunu anladım.",
+      "Благодаря + datif sayesinde anlamını verir: этой поездке.",
+      "Blagodarya etoy poyezdke ya ponyal, kak mnogo znachit sem'ya."
+     ]
+    ]
+   ]
+  }
+ ],
+ "B2": [
+  {
+   "title": "Haberler ve toplum",
+   "lessons": [
+    [
+     [
+      "В городе построили новую линию метро, которая соединяет центр с окраиной.",
+      "Şehirde merkezi banliyöyle birleştiren yeni bir metro hattı yapıldı.",
+      "Которая dişil, линия ile uyuşur; построили belirsiz özneli edilgendir.",
+      "V gorode postroili novuyu liniyu metro, kotoraya soyedinyayet tsentr s okrainoy."
+     ],
+     [
+      "Поскольку число жителей растёт, городские службы планируют расширить сеть автобусных маршрутов.",
+      "Nüfus arttığı için şehir hizmetleri otobüs hatları ağını genişletmeyi planlıyor.",
+      "Поскольку nedensel söylem bağlacıdır; число жителей: genitif.",
+      "Poskol'ku chislo zhiteley rastyot, gorodskiye sluzhby planiruyut rasshirit' set' avtobusnykh marshrutov."
+     ],
+     [
+      "Многие пассажиры, пользующиеся общественным транспортом, жалуются на долгое ожидание.",
+      "Toplu taşıma kullanan birçok yolcu uzun bekleme süresinden şikâyet ediyor.",
+      "Пользующиеся şimdiki zaman sıfat-fiilidir (причастие), kullanan demektir.",
+      "Mnogiye passazhiry, pol'zuyushchiyesya obshchestvennym transportom, zhaluyutsya na dolgoye ozhidaniye."
+     ],
+     [
+      "Если бы на дорогах было меньше машин, люди добирались бы до работы гораздо быстрее.",
+      "Yollarda daha az araba olsaydı insanlar işe çok daha hızlı ulaşırdı.",
+      "Если бы ... бы: gerçek dışı koşul, her iki yanda geçmiş biçim kullanılır.",
+      "Yesli by na dorogakh bylo men'she mashin, lyudi dobiralis' by do raboty gorazdo bystreye."
+     ]
+    ],
+    [
+     [
+      "Всё больше молодых людей участвует в волонтёрских проектах в своих городах.",
+      "Gençlerin giderek daha fazlası kendi şehirlerindeki gönüllülük projelerine katılıyor.",
+      "Всё больше + genitif çoğul (молодых людей); fiil tekil gelir.",
+      "Vsyo bol'she molodykh lyudey uchastvuyet v volontyorskikh proyektakh v svoikh gorodakh."
+     ],
+     [
+      "Организаторы, которые не получают за это зарплату, работают ради пользы всего общества.",
+      "Bunun için maaş almayan organizatörler tüm toplumun yararı için çalışıyor.",
+      "Которые ile ilgi cümlesi kurulur; ради + genitif uğruna demektir.",
+      "Organizatory, kotoryye ne poluchayut za eto zarplatu, rabotayut radi pol'zy vsevo obshchestva."
+     ],
+     [
+      "Благодаря волонтёрам, помогающим пожилым людям, многие из них перестали чувствовать себя одинокими.",
+      "Yaşlılara yardım eden gönüllüler sayesinde onların çoğu kendini yalnız hissetmeyi bıraktı.",
+      "Перестать + bitmemiş mastar; помогающим şimdiki zaman sıfat-fiilidir.",
+      "Blagodarya volontyoram, pomogayushchim pozhilym lyudyam, mnogiye iz nikh perestali chuvstvovat' sebya odinokimi."
+     ],
+     [
+      "Несмотря на то что времени у всех мало, такая помощь делает город добрее.",
+      "Herkesin zamanı kısıtlı olsa da bu tür yardım şehri daha sıcak bir yer yapar.",
+      "Несмотря на то что: karşıtlık bağlacı, Türkçede -e rağmen karşılığıdır.",
+      "Nesmotrya na to, shto vremeni u vsekh malo, takaya pomoshch' delayet gorod dobreye."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Çevre ve sürdürülebilirlik",
+   "lessons": [
+    [
+     [
+      "В нашем городе пластик, который собирают отдельно, отправляют на переработку.",
+      "Şehrimizde ayrı toplanan plastik geri dönüşüme gönderiliyor.",
+      "Belirsiz özneli 3. çoğul fiil (собирают) Türkçe edilgen anlam verir.",
+      "V nashem gorode plastik, kotoryy sobirayut otdel'no, otpravlyayut na pererabotku."
+     ],
+     [
+      "Бумага и стекло перерабатываются так же легко, как и металл.",
+      "Kâğıt ve cam, metal kadar kolay geri dönüştürülür.",
+      "Перерабатываются: -ся ile edilgen yapı, -ılır eki gibidir.",
+      "Bumaga i steklo pererabatyvayutsya tak zhe legko, kak i metall."
+     ],
+     [
+      "Если бы все сортировали мусор дома, свалки росли бы гораздо медленнее.",
+      "Herkes çöpü evde ayrıştırsaydı çöplükler çok daha yavaş büyürdü.",
+      "Если бы ile gerçek dışı koşul; бы yan cümlede ve ana cümlede gelir.",
+      "Yesli by vse sortirovali musor doma, svalki rosli by gorazdo medlenneye."
+     ],
+     [
+      "Покупая продукты без упаковки, мы не только экономим деньги, но и сокращаем отходы.",
+      "Ürünleri ambalajsız alarak yalnızca tasarruf etmekle kalmaz, atıkları da azaltırız.",
+      "Покупая zarf-fiildir (деепричастие), Türkçedeki -erek gibi; без + genitif.",
+      "Pokupaya produkty bez upakovki, my ne tol'ko ekonomim den'gi, no i sokrashchayem otkhody."
+     ]
+    ],
+    [
+     [
+      "Сегодня всё чаще говорят о том, что энергию нужно беречь.",
+      "Bugün enerjiyi korumak gerektiği giderek daha sık dile getiriliyor.",
+      "Говорят belirsiz özne; о том, что cümleyi isim gibi bağlar.",
+      "Sevodnya vsyo chashche govoryat o tom, shto energiyu nuzhno berech'."
+     ],
+     [
+      "Солнечные панели, установленные на крышах домов, уже снижают счета за электричество.",
+      "Evlerin çatılarına kurulmuş güneş panelleri elektrik faturalarını şimdiden düşürüyor.",
+      "Установленные edilgen geçmiş sıfat-fiilidir; kurulmuş anlamı verir.",
+      "Solnechnyye paneli, ustanovlennyye na kryshakh domov, uzhe snizhayut scheta za elektrichestvo."
+     ],
+     [
+      "Города, в которых много зелени, летом заметно прохладнее, чем те, что застроены бетоном.",
+      "Yeşilliğin bol olduğu şehirler yazın betonla kaplı şehirlerden belirgin biçimde daha serindir.",
+      "В которых: ilgi zamiri prepozisyonel hâlinde; много + genitif (зелени).",
+      "Goroda, v kotorykh mnogo zeleni, letom zametno prokhladneye, chem te, shto zastroyeny betonom."
+     ],
+     [
+      "Хотя изменить климат одному человеку не под силу, каждое маленькое решение имеет значение.",
+      "İklimi değiştirmek tek bir insanın gücünü aşsa da her küçük karar önem taşır.",
+      "Одному человеку не под силу: datifli yapı, birinin gücü yetmez demektir.",
+      "Khotya izmenit' klimat odnomu cheloveku ne pod silu, kazhdoye malen'koye resheniye imeyet znacheniye."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Tartışma ve ikna",
+   "lessons": [
+    [
+     [
+      "Я понимаю вашу точку зрения, однако не могу с ней полностью согласиться.",
+      "Bakış açınızı anlıyorum, ancak ona tamamen katılamıyorum.",
+      "Однако ancak anlamında söylem bağlacıdır; с ней: н eklenir.",
+      "Ya ponimayu vashu tochku zreniya, odnako ne mogu s ney polnost'yu soglasit'sya."
+     ],
+     [
+      "Прежде чем спорить, давайте выясним, о чём именно идёт речь.",
+      "Tartışmadan önce tam olarak ne hakkında konuştuğumuzu açıklığa kavuşturalım.",
+      "Прежде чем + mastar: meden önce; идёт речь о + prepozisyonel hâli.",
+      "Prezhde chem sporit', davayte vyyasnim, o chyom imenno idyot rech'."
+     ],
+     [
+      "Если бы вы привели больше фактов, нам было бы проще принять это решение.",
+      "Daha fazla olgu sunsaydınız bu kararı almamız daha kolay olurdu.",
+      "Нам было бы проще: datifli yapı ve бы ile varsayım kurulur.",
+      "Yesli by vy priveli bol'she faktov, nam bylo by proshche prinyat' eto resheniye."
+     ],
+     [
+      "Поскольку аргументы, приведённые обеими сторонами, звучат убедительно, решить спор оказалось непросто.",
+      "Her iki tarafın getirdiği deliller ikna edici göründüğü için anlaşmazlığı çözmek kolay olmadı.",
+      "Приведённые edilgen sıfat-fiildir; обеими сторонами araç hâlindedir.",
+      "Poskol'ku argumenty, privedyonnyye obeimi storonami, zvuchat ubeditel'no, reshit' spor okazalos' neprosto."
+     ]
+    ],
+    [
+     [
+      "Мне кажется, что вы недооцениваете риски, о которых мы только что говорили.",
+      "Bana öyle geliyor ki az önce konuştuğumuz riskleri hafife alıyorsunuz.",
+      "О которых: ilgi zamiri, ön ek + prepozisyonel hâli (çoğul).",
+      "Mne kazhetsya, shto vy nedootsenivayete riski, o kotorykh my tol'ko shto govorili."
+     ],
+     [
+      "Чтобы убедить собеседника, важно не только говорить правду, но и уметь слушать.",
+      "Karşındakini ikna etmek için yalnızca doğruyu söylemek değil dinlemeyi de bilmek önemlidir.",
+      "Чтобы + mastar amaç bildirir; не только ..., но и: yalnızca ... değil.",
+      "Shtoby ubedit' sobesednika, vazhno ne tol'ko govorit' pravdu, no i umet' slushat'."
+     ],
+     [
+      "Человек, которого вам удалось убедить, редко меняет мнение без новых причин.",
+      "İkna etmeyi başardığınız kişi yeni bir neden olmadan nadiren fikrini değiştirir.",
+      "Которого: canlı eril, akuzatif genitif ile aynı biçimdedir; вам удалось datifli.",
+      "Chelovek, kotorovo vam udalos' ubedit', redko menyayet mneniye bez novykh prichin."
+     ],
+     [
+      "Споры не заканчиваются ничем хорошим, если каждый пытается доказать, что именно он прав.",
+      "Herkes tam da kendisinin haklı olduğunu kanıtlamaya çalışırsa tartışmalar iyi bir sonuçla bitmez.",
+      "Заканчиваются: -ся fiili kendiliğinden bitmeyi anlatır; ничем: araç hâli.",
+      "Spory ne zakanchivayutsya nichem khoroshim, yesli kazhdyy pytayetsya dokazat', shto imenno on prav."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Sağlıklı yaşam ve ruh hâli",
+   "lessons": [
+    [
+     [
+      "Врачи советуют спать не меньше семи часов, чтобы организм успевал восстанавливаться.",
+      "Doktorlar vücudun toparlanabilmesi için en az yedi saat uyumayı öneriyor.",
+      "Чтобы + geçmiş biçim, öznesi farklı olunca kullanılır; семи часов: genitif.",
+      "Vrachi sovetuyut spat' ne men'she semi chasov, shtoby organizm uspeval vosstanavlivat'sya."
+     ],
+     [
+      "Люди, которые регулярно занимаются спортом, реже сталкиваются со стрессом и усталостью.",
+      "Düzenli spor yapan insanlar stres ve yorgunlukla daha az karşılaşır.",
+      "Заниматься спортом, сталкиваться со стрессом: fiiller araç hâli ister.",
+      "Lyudi, kotoryye regulyarno zanimayutsya sportom, rezhe stalkivayutsya so stressom i ustalost'yu."
+     ],
+     [
+      "Прогулка, длящаяся хотя бы полчаса, помогает отвлечься от тревожных мыслей и улучшает настроение.",
+      "En az yarım saat süren bir yürüyüş kaygılı düşüncelerden uzaklaşmaya yardım eder ve ruh hâlini düzeltir.",
+      "Длящаяся: şimdiki zaman sıfat-fiili, süren demektir; от + genitif.",
+      "Progulka, dlyashchayasya khotya by polchasa, pomogayet otvlech'sya ot trevozhnykh mysley i uluchshayet nastroyeniye."
+     ],
+     [
+      "Несмотря на занятость, я стараюсь не брать работу домой, поскольку отдых тоже важен.",
+      "Yoğun olmama rağmen işi eve götürmemeye çalışıyorum, çünkü dinlenmek de önemli.",
+      "Несмотря на + akuzatif; не + bitmemiş mastar (брать) vazgeçmeyi gösterir.",
+      "Nesmotrya na zanyatost', ya starayus' ne brat' rabotu domoy, poskol'ku otdykh tozhe vazhen."
+     ]
+    ],
+    [
+     [
+      "Когда меня охватывает тревога, я глубоко дышу и считаю до десяти.",
+      "Kaygı beni sardığında derin nefes alıp ona kadar sayarım.",
+      "Охватывает bitmemiş görünüşte tekrarlanan durumu anlatır; до + genitif.",
+      "Kogda menya okhvatyvayet trevoga, ya gluboko dyshu i schitayu do desyati."
+     ],
+     [
+      "Книга, прочитанная перед сном, помогает мне быстрее расслабиться и забыть о проблемах.",
+      "Uyumadan önce okunan kitap, rahatlamama ve sorunları unutmama yardım eder.",
+      "Прочитанная edilgen geçmiş sıfat-fiildir; перед сном: araç hâli.",
+      "Kniga, prochitannaya pered snom, pomogayet mne bystreye rasslabit'sya i zabyt' o problemakh."
+     ],
+     [
+      "Чем больше я общаюсь с близкими, тем спокойнее чувствую себя в трудные дни.",
+      "Yakınlarımla ne kadar çok vakit geçirirsem zor günlerde kendimi o kadar huzurlu hissederim.",
+      "Чем ..., тем + karşılaştırma yapısı: ne kadar ... o kadar.",
+      "Chem bol'she ya obshchayus' s blizkimi, tem spokoyneye chuvstvuyu sebya v trudnyye dni."
+     ],
+     [
+      "Психологи считают, что эмоции, которые мы подавляем, рано или поздно дают о себе знать.",
+      "Psikologlara göre bastırdığımız duygular er ya da geç kendini belli eder.",
+      "Давать о себе знать: kendini hissettirmek deyimi; который ile ilgi cümlesi.",
+      "Psikhologi schitayut, shto emotsii, kotoryye my podavlyayem, rano ili pozdno dayut o sebe znat'."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Kariyer ve toplantılar",
+   "lessons": [
+    [
+     [
+      "Завтра в десять утра состоится встреча, на которой мы обсудим итоги квартала.",
+      "Yarın sabah onda, çeyrek dönemin sonuçlarını konuşacağımız bir toplantı yapılacak.",
+      "На которой: dişil ilgi zamiri prepozisyonel hâlinde; состоится -ся'li gelecek.",
+      "Zavtra v desyat' utra sostoitsya vstrecha, na kotoroy my obsudim itogi kvartala."
+     ],
+     [
+      "Прошу всех заранее прочитать презентацию, чтобы не тратить время на пояснения.",
+      "Açıklamalara zaman harcamamak için herkesten sunumu önceden okumasını rica ederim.",
+      "Чтобы не + bitmemiş mastar; прочитать baştan sona okumayı anlatır.",
+      "Proshu vsekh zaraneye prochitat' prezentatsiyu, shtoby ne tratit' vremya na poyasneniya."
+     ],
+     [
+      "Если дедлайн перенесут, нам придётся пересмотреть план и заново распределить задачи.",
+      "Son teslim tarihi ertelenirse planı gözden geçirip görevleri yeniden dağıtmak zorunda kalacağız.",
+      "Перенесут belirsiz özneli, edilgen anlamlıdır; нам придётся: zorunda kalmak.",
+      "Yesli dedlayn perenesut, nam pridyotsya peresmotret' plan i zanovo raspredelit' zadachi."
+     ],
+     [
+      "Коллега, выступавший на встрече, предложил решение, которое устроило всех, хотя сначала возникли споры.",
+      "Toplantıda konuşan iş arkadaşı, başta tartışmalar çıksa da herkesi memnun eden bir çözüm önerdi.",
+      "Выступавший geçmiş zaman sıfat-fiilidir (-вший); который ilgi cümlesi kurar.",
+      "Kollega, vystupavshiy na vstreche, predlozhil resheniye, kotoroye ustroilo vsekh, khotya snachala voznikli spory."
+     ]
+    ],
+    [
+     [
+      "Я хочу перейти в отдел маркетинга, потому что мне интересна работа с клиентами.",
+      "Müşterilerle çalışmak ilgimi çektiği için pazarlama departmanına geçmek istiyorum.",
+      "Перейти в + akuzatif: ön ekli hareket fiili; мне интересна: datifli yapı.",
+      "Ya khochu pereyti v otdel marketinga, potomu shto mne interesna rabota s kliyentami."
+     ],
+     [
+      "Мне предложили должность руководителя группы, но я ещё не решил, соглашаться ли.",
+      "Bana grup lideri pozisyonu teklif ettiler ama kabul edip etmeyeceğime henüz karar vermedim.",
+      "Ли dolaylı soru parçacığıdır; предложили belirsiz özneli edilgen anlamlıdır.",
+      "Mne predlozhili dolzhnost' rukovoditelya gruppy, no ya yeshchyo ne reshil, soglashat'sya li."
+     ],
+     [
+      "Опыт, который вы получили на прежней работе, пригодится вам и на новом месте.",
+      "Önceki işinizde edindiğiniz deneyim yeni yerde de işinize yarayacak.",
+      "Пригодиться + datif: вам пригодится, işine yarar anlamındadır.",
+      "Opyt, kotoryy vy poluchili na prezhney rabote, prigoditsya vam i na novom meste."
+     ],
+     [
+      "Хотя карьера, построенная за несколько лет, кажется стабильной, многие всё равно решаются на перемены.",
+      "Birkaç yılda kurulan kariyer istikrarlı görünse de birçok kişi yine de değişime karar veriyor.",
+      "Построенная edilgen sıfat-fiildir; решаться на + akuzatif: göze almak.",
+      "Khotya kar'yera, postroyennaya za neskol'ko let, kazhetsya stabil'noy, mnogiye vsyo ravno reshayutsya na peremeny."
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "_comment_backendUrl": "Mobil cihazda (Capacitor Android/iOS) 'localhost' telefonun kendisine bakar. Mobilde sunucuya bağlanmak için backendUrl mutlaka genel internette çalışan geçerli bir HTTPS adresi olmalıdır (örn: https://api.cumlecumle.com). Yerel geliştirme (Electron) için http://localhost:8787 kullanılabilir.",
+  "backendUrl": "https://api.ornek-alan-adiniz.com",
+  "_comment_firebaseApiKey": "Firebase Console > Proje Ayarları > Genel > Web API Anahtarı. Bu anahtar istemci tarafında (kimlik doğrulama için) kullanılır.",
+  "firebaseApiKey": "AIzaSy..."
+}

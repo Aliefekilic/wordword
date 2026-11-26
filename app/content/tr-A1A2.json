@@ -1,0 +1,690 @@
+{
+  "A1": [
+    {
+      "title": "Tanışma",
+      "lessons": [
+        [
+          [
+            "Merhaba, ben Ali.",
+            "Hello, I am Ali.",
+            "Türkçede 'ben' zamiri cümlenin başında vurgu katar; selamlaşmada 'Merhaba' en temel kalıptır.",
+            ""
+          ],
+          [
+            "Senin adın ne?",
+            "What is your name?",
+            "'Senin adın' tamlamasında ilgi eki (-in) ve iyelik eki (-ın) uyum içindedir.",
+            ""
+          ],
+          [
+            "Tanıştığımıza çok memnun oldum, Ali.",
+            "Nice to meet you, Ali.",
+            "'Tanıştığımıza memnun oldum' tanışma sonrası söylenilen en kibar ve yaygın kalıptır.",
+            ""
+          ],
+          [
+            "Ben de çok memnun oldum.",
+            "Nice to meet you too.",
+            "'Ben de' ifadesindeki 'de' bağlacı ayrı yazılır ve karşılık bildirir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Sen nerelisin?",
+            "Where are you from?",
+            "'Sen' zamiri vurgu katar; '-li' yapım eki aidiyet bildirir; '-sin' şahıs ekidir.",
+            ""
+          ],
+          [
+            "Ben Türkiyeliyim, ya sen?",
+            "I am from Turkey, and you?",
+            "'Ya sen?' karşı tarafa aynı soruyu yöneltmek için pratik bir kalıptır.",
+            ""
+          ],
+          [
+            "Kaç yaşındasın?",
+            "How old are you?",
+            "Yaş sorarken 'kaç' soru sıfatı ve 'yaşındasın' çekimi kullanılır.",
+            ""
+          ],
+          [
+            "On sekiz yaşındayım.",
+            "I am eighteen years old.",
+            "'Yaşındayım' sözcüğündeki '-y-' kaynaştırma harfidir, '-ım' şahıs ekidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Aile ve arkadaşlar",
+      "lessons": [
+        [
+          [
+            "Bu benim kız kardeşim.",
+            "This is my sister.",
+            "'Bu' işaret zamiridir; Türkçede işaret zamirleri cinse göre değişmez.",
+            ""
+          ],
+          [
+            "Onun adı Ayşe.",
+            "Her name is Ayşe.",
+            "'Onun adı' üçüncü tekil şahıs belirtili isim tamlamasıdır.",
+            ""
+          ],
+          [
+            "O bir üniversite öğrencisidir.",
+            "She is a university student.",
+            "'-dir' bildirme eki resmi ve kesin ifadelerde cümlenin sonuna gelir.",
+            ""
+          ],
+          [
+            "Onun büyük ve mutlu bir ailesi var.",
+            "She has a big and happy family.",
+            "'Var' kelimesi Türkçede sahiplik ve mevcudiyet bildirir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "O benim en yakın arkadaşımdır.",
+            "He is my best friend.",
+            "'En yakın arkadaş' üstünlük belirten bir sıfat tamlamasıdır.",
+            ""
+          ],
+          [
+            "Onlar benim anne ve babamdır.",
+            "They are my parents.",
+            "'Anne ve babam' Türkçede 'ebeveyn' kavramını karşılayan doğal deyiştir.",
+            ""
+          ],
+          [
+            "Hiç erkek veya kız kardeşin var mı?",
+            "Do you have any brothers or sisters?",
+            "Soru eki 'mı/mi' her zaman kendinden önceki sözcükten ayrı yazılır.",
+            ""
+          ],
+          [
+            "Hayır, ama iki kız kardeşim var.",
+            "No, but I have two sisters.",
+            "'Ama' bağlacı iki zıt veya tamamlayıcı yargıyı birbirine bağlar.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Kafede ve restoranda",
+      "lessons": [
+        [
+          [
+            "Merhaba, iki kişilik bir masa lütfen.",
+            "Hello, a table for two, please.",
+            "'İki kişilik' sıfatı masanın kaç kişi için ayrılacağını belirtir.",
+            ""
+          ],
+          [
+            "İşte menünüz burada.",
+            "Here is the menu.",
+            "'İşte' kelimesi yer gösterme ve takdim işlevi görür.",
+            ""
+          ],
+          [
+            "Bir sade kahve rica ediyorum lütfen.",
+            "I'd like a black coffee, please.",
+            "'Rica ediyorum' kibar bir istek bildirme kalıbıdır.",
+            ""
+          ],
+          [
+            "Biraz su arzu eder misiniz?",
+            "Would you like some water?",
+            "'Arzu etmek' nezaket bildiren birleşik bir fiildir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Ben tavuk çorbası alayım.",
+            "I'll have the chicken soup.",
+            "İstek kipi '-ayım/-eyim' sipariş verirken çok yaygın ve doğaldır.",
+            ""
+          ],
+          [
+            "Yanında pilavla mı servis ediliyor?",
+            "Does it come with rice?",
+            "'Pilavla' sözcüğündeki '-la' edatı 'ile' kelimesinin ekleşmiş hâlidir.",
+            ""
+          ],
+          [
+            "Yemek gerçekten çok lezzetli olmuş.",
+            "The food is really very delicious.",
+            "'Çok lezzetli olmuş' ifadesi aşçıya ve servise iltifat kalıbıdır.",
+            ""
+          ],
+          [
+            "Hesabı alabilir miyiz lütfen?",
+            "Can we have the bill, please?",
+            "'Alabilir miyiz?' yeterlilik fiilinin kibar soru biçimidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Alışveriş",
+      "lessons": [
+        [
+          [
+            "Bu gömleğin fiyatı ne kadar?",
+            "How much is this shirt?",
+            "'Ne kadar?' fiyat ve miktar sormak için temel soru kalıbıdır.",
+            ""
+          ],
+          [
+            "Fiyatı yirmi beş lira.",
+            "It's twenty-five liras.",
+            "Sayılar ve para birimi yan yana kullanılarak fiyat söylenir.",
+            ""
+          ],
+          [
+            "Bunun bir beden küçüğü var mı?",
+            "Do you have a smaller size of this?",
+            "'Bir beden küçüğü' karşılaştırma bildiren alışveriş deyişidir.",
+            ""
+          ],
+          [
+            "Bunu satın alıyorum, teşekkürler.",
+            "I'll take it, thanks.",
+            "'Satın almak' ticari eylemi kesinleştiren birleşik fiildir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Ödemeyi nereden yapabilirim?",
+            "Where can I pay?",
+            "'-den' çıkma durumu eki ödeme noktasını sorar.",
+            ""
+          ],
+          [
+            "Kredi kartı geçerli mi acaba?",
+            "Do you accept credit cards?",
+            "'Geçerli olmak' kartın kabul edilip edilmediğini sorar.",
+            ""
+          ],
+          [
+            "Korkarım yalnızca nakit kabul ediyoruz.",
+            "Only cash, I'm afraid.",
+            "'Yalnızca nakit' başka ödeme türünün olmadığını belirtir.",
+            ""
+          ],
+          [
+            "Bir alışveriş poşeti alabilir miyim?",
+            "Can I have a shopping bag, please?",
+            "'Alabilir miyim?' rica yoluyla poşet isteme kalıbıdır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Yol sorma",
+      "lessons": [
+        [
+          [
+            "Buralarda yakınlarda bir eczane var mı?",
+            "Is there a pharmacy near here?",
+            "'Yakınlarda' bulunma durumu ekiyle yer tarifi sorar.",
+            ""
+          ],
+          [
+            "Evet, dümdüz gidin ve sola dönün.",
+            "Yes, go straight and turn left.",
+            "'Dümdüz' pekiştirilmiş sıfattır; sapmadan ilerlemeyi bildirir.",
+            ""
+          ],
+          [
+            "Sağdaki ikinci sokaktan içeri girin.",
+            "Take the second street on the right.",
+            "'-deki' aitlik eki konumu pekiştirir.",
+            ""
+          ],
+          [
+            "Eczane bankanın hemen yanındadır.",
+            "The pharmacy is right next to the bank.",
+            "'Hemen yanında' tam bitişik konumu tarif eder.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Afedersiniz, tren istasyonu nerede?",
+            "Excuse me, where is the station?",
+            "'Afedersiniz' kibar seslenme ve dikkat çekme ünlemidir.",
+            ""
+          ],
+          [
+            "Buraya çok uzak bir mesafede mi?",
+            "Is it far from here?",
+            "'Uzak bir mesafede' bulunma ekiyle mesafeyi sorgular.",
+            ""
+          ],
+          [
+            "Hayır, yürüyerek sadece beş dakika.",
+            "No, it's just five minutes on foot.",
+            "'Yürüyerek' zarf-fiili ulaşım tarzını açıklar.",
+            ""
+          ],
+          [
+            "Harika, yardımınız için çok sağ olun.",
+            "Great, thank you very much for your help.",
+            "'Çok sağ olun' sıcak ve içten bir teşekkür ifadesidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Günlük rutin",
+      "lessons": [
+        [
+          [
+            "Her sabah saat yedide uyanırım.",
+            "I wake up at seven every morning.",
+            "Geniş zaman eki '-r' düzenli alışkanlıkları ve rutinleri anlatır.",
+            ""
+          ],
+          [
+            "Kahvaltımı mutlaka evimde yaparım.",
+            "I always have breakfast at home.",
+            "'Mutlaka' kesinlik zarfıdır; alışkanlığı pekiştirir.",
+            ""
+          ],
+          [
+            "Okuluma her gün otobüsle giderim.",
+            "I go to school by bus every day.",
+            "'-le' vasıta eki ulaşım aracını bildirir.",
+            ""
+          ],
+          [
+            "Öğleden sonra saat dörtte eve dönerim.",
+            "I return home at four in the afternoon.",
+            "'Eve dönmek' yönelme ekiyle hedefe varışı anlatır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Genelde saat kaçta uyumaya gidersin?",
+            "What time do you usually go to bed?",
+            "'Uyumaya gitmek' mastar eki '-ma' ve yönelme eki '-ya' ile kurulur.",
+            ""
+          ],
+          [
+            "Çoğunlukla saat on birde yatağa girerim.",
+            "I usually get into bed at eleven.",
+            "'Çoğunlukla' sıklık zarfıdır.",
+            ""
+          ],
+          [
+            "Akşam saatlerinde asla kahve tüketmem.",
+            "I never consume coffee in the evenings.",
+            "'Asla' kesin olumsuzluk bildirir ve olumsuz fiille kullanılır.",
+            ""
+          ],
+          [
+            "Hafta sonları saat dokuza kadar uyurum.",
+            "On weekends, I sleep until nine.",
+            "'-e kadar' edatı zaman sınırını belirtir.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ],
+  "A2": [
+    {
+      "title": "Seyahat ve ulaşım",
+      "lessons": [
+        [
+          [
+            "Ankara'ya gidiş-dönüş bir tren bileti istiyorum.",
+            "I'd like a return train ticket to Ankara.",
+            "'Gidiş-dönüş bileti' çift yönlü seyahat tamlamasıdır.",
+            ""
+          ],
+          [
+            "Bir sonraki tren saat kaçta hareket edecek?",
+            "What time does the next train leave?",
+            "'Hareket etmek' taşıtlar için yola çıkma fiilidir.",
+            ""
+          ],
+          [
+            "Tren dört numaralı perondan kalkış yapacak.",
+            "The train will depart from platform four.",
+            "'-den' ayrılma durumu eki kalkış noktasını gösterir.",
+            ""
+          ],
+          [
+            "Öğle vaktinden önce havaalanına varmış oluruz.",
+            "We'll arrive at the airport before noon.",
+            "'-den önce' zaman zarf-fiil öbeğidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Pardon, bu koltuk boş mu acaba?",
+            "Excuse me, is this seat free?",
+            "'Pardon' günlük dilde pratik bir nezaket sözüdür.",
+            ""
+          ],
+          [
+            "Otobüsü kaçırdığım için yürümek zorunda kaldım.",
+            "I had to walk because I missed the bus.",
+            "'-dığı için' sebep-sonuç bağlayıcı yapısıdır.",
+            ""
+          ],
+          [
+            "Metro otobüse kıyasla çok daha hızlıdır.",
+            "The metro is much faster compared to the bus.",
+            "'-e kıyasla' karşılaştırma edatıdır.",
+            ""
+          ],
+          [
+            "Zaman kazandırdığı için uçakla gitmeyi yeğlerim.",
+            "I prefer flying because it saves time.",
+            "'Yeğlemek' tercih etmek anlamına gelen öz Türkçe fiildir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Otelde",
+      "lessons": [
+        [
+          [
+            "Ali adına yapılmış bir oda rezervasyonum var.",
+            "I have a room reservation under the name Ali.",
+            "'Adına yapılmış' sıfat-fiil öbeğidir.",
+            ""
+          ],
+          [
+            "Deniz manzaralı bir oda almamız mümkün mü?",
+            "Could we have a room with a sea view?",
+            "'-li' yapım eki nitelik ve özellik katar (manzaralı).",
+            ""
+          ],
+          [
+            "Açık büfe kahvaltı oda fiyatına dâhildir.",
+            "Buffet breakfast is included in the room price.",
+            "'Dâhil olmak' fiyata kapsandığını ifade eder.",
+            ""
+          ],
+          [
+            "Yarın sabah odadan çıkış saati kaçtır?",
+            "What time is checkout tomorrow morning?",
+            "'Çıkış saati' otel ayrılış vaktini sorar.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Odamdaki kablosuz internet bağlantısı çalışmıyor.",
+            "The Wi-Fi in my room is not working.",
+            "'Kablosuz internet' Wi-Fi teriminin Türkçe karşılığıdır.",
+            ""
+          ],
+          [
+            "Tamir etmesi için bir görevli yönlendirebilir misiniz?",
+            "Could you send someone to fix it?",
+            "'Yönlendirebilir misiniz?' nazik bir rica sorusudur.",
+            ""
+          ],
+          [
+            "Dün gece oda dışarıdan çok fazla gürültü alıyordu.",
+            "The room was too noisy from outside last night.",
+            "Şimdiki zamanın hikâyesi '-iyordu' geçmişteki süreci anlatır.",
+            ""
+          ],
+          [
+            "Otelinizde bir gece daha konaklamak arzusundayız.",
+            "We would like to stay one more night in your hotel.",
+            "'Konaklamak' otelde kalma eylemidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Sağlık ve doktor",
+      "lessons": [
+        [
+          [
+            "Bugün kendimi hiç iyi hissetmiyorum.",
+            "I don't feel well today.",
+            "'Hissetmek' birleşik fiili duygusal ve bedensel durumu anlatır.",
+            ""
+          ],
+          [
+            "Şiddetli baş ağrım ve yüksek ateşim var.",
+            "I have a severe headache and a high fever.",
+            "'Şiddetli' sıfatı ağrının yoğunluğunu derecelendirir.",
+            ""
+          ],
+          [
+            "Bu şikâyetleriniz tam olarak ne zaman başladı?",
+            "When exactly did these complaints start?",
+            "'Şikâyet' tıbbi muayenede semptom anlamına gelir.",
+            ""
+          ],
+          [
+            "Belirtiler yaklaşık iki gün önce ortaya çıktı.",
+            "The symptoms appeared about two days ago.",
+            "'Ortaya çıkmak' belirtilerin baş göstermesidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "İyice dinlenmeli ve bol miktarda su tüketmelisiniz.",
+            "You should rest well and consume plenty of water.",
+            "Gereklilik kipi '-meli/-malı' tavsiye bildirir.",
+            ""
+          ],
+          [
+            "Bu ilacı günde iki defa tok karnına içiniz.",
+            "Take this medicine twice a day on a full stomach.",
+            "'Tok karnına' ilacın yemek sonrası alınacağını belirtir.",
+            ""
+          ],
+          [
+            "Penisiline karşı alerjim var, lütfen dikkat ediniz.",
+            "I'm allergic to penicillin, please be careful.",
+            "'-e karşı' edatı alerjik duyarlılığı açıklar.",
+            ""
+          ],
+          [
+            "Kendinizi daha kötü hissederseniz yarın tekrar geliniz.",
+            "If you feel worse, come back again tomorrow.",
+            "Şart kipi '-se/-sa' olası durumu bağlar.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Hava durumu ve mevsimler",
+      "lessons": [
+        [
+          [
+            "Bugün hava oldukça soğuk ve kapalı görünüyor.",
+            "The weather looks quite cold and overcast today.",
+            "'Kapalı' hava durumunda bulutlu ve kasvetli anlamındadır.",
+            ""
+          ],
+          [
+            "Kış mevsiminde buraların iklimi nasıldır?",
+            "What is the climate like here in winter?",
+            "'Mevsiminde' zaman belirten bulunma yapısıdır.",
+            ""
+          ],
+          [
+            "Ocak ayında dağlara çok yoğun kar yağar.",
+            "It snows heavily in the mountains in January.",
+            "'Yoğun kar yağmak' kış hava olayını anlatır.",
+            ""
+          ],
+          [
+            "İlkbaharı çok seviyorum çünkü her yerde çiçekler açıyor.",
+            "I love spring because flowers bloom everywhere.",
+            "'Çiçek açmak' doğanın canlanışını ifade eden deyimdir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Dün neredeyse bütün gün aralıksız yağmur yağdı.",
+            "It rained almost all day yesterday without stopping.",
+            "'Aralıksız' zarfı eylemin kesintisiz sürdüğünü bildirir.",
+            ""
+          ],
+          [
+            "Meteorolojiye göre yarın hava pırıl pırıl güneşli olacak.",
+            "According to meteorology, it will be brightly sunny tomorrow.",
+            "'Pırıl pırıl' ikilemesi aydınlık ve açık havayı niteler.",
+            ""
+          ],
+          [
+            "Burada yaz mevsimi ilkbahardan çok daha sıcaktır.",
+            "Summer here is much hotter than spring.",
+            "'-den daha' yapısı üstünlük karşılaştırması kurar.",
+            ""
+          ],
+          [
+            "Yanına bir şemsiye al, yoksa sırılsıklam ıslanırsın.",
+            "Take an umbrella, or you'll get soaked wet.",
+            "'Sırılsıklam' pekiştirilmiş sıfatı aşırı ıslanmayı anlatır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Geçmişte olanlar",
+      "lessons": [
+        [
+          [
+            "Geçen hafta sonu ailemle sahil kenarına gittim.",
+            "I went to the seaside with my family last weekend.",
+            "Görülen geçmiş zaman eki '-di' kesin bilinen eylemleri anlatır.",
+            ""
+          ],
+          [
+            "Kıyıda şirin ve küçük bir butik otelde kaldık.",
+            "We stayed in a charming little boutique hotel on the coast.",
+            "'Kaldık' birinci çoğul şahıs geçmiş zaman çekimidir.",
+            ""
+          ],
+          [
+            "Hava muhteşemdi, bu sayede denizde bolca yüzdük.",
+            "The weather was great, so we swam a lot in the sea.",
+            "'Bu sayede' olumlu sebebi sonuca bağlar.",
+            ""
+          ],
+          [
+            "Orada güzel ve eğlenceli vakit geçirdiniz mi?",
+            "Did you have a good and fun time there?",
+            "'Vakit geçirmek' zamanı değerlendirmek demektir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Dün gece nedense hiç rahat uyuyamadım.",
+            "For some reason, I couldn't sleep well at all last night.",
+            "'Uyuyamadım' yeterlilik fiilinin olumsuz geçmiş biçimidir.",
+            ""
+          ],
+          [
+            "Telefonum bozulduğu için seni vaktinde arayamadım.",
+            "I couldn't call you in time because my phone broke down.",
+            "'-dığı için' mazeret ve sebep bildirir.",
+            ""
+          ],
+          [
+            "Yeni bir deri çanta satın aldı ama biraz pahalıydı.",
+            "She bought a new leather bag, but it was a bit expensive.",
+            "'Pahalıydı' ek-eylemin geçmiş zamanıdır.",
+            ""
+          ],
+          [
+            "Dünkü zorlu dersten sonra neler yaptın bakalım?",
+            "What did you do after yesterday's challenging lesson?",
+            "'Neler yaptın?' çoğul soru zamiriyle detaylı bilgi sorar.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Planlar ve davetler",
+      "lessons": [
+        [
+          [
+            "Cumartesi akşamı için herhangi bir planın var mı?",
+            "Do you have any plans for Saturday evening?",
+            "'Planın var mı?' mevcudiyet sorgulayan davet girişidir.",
+            ""
+          ],
+          [
+            "Evimde arkadaşlarla küçük bir kutlama yapacağım.",
+            "I'm going to have a small celebration at home with friends.",
+            "Gelecek zaman eki '-ecek/-acak' planlanan eylemi bildirir.",
+            ""
+          ],
+          [
+            "Aramıza sen de katılmak ister misin?",
+            "Would you like to join us too?",
+            "'Aramıza katılmak' bir gruba dâhil olma davetidir.",
+            ""
+          ],
+          [
+            "Çok arzu ederdim ama önceden verilmiş bir sözüm var.",
+            "I'd love to, but I have a prior commitment.",
+            "'Önceden verilmiş söz' meşguliyet mazeretidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Eski okul arkadaşlarımla saat altıda buluşuyorum.",
+            "I'm meeting my old school friends at six.",
+            "'Buluşmak' işteş fiil olup karşılıklı bir araya gelmeyi anlatır.",
+            ""
+          ],
+          [
+            "Belki sonrasında hep beraber sinemaya gideriz.",
+            "Maybe we'll all go to the cinema together later.",
+            "'Hep beraber' topluca hareket etmeyi vurgular.",
+            ""
+          ],
+          [
+            "İstersen gelirken yanımda lezzetli atıştırmalıklar getirebilirim.",
+            "I can bring tasty snacks with me if you like.",
+            "'-rken' zarf-fiili eylemin zamanını bağlar.",
+            ""
+          ],
+          [
+            "Öyleyse saat tam yedide sinema salonunun önünde buluşalım.",
+            "Then let's meet right in front of the cinema at seven.",
+            "'Buluşalım' birinci çoğul istek kipidir.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ]
+}

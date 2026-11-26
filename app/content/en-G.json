@@ -1,0 +1,688 @@
+{
+ "G": [
+  {
+   "title": "Selamlaşma ve nezaket",
+   "lessons": [
+    [
+     [
+      "Excuse me, could you help me?",
+      "Affedersiniz, bana yardım edebilir misiniz?",
+      "Could you ...? en yaygın kibar rica kalıbıdır; Excuse me ile dikkat çekilir.",
+      ""
+     ],
+     [
+      "Thank you very much.",
+      "Çok teşekkür ederim.",
+      "Very much teşekkürü güçlendirir; cevap olarak genelde You're welcome denir.",
+      ""
+     ],
+     [
+      "You're welcome.",
+      "Rica ederim.",
+      "Teşekküre verilen standart yanıttır; No problem de aynı anlama gelir.",
+      ""
+     ],
+     [
+      "Sorry, I don't understand.",
+      "Üzgünüm, anlamıyorum.",
+      "Anlamadığında en çok işe yarayan kalıp; Sorry konuşmayı nazikçe başlatır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Could you speak more slowly, please?",
+      "Biraz daha yavaş konuşabilir misiniz?",
+      "More slowly daha yavaş demektir; please ricayı yumuşatır.",
+      ""
+     ],
+     [
+      "Pardon? Could you say that again?",
+      "Efendim? Bunu tekrar söyler misiniz?",
+      "Pardon? duyamadığında söylenir; Türkçedeki Efendim? gibi kullanılır.",
+      ""
+     ],
+     [
+      "Do you speak English?",
+      "İngilizce konuşuyor musunuz?",
+      "Do you speak ...? dil sormanın kalıbıdır; You speak English mi denmez.",
+      ""
+     ],
+     [
+      "How are you today?",
+      "Bugün nasılsınız?",
+      "How are you? selamlaşma sorusudur; cevap genelde Fine, thanks. And you? olur.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Havalimanında",
+   "lessons": [
+    [
+     [
+      "Your passport, please.",
+      "Pasaportunuz, lütfen.",
+      "Görevlinin söyleyeceği kalıp; passport pasaport demektir.",
+      ""
+     ],
+     [
+      "What's the purpose of your visit?",
+      "Ziyaretinizin amacı nedir?",
+      "Purpose amaç demektir; yanıt genelde Tourism veya Business olur.",
+      ""
+     ],
+     [
+      "I'm here on holiday.",
+      "Tatil için buradayım.",
+      "On holiday tatilde demektir; in holiday denmez.",
+      ""
+     ],
+     [
+      "How long will you stay?",
+      "Ne kadar kalacaksınız?",
+      "How long süre sorar; yanıt For one week gibi For ile başlar.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Window or aisle?",
+      "Cam kenarı mı koridor mu?",
+      "Check-in'de koltuk sorulurken duyulur; aisle koridor tarafıdır, s okunmaz.",
+      ""
+     ],
+     [
+      "Do you have anything to declare?",
+      "Beyan edecek bir şeyiniz var mı?",
+      "Gümrükte sorulur; declare beyan etmek demektir.",
+      ""
+     ],
+     [
+      "Where is gate twelve?",
+      "On iki numaralı kapı nerede?",
+      "Where is ...? yer sormanın en temel kalıbıdır.",
+      ""
+     ],
+     [
+      "Where can I pick up my luggage?",
+      "Bagajımı nereden alabilirim?",
+      "Pick up teslim almak demektir; luggage sayılamaz isimdir, luggages denmez.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Taksi ve toplu taşıma",
+   "lessons": [
+    [
+     [
+      "To the airport, please.",
+      "Havalimanına, lütfen.",
+      "To ... please gidilecek yeri söylemenin en kısa yoludur.",
+      ""
+     ],
+     [
+      "How much is the fare?",
+      "Ücret ne kadar?",
+      "Ulaşım ücretine price değil fare denir.",
+      ""
+     ],
+     [
+      "Could you turn on the meter?",
+      "Taksimetreyi açar mısınız?",
+      "Turn on açmak demektir; meter taksimetredir.",
+      ""
+     ],
+     [
+      "Keep the change.",
+      "Üstü kalsın.",
+      "Bahşiş bırakırken kullanılan kısa ve nazik kalıptır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "One ticket to the city center, please.",
+      "Şehir merkezine bir bilet, lütfen.",
+      "Bilet isterken One ticket to ..., please kalıbı kullanılır.",
+      ""
+     ],
+     [
+      "Which platform does the train leave from?",
+      "Tren hangi perondan kalkıyor?",
+      "Leave from edatı sonda kalır; Türkçe sıralamadan farklıdır.",
+      ""
+     ],
+     [
+      "Does this bus go downtown?",
+      "Bu otobüs şehir merkezine gidiyor mu?",
+      "Does this bus go ...? güzergah sorar; downtown şehir merkezi demektir.",
+      ""
+     ],
+     [
+      "Could you tell me when to get off?",
+      "Ne zaman ineceğimi söyler misiniz?",
+      "Get off araçtan inmek, get on binmek demektir.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Otele giriş",
+   "lessons": [
+    [
+     [
+      "I have a reservation.",
+      "Rezervasyonum var.",
+      "Resepsiyonda ilk söylenen kalıp; reservation rezervasyondur.",
+      ""
+     ],
+     [
+      "What name is it under?",
+      "Hangi isimle yapıldı?",
+      "Under the name kalıbıyla görevli rezervasyon adını sorar.",
+      ""
+     ],
+     [
+      "Here is your key card.",
+      "İşte oda kartınız.",
+      "Key card otellerde anahtar yerine kullanılan karttır.",
+      ""
+     ],
+     [
+      "Breakfast is from seven to ten.",
+      "Kahvaltı yedi ile on arasında.",
+      "From ... to ... saat aralığını bildirir.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Could I have a late checkout?",
+      "Geç çıkış yapabilir miyim?",
+      "Checkout odayı boşaltma saatidir; late geç demektir.",
+      ""
+     ],
+     [
+      "The air conditioner isn't working.",
+      "Klima çalışmıyor.",
+      "Isn't working o anda çalışmayan bir şeyi anlatır.",
+      ""
+     ],
+     [
+      "Could you send extra towels, please?",
+      "Fazladan havlu gönderir misiniz?",
+      "Extra fazladan demektir; Could you send ...? oda servisi için kalıptır.",
+      ""
+     ],
+     [
+      "What time is checkout?",
+      "Çıkış saati kaç?",
+      "What time is ...? saat sormanın temel kalıbıdır.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Restoranda sipariş",
+   "lessons": [
+    [
+     [
+      "A table for two, please.",
+      "İki kişilik masa, lütfen.",
+      "A table for + sayı, kişi sayısını belirtir.",
+      ""
+     ],
+     [
+      "Could I see the menu?",
+      "Menüye bakabilir miyim?",
+      "Could I ...? en kibar isteme kalıplarından biridir.",
+      ""
+     ],
+     [
+      "I'll have the grilled fish.",
+      "Izgara balık alacağım.",
+      "I'll have sipariş verirken kullanılan doğal kalıptır.",
+      ""
+     ],
+     [
+      "Could we have the bill, please?",
+      "Hesabı getirir misiniz?",
+      "Bill hesap demektir; Amerikan İngilizcesinde check de denir.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Are you ready to order?",
+      "Sipariş vermeye hazır mısınız?",
+      "Garsonun sorusu; ready to order sipariş için hazır demektir.",
+      ""
+     ],
+     [
+      "Still or sparkling water?",
+      "Sade su mu maden suyu mu?",
+      "Still gazsız, sparkling gazlı su demektir.",
+      ""
+     ],
+     [
+      "Is there any meat in this?",
+      "Bunun içinde et var mı?",
+      "Is there any ...? içinde ne olduğunu sormanın kalıbıdır.",
+      ""
+     ],
+     [
+      "I'm allergic to nuts.",
+      "Kuruyemişe alerjim var.",
+      "Allergic to ... alerjini anlatır; to edatını unutma.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Alışveriş ve pazarlık",
+   "lessons": [
+    [
+     [
+      "How much is this?",
+      "Bu ne kadar?",
+      "Fiyat sormanın en kısa ve en yaygın yoludur.",
+      ""
+     ],
+     [
+      "Do you have this in a larger size?",
+      "Bunun daha büyük bedeni var mı?",
+      "Do you have ...? aradığın ürünü sormanın kalıbıdır.",
+      ""
+     ],
+     [
+      "Can I try it on?",
+      "Deneyebilir miyim?",
+      "Try on kıyafet denemektir; try tek başına denemek demektir.",
+      ""
+     ],
+     [
+      "I'm just looking, thanks.",
+      "Sadece bakıyorum, teşekkürler.",
+      "Satıcı yardım teklif edince verilen klasik yanıttır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "That's too expensive for me.",
+      "Bu benim için çok pahalı.",
+      "Too bir şeyin fazla olduğunu söyler; very ile karıştırma.",
+      ""
+     ],
+     [
+      "Could you give me a discount?",
+      "Bana indirim yapabilir misiniz?",
+      "Discount indirimdir; pazarlıkta kibarca sorulur.",
+      ""
+     ],
+     [
+      "Is this your best price?",
+      "Bu son fiyatınız mı?",
+      "Best price en iyi fiyat demektir; pazarlığın klasik sorusudur.",
+      ""
+     ],
+     [
+      "I'll take it.",
+      "Bunu alıyorum.",
+      "Karar verince söylenir; take burada satın almak demektir.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Yol tarifi",
+   "lessons": [
+    [
+     [
+      "Where is the nearest bus stop?",
+      "En yakın otobüs durağı nerede?",
+      "Nearest en yakın demektir; başına the gelir.",
+      ""
+     ],
+     [
+      "Go straight ahead.",
+      "Dümdüz ilerleyin.",
+      "Straight ahead düz devam et demektir.",
+      ""
+     ],
+     [
+      "Turn left at the corner.",
+      "Köşeden sola dönün.",
+      "Turn left sola, turn right sağa dön demektir.",
+      ""
+     ],
+     [
+      "It's on your right.",
+      "Sağ tarafınızda.",
+      "On your right sağ tarafta, on your left sol tarafta demektir.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Is it far from the station?",
+      "İstasyondan uzak mı?",
+      "Far from ... uzak demektir; yakın için close denir.",
+      ""
+     ],
+     [
+      "It's about five minutes on foot.",
+      "Yürüyerek yaklaşık beş dakika.",
+      "On foot yürüyerek demektir; araçla için by car denir.",
+      ""
+     ],
+     [
+      "Can you show me on the map?",
+      "Haritada gösterebilir misiniz?",
+      "Show me on the map yön sorarken çok işe yarar.",
+      ""
+     ],
+     [
+      "Cross the street at the lights.",
+      "Işıklardan karşıya geçin.",
+      "Cross the street karşıya geçmek; lights trafik ışıklarıdır.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Para ve ödeme",
+   "lessons": [
+    [
+     [
+      "Do you accept credit cards?",
+      "Kredi kartı kabul ediyor musunuz?",
+      "Accept kabul etmek demektir; kartla ödeme sorarken kullanılır.",
+      ""
+     ],
+     [
+      "Cash or card?",
+      "Nakit mi kart mı?",
+      "Kasada sorulan klasik soru; cash nakit demektir.",
+      ""
+     ],
+     [
+      "Can I pay by card?",
+      "Kartla ödeyebilir miyim?",
+      "Pay by card kartla ödemektir; by ödeme yöntemini belirtir.",
+      ""
+     ],
+     [
+      "Here's your change.",
+      "Para üstünüz.",
+      "Change hem bozuk para hem para üstü demektir.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Where can I exchange money?",
+      "Nerede para bozdurabilirim?",
+      "Exchange money döviz bozdurmak demektir.",
+      ""
+     ],
+     [
+      "Is service included?",
+      "Servis ücreti dahil mi?",
+      "Included dahil demektir; restoranda bahşiş için sorulur.",
+      ""
+     ],
+     [
+      "Could I have a receipt, please?",
+      "Fiş alabilir miyim, lütfen?",
+      "Receipt fiş demektir; içindeki p harfi okunmaz.",
+      ""
+     ],
+     [
+      "I think there's a mistake in the bill.",
+      "Sanırım hesapta bir hata var.",
+      "I think ile itiraz kibarca yumuşatılır; mistake hata demektir.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Sağlık ve eczane",
+   "lessons": [
+    [
+     [
+      "I don't feel well.",
+      "Kendimi iyi hissetmiyorum.",
+      "Feel well iyi hissetmek demektir; rahatsızlığı anlatan en kısa kalıp.",
+      ""
+     ],
+     [
+      "I have a headache.",
+      "Başım ağrıyor.",
+      "Ağrılarda I have a ... kalıbı kullanılır: headache, toothache.",
+      ""
+     ],
+     [
+      "Is there a pharmacy nearby?",
+      "Yakınlarda eczane var mı?",
+      "Pharmacy eczanedir; ph burada f sesi verir.",
+      ""
+     ],
+     [
+      "Do you have something for a cold?",
+      "Soğuk algınlığına iyi gelen bir şey var mı?",
+      "Something for ... bir rahatsızlık için ilaç sormanın kalıbıdır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "I need to see a doctor.",
+      "Doktora görünmem lazım.",
+      "Need to + fiil bir şeyi yapma ihtiyacını anlatır.",
+      ""
+     ],
+     [
+      "Where does it hurt?",
+      "Neresi ağrıyor?",
+      "Doktorun sorusu; hurt acımak, ağrımak demektir.",
+      ""
+     ],
+     [
+      "Take one tablet three times a day.",
+      "Günde üç kez bir tablet alın.",
+      "Three times a day günde üç kez demektir.",
+      ""
+     ],
+     [
+      "I have a fever and a sore throat.",
+      "Ateşim ve boğaz ağrım var.",
+      "Fever ateş, sore throat boğaz ağrısıdır.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Acil durumlar",
+   "lessons": [
+    [
+     [
+      "Please help me!",
+      "Lütfen bana yardım edin!",
+      "Acil durumda kısa ve net söylenir; Help! diye de bağırılır.",
+      ""
+     ],
+     [
+      "Call an ambulance, please!",
+      "Lütfen ambulans çağırın!",
+      "Ambulance önünde a değil an kullanılır.",
+      ""
+     ],
+     [
+      "I've lost my passport.",
+      "Pasaportumu kaybettim.",
+      "I've lost bir şeyin şu an kayıp olduğunu anlatır.",
+      ""
+     ],
+     [
+      "Where is the police station?",
+      "Karakol nerede?",
+      "Police station karakol demektir; police 'pılîs' diye okunur, vurgu ikinci hecededir (Türkçedeki 'polis' gibi ilk hecede değil).",
+      ""
+     ]
+    ],
+    [
+     [
+      "My wallet has been stolen.",
+      "Cüzdanım çalındı.",
+      "Has been stolen edilgen yapıdır; çalındı demektir.",
+      ""
+     ],
+     [
+      "Could you call the police?",
+      "Polisi arar mısınız?",
+      "Could you call ...? başkasından yardım isterken kibar kalıptır.",
+      ""
+     ],
+     [
+      "There's been an accident.",
+      "Bir kaza oldu.",
+      "There's been yeni olmuş bir olayı bildirir.",
+      ""
+     ],
+     [
+      "I'm lost, can you help me?",
+      "Kayboldum, bana yardım edebilir misiniz?",
+      "Lost kayıp ya da yolunu şaşırmış demektir; I lost kaybettim demektir.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Telefon, internet ve SIM kart",
+   "lessons": [
+    [
+     [
+      "Is there free Wi-Fi here?",
+      "Burada ücretsiz Wi-Fi var mı?",
+      "Free burada bedava demektir; özgür anlamı yoktur.",
+      ""
+     ],
+     [
+      "What's the Wi-Fi password?",
+      "Wi-Fi şifresi nedir?",
+      "Password şifre demektir; Türkçedeki parola gibi.",
+      ""
+     ],
+     [
+      "I need a SIM card.",
+      "Bir SIM karta ihtiyacım var.",
+      "I need + ürün, bir şeye ihtiyaç duymanın temel kalıbıdır.",
+      ""
+     ],
+     [
+      "Do you sell prepaid SIM cards?",
+      "Ön ödemeli SIM kart satıyor musunuz?",
+      "Prepaid ön ödemeli, kontörlü hat demektir.",
+      ""
+     ]
+    ],
+    [
+     [
+      "How much data is included?",
+      "Ne kadar internet paketi dahil?",
+      "Data mobil internet kotasıdır; included dahil demektir.",
+      ""
+     ],
+     [
+      "Could you activate it for me?",
+      "Bunu benim için etkinleştirir misiniz?",
+      "Activate etkinleştirmek demektir; hat açtırırken kullanılır.",
+      ""
+     ],
+     [
+      "My phone has no signal.",
+      "Telefonum çekmiyor.",
+      "No signal çekmiyor demektir; signal sinyaldir.",
+      ""
+     ],
+     [
+      "Can I charge my phone here?",
+      "Telefonumu burada şarj edebilir miyim?",
+      "Charge şarj etmek demektir; Can I ...? izin sorar.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Gezilecek yerler",
+   "lessons": [
+    [
+     [
+      "What time does the museum open?",
+      "Müze kaçta açılıyor?",
+      "What time does ... open? açılış saatini sormanın kalıbıdır.",
+      ""
+     ],
+     [
+      "How much is the entrance fee?",
+      "Giriş ücreti ne kadar?",
+      "Entrance fee giriş ücretidir; ticket bilet demektir.",
+      ""
+     ],
+     [
+      "Are there any student discounts?",
+      "Öğrenci indirimi var mı?",
+      "Are there any ...? çoğul şeyler için var mı diye sorar.",
+      ""
+     ],
+     [
+      "Where can I buy tickets?",
+      "Biletleri nereden alabilirim?",
+      "Buy tickets bilet satın almak demektir.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Could you take a photo of us?",
+      "Bizim fotoğrafımızı çeker misiniz?",
+      "Take a photo fotoğraf çekmek demektir; make a photo denmez.",
+      ""
+     ],
+     [
+      "Is there a guided tour?",
+      "Rehberli tur var mı?",
+      "Guided tour rehberli gezidir; guide rehber demektir.",
+      ""
+     ],
+     [
+      "What do you recommend?",
+      "Ne önerirsiniz?",
+      "Recommend önermek demektir; tavsiye isterken çok işe yarar.",
+      ""
+     ],
+     [
+      "What's worth seeing around here?",
+      "Burada görmeye değer ne var?",
+      "Worth seeing görmeye değer demektir; fiile -ing eklenir.",
+      ""
+     ]
+    ]
+   ]
+  }
+ ]
+}

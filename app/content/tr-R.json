@@ -1,0 +1,46 @@
+{
+  "R": [
+    [
+      {
+        "title": "İstanbul'da Bir Sabah",
+        "text": "Benim adım Ali. Yirmi iki yaşındayım ve doğma büyüme İstanbulluyum. Her sabah erkenden uyanır, vapurla karşı yakaya geçerim. Boğaz'ın serin rüzgârı insana hayat verir. Üniversitede filoloji okuyorum ve yeni lisanlar öğrenmeyi tutkuyla seviyorum.",
+        "tr": "My name is Ali. I am twenty-two years old and born and raised in Istanbul. Every morning I wake up early and cross to the opposite shore by ferry. The cool wind of the Bosphorus gives life to people. I study philology at university and passionately love learning new languages."
+      }
+    ],
+    [
+      {
+        "title": "Antalya'dan Sıcak Selamlar",
+        "text": "Merhaba kadim dostum! Sana Akdeniz'in incisi Antalya'dan sesleniyorum. Hava pırıl pırıl, deniz ise turkuaz renginde. Dün tarihi Kaleiçi sokaklarında kayboldum ve taze sıkılmış portakal suyu içtim. En kısa zamanda buralara gelmeni sabırsızlıkla bekliyorum.",
+        "tr": "Hello my ancient friend! I am calling out to you from Antalya, the pearl of the Mediterranean. The weather is bright, and the sea is turquoise. Yesterday I got lost in historical Kaleiçi streets and drank freshly squeezed orange juice. I look forward with impatience to your coming here as soon as possible."
+      }
+    ],
+    [
+      {
+        "title": "Şehirde Bisiklet Keyfi",
+        "text": "Büyükşehirlerin karmaşık trafiğinde bisikletle seyahat etmek hem bedeni dinç tutar hem de doğayı karbon salınımından korur. Artan bisiklet yolları sayesinde artık pek çok genç işine ve okuluna pedal çevirerek gitmeyi tercih ediyor.",
+        "tr": "Traveling by bicycle in the complex traffic of metropolises both keeps the body fit and protects nature from carbon emissions. Thanks to increasing bicycle paths, many young people now prefer going to work and school by pedaling."
+      }
+    ],
+    [
+      {
+        "title": "Uzaktan Çalışma Düzeni",
+        "text": "Modern bilişim teknolojileri sayesinde evden çalışmak gündelik hayatı yeniden tanzim etti. İşe gidiş geliş çilesini ortadan kaldıran bu model, mesai ile dinlenme vakitleri arasında sıkı bir disiplin kurulmasını zorunlu kılıyor.",
+        "tr": "Thanks to modern information technologies, working from home has reorganized daily life. Eliminating the ordeal of commuting, this model necessitates establishing a strict discipline between working hours and rest times."
+      }
+    ],
+    [
+      {
+        "title": "Bilgi Çağında Bellek",
+        "text": "Arama motorlarının sağladığı anlık bilgi bolluğu, hafızada kuru malumat tutma ihtiyacını azalttı. Günümüz insanı için asıl mühim olan, bilgi yığınları arasından hakikati ayırt edebilme basiretini kazanmaktır.",
+        "tr": "The abundance of instant information provided by search engines has reduced the need to hold dry knowledge in memory. What is truly important for modern humans is to gain the foresight to distinguish truth among piles of information."
+      }
+    ],
+    [
+      {
+        "title": "Edebi Tercümenin Ruhu",
+        "text": "Nitelikli bir edebi çeviri, sözcükleri bir dilden diğerine mekanik olarak aktarmaktan ibaret değildir. Asıl hüner, yazarın muhayyilesindeki estetik coşkuyu ve metnin derunundaki gizli ahengi yeni bir dilde baştan yaratabilmektir.",
+        "tr": "A qualified literary translation does not consist of mechanically transferring words from one language to another. The true craft is being able to recreate the aesthetic enthusiasm in the author's imagination and the secret harmony within the text from scratch in a new language."
+      }
+    ]
+  ]
+}

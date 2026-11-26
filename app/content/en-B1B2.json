@@ -1,0 +1,576 @@
+{
+ "B1": [
+  {
+   "title": "İş görüşmesi ve iş hayatı",
+   "lessons": [
+    [
+     [
+      "I've applied for the sales assistant position at your company.",
+      "Şirketinizdeki satış asistanlığı pozisyonuna başvurdum.",
+      "Present perfect başvuruyu şimdiyle bağlar; apply for denir, apply to değil.",
+      ""
+     ],
+     [
+      "I have worked in a small shop for two years.",
+      "İki yıldır küçük bir dükkânda çalışıyorum.",
+      "For + süre ile present perfect, Türkçedeki 'iki yıldır çalışıyorum' yapısına denk gelir.",
+      ""
+     ],
+     [
+      "If you give me the job, I'll start next Monday.",
+      "Bana işi verirseniz, gelecek pazartesi başlarım.",
+      "First conditional: if cümlesinde present simple, ana cümlede will kullanılır.",
+      ""
+     ],
+     [
+      "They asked me if I could work on weekends.",
+      "Hafta sonları çalışıp çalışamayacağımı sordular.",
+      "Reported speech'te evet/hayır sorusu if ile aktarılır ve düz cümle sırasına döner.",
+      ""
+     ]
+    ],
+    [
+     [
+      "I'm looking forward to hearing from you soon.",
+      "En kısa zamanda sizden haber almayı dört gözle bekliyorum.",
+      "Look forward to'dan sonra fiil -ing alır; buradaki to bir edattır, hearing denir.",
+      ""
+     ],
+     [
+      "My manager told me to hand in the report today.",
+      "Müdürüm bana raporu bugün teslim etmemi söyledi.",
+      "Tell someone to + fiil kalıbı; hand in 'teslim etmek' anlamında bir phrasal verb'dür.",
+      ""
+     ],
+     [
+      "We've run out of paper, so I'll order some more.",
+      "Kâğıdımız bitti, o yüzden biraz daha sipariş vereceğim.",
+      "Run out of 'tükenmek' demektir; tükenen şey of'tan sonra gelir.",
+      ""
+     ],
+     [
+      "I think working from home is better than commuting every day.",
+      "Bence evden çalışmak her gün işe gidip gelmekten daha iyi.",
+      "Karşılaştırmada better than kullanılır; fiil özne olunca -ing alır.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Okul ve eğitim",
+   "lessons": [
+    [
+     [
+      "I've been studying English since I was twelve years old.",
+      "On iki yaşımdan beri İngilizce çalışıyorum.",
+      "Since bir başlangıç noktası verir (since I was twelve); for ise süre verir.",
+      ""
+     ],
+     [
+      "Our teacher gave us a lot of homework yesterday.",
+      "Öğretmenimiz dün bize çok ödev verdi.",
+      "Homework sayılamayan bir addır; a homework ya da homeworks denmez.",
+      ""
+     ],
+     [
+      "If I pass the exam, I'll apply to university.",
+      "Sınavı geçersem üniversiteye başvuracağım.",
+      "If cümlesinde gelecek anlamı olsa da will kullanılmaz, present simple gelir.",
+      ""
+     ],
+     [
+      "She said she had missed the lesson because she was ill.",
+      "Hasta olduğu için dersi kaçırdığını söyledi.",
+      "Reported speech'te geçmişteki olay past perfect'e kayar: had missed.",
+      ""
+     ]
+    ],
+    [
+     [
+      "I can't make up my mind about which course to take.",
+      "Hangi kursu alacağıma bir türlü karar veremiyorum.",
+      "Make up one's mind 'karar vermek' demektir; my, özneye göre değişir.",
+      ""
+     ],
+     [
+      "The lecture was so boring that I nearly fell asleep.",
+      "Ders o kadar sıkıcıydı ki neredeyse uyuyakalacaktım.",
+      "So + sıfat + that 'o kadar ki' anlamı verir; nearly 'az kalsın' demektir.",
+      ""
+     ],
+     [
+      "You should revise your notes before the exam starts.",
+      "Sınav başlamadan önce notlarını tekrar etmelisin.",
+      "İngilizcede revise 'tekrar çalışmak' demektir; 'revize etmek' ile karıştırma.",
+      ""
+     ],
+     [
+      "I wish I had more time to study for my finals.",
+      "Keşke finallerime çalışmak için daha fazla vaktim olsa.",
+      "Wish + past simple şimdiki zamandaki isteği anlatır: had, have değil.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Teknoloji ve internet",
+   "lessons": [
+    [
+     [
+      "I've just downloaded a new app to learn vocabulary.",
+      "Kelime öğrenmek için az önce yeni bir uygulama indirdim.",
+      "Just ile present perfect 'az önce' anlamı verir; just yardımcı fiilden sonra gelir.",
+      ""
+     ],
+     [
+      "My phone keeps freezing, so I have to restart it.",
+      "Telefonum sürekli donuyor, bu yüzden yeniden başlatmam gerekiyor.",
+      "Keep + -ing bir şeyin tekrar tekrar olduğunu anlatır.",
+      ""
+     ],
+     [
+      "If you forget your password, click on the reset link.",
+      "Şifreni unutursan sıfırlama bağlantısına tıkla.",
+      "If cümlesinden sonra emir cümlesi gelebilir; click on 'üzerine tıklamak' demektir.",
+      ""
+     ],
+     [
+      "He told me that he had turned off his notifications.",
+      "Bildirimlerini kapattığını bana söyledi.",
+      "Turn off 'kapatmak' demektir; zamirle turned them off denir, turned off them değil.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Have you ever bought something from an online store?",
+      "Hiç online bir mağazadan bir şey satın aldın mı?",
+      "Have you ever...? deneyim sorar; ever soruda, never olumsuz anlamda kullanılır.",
+      ""
+     ],
+     [
+      "I don't trust websites that ask for too much personal information.",
+      "Çok fazla kişisel bilgi isteyen sitelere güvenmem.",
+      "That, websites'i niteleyen ilgi zamiridir; Türkçedeki -en sıfat-fiil ekine denk gelir.",
+      ""
+     ],
+     [
+      "Social media can be useful as long as you use it carefully.",
+      "Sosyal medya dikkatli kullandığın sürece faydalı olabilir.",
+      "As long as 'olduğu sürece' demektir; sonrasında present simple gelir.",
+      ""
+     ],
+     [
+      "I'd rather read a book than scroll on my phone.",
+      "Telefonumda gezinmektense kitap okumayı tercih ederim.",
+      "Would rather + yalın fiil, than ile birlikte kullanılır ve to almaz.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Fikir bildirme",
+   "lessons": [
+    [
+     [
+      "In my opinion, public transport should be cheaper for students.",
+      "Bence toplu taşıma öğrenciler için daha ucuz olmalı.",
+      "In my opinion virgülle başlar; 'bence' demektir ve I think ile aynı işlevdedir.",
+      ""
+     ],
+     [
+      "I don't think it's a good idea to quit now.",
+      "Şimdi bırakmanın iyi bir fikir olduğunu sanmıyorum.",
+      "Olumsuzluk think'e gelir: I don't think; I think it isn't denmez.",
+      ""
+     ],
+     [
+      "I see what you mean, but I disagree with that point.",
+      "Ne demek istediğini anlıyorum ama bu noktada katılmıyorum.",
+      "Disagree with bir şeye ya da kişiye katılmamaktır; am disagree denmez.",
+      ""
+     ],
+     [
+      "If you ask me, we should spend less time on homework.",
+      "Bana sorarsan, ödeve daha az vakit ayırmalıyız.",
+      "If you ask me, 'bana sorarsan' anlamında samimi bir fikir bildirme kalıbıdır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "As far as I'm concerned, learning to cook is essential.",
+      "Bana kalırsa yemek yapmayı öğrenmek şart.",
+      "As far as I'm concerned 'bana kalırsa' demektir; kişisel görüşü yumuşak sunar.",
+      ""
+     ],
+     [
+      "I'm not sure, but I'd say it's worth trying.",
+      "Emin değilim ama bence denemeye değer.",
+      "Worth'ten sonra fiil -ing alır: worth trying denir, worth to try denmez.",
+      ""
+     ],
+     [
+      "Personally, I prefer studying in the morning to studying at night.",
+      "Şahsen sabahları çalışmayı gece çalışmaya tercih ederim.",
+      "Prefer X to Y yapısında than değil to kullanılır; ikisi de -ing alır.",
+      ""
+     ],
+     [
+      "That's a good point, although I'm still not completely convinced.",
+      "İyi bir nokta ama yine de tam ikna olmadım.",
+      "Although karşıtlık bağlacıdır; but ile aynı cümlede kullanılmaz.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Deneyimler ve hatıralar",
+   "lessons": [
+    [
+     [
+      "I'll never forget the day I moved to a new city.",
+      "Yeni bir şehre taşındığım günü asla unutmayacağım.",
+      "The day'den sonra that ya da when gerekmez; ilgi cümleciği doğrudan gelebilir.",
+      ""
+     ],
+     [
+      "As a child, I used to play outside every day.",
+      "Çocukken her gün dışarıda oynardım.",
+      "Used to geçmişte bırakılmış alışkanlığı anlatır; fiil yalın kalır: used to play.",
+      ""
+     ],
+     [
+      "I've never been abroad, but I'd love to go someday.",
+      "Hiç yurt dışına çıkmadım ama bir gün gitmeyi çok isterim.",
+      "Been to 'gidip gelmek' demektir; gone to 'gitti, hâlâ orada' anlamı taşır.",
+      ""
+     ],
+     [
+      "We were walking home when it suddenly started to rain.",
+      "Eve yürüyorduk ki birden yağmur başladı.",
+      "Süren eylem past continuous, araya giren olay past simple ile anlatılır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Last summer, I got to know a lot of interesting people.",
+      "Geçen yaz çok ilginç insanlarla tanıştım.",
+      "Get to know 'yakından tanımak' demektir; meet'ten farkı daha derin tanışmadır.",
+      ""
+     ],
+     [
+      "It took us two hours to get to the station.",
+      "İstasyona ulaşmamız iki saat sürdü.",
+      "It takes + kişi + süre + to-fiil kalıbı 'ne kadar sürdü' anlatır.",
+      ""
+     ],
+     [
+      "That was the best meal I've ever had in my life.",
+      "Hayatımda yediğim en güzel yemekti.",
+      "Superlative'den sonra present perfect gelir: the best ... I've ever had.",
+      ""
+     ],
+     [
+      "Looking back, I'm glad I didn't give up on my dream.",
+      "Dönüp bakınca hayalimden vazgeçmediğime sevindim.",
+      "Give up on 'vazgeçmek' demektir; Looking back geriye dönük bir söylem kalıbıdır.",
+      ""
+     ]
+    ]
+   ]
+  }
+ ],
+ "B2": [
+  {
+   "title": "Haberler ve toplum",
+   "lessons": [
+    [
+     [
+      "According to the report, traffic in big cities has worsened over the past decade.",
+      "Rapora göre büyük şehirlerdeki trafik son on yılda kötüleşti.",
+      "According to + kaynak, bilginin kaynağını belirtir; to'dan sonra isim gelir.",
+      ""
+     ],
+     [
+      "More bike lanes are being built in order to reduce congestion downtown.",
+      "Şehir merkezindeki sıkışıklığı azaltmak için daha fazla bisiklet yolu yapılıyor.",
+      "Present continuous passive: are being built, şu anda süren işi edilgen anlatır.",
+      ""
+     ],
+     [
+      "The new metro line, which opened last month, has already attracted thousands of passengers.",
+      "Geçen ay açılan yeni metro hattı şimdiden binlerce yolcu çekti.",
+      "Virgüllü which ek bilgi verir (non-defining); burada that kullanılamaz.",
+      ""
+     ],
+     [
+      "If the city had invested earlier, commuters wouldn't be stuck in traffic now.",
+      "Şehir daha erken yatırım yapsaydı, işe gidenler şimdi trafikte sıkışıp kalmazdı.",
+      "Mixed conditional: geçmişteki sebep (had invested), şimdiki sonucu (wouldn't be) etkiler.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Volunteering has become more popular among young people, although it takes up free time.",
+      "Gönüllülük boş zamanı alsa da gençler arasında daha popüler hâle geldi.",
+      "Although ile but birlikte kullanılmaz; take up 'zaman almak' anlamına gelir.",
+      ""
+     ],
+     [
+      "Hundreds of residents are said to have joined the neighborhood clean-up last weekend.",
+      "Geçen hafta sonu yüzlerce mahalle sakininin temizliğe katıldığı söyleniyor.",
+      "Is said to have + V3 geçmişteki bir olayla ilgili duyumu edilgen aktarır.",
+      ""
+     ],
+     [
+      "Whereas some see volunteering as a duty, others treat it as a hobby.",
+      "Kimileri gönüllülüğü bir görev olarak görürken, kimileri onu hobi sayıyor.",
+      "Whereas iki karşıt durumu yan yana koyar; 'iken, oysa' anlamındadır.",
+      ""
+     ],
+     [
+      "Local clinics must be better supported if waiting times are to improve.",
+      "Yerel kliniklere daha iyi destek verilmeli ki bekleme süreleri düzelsin.",
+      "If ... are to improve, bir amaç için gereken koşulu resmî biçimde belirtir.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Çevre ve sürdürülebilirlik",
+   "lessons": [
+    [
+     [
+      "If more people recycled, we wouldn't need so many landfill sites.",
+      "Daha fazla insan geri dönüşüm yapsa, bu kadar çok çöp sahasına ihtiyacımız olmazdı.",
+      "Second conditional: if + past simple, would + yalın fiil; 'olsa, olurdu' kalıbına denk gelir.",
+      ""
+     ],
+     [
+      "Plastic bags, which take centuries to decompose, are being banned in many countries.",
+      "Çürümesi yüzyıllar süren plastik poşetler birçok ülkede yasaklanıyor.",
+      "Which cümleciği virgüllerle araya girer; Türkçede sıfat-fiil gibi çevrilir.",
+      ""
+     ],
+     [
+      "I wish public transport were more reliable; then fewer people would drive.",
+      "Keşke toplu taşıma daha güvenilir olsa; o zaman daha az insan araba kullanırdı.",
+      "Wish sonrası were tüm öznelerle kullanılabilir; günlük dilde was da duyulur.",
+      ""
+     ],
+     [
+      "Had we acted ten years ago, the damage would have been much smaller.",
+      "On yıl önce harekete geçseydik, zarar çok daha küçük olurdu.",
+      "Had we acted, if we had acted'in devrik biçimidir; resmî ve yazılı dilde yaygındır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Solar panels have become so cheap that many households can afford them.",
+      "Güneş panelleri o kadar ucuzladı ki birçok hane bunları satın alabiliyor.",
+      "So + sıfat + that sonuç bildirir; afford, can ile 'maddi olarak karşılamak' demektir.",
+      ""
+     ],
+     [
+      "Energy that is wasted at home could easily be saved with better insulation.",
+      "Evde boşa harcanan enerji, daha iyi yalıtımla kolayca tasarruf edilebilir.",
+      "Could be + V3, edilgen yapıda bir olasılığı ya da imkânı anlatır.",
+      ""
+     ],
+     [
+      "Not only does cycling cut emissions, but it also keeps people fit.",
+      "Bisiklet sürmek yalnızca salımları azaltmakla kalmaz, insanları formda da tutar.",
+      "Not only başa gelirse özne ile yardımcı fiil yer değiştirir: does cycling cut.",
+      ""
+     ],
+     [
+      "Sustainable living must be seen as a long-term habit rather than a trend.",
+      "Sürdürülebilir yaşam bir moda değil, uzun vadeli bir alışkanlık olarak görülmeli.",
+      "Rather than 'yerine' demektir; must be seen edilgen modal yapıdır.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Tartışma ve ikna",
+   "lessons": [
+    [
+     [
+      "I understand your point; however, the evidence suggests otherwise.",
+      "Ne demek istediğini anlıyorum; ancak kanıtlar aksini gösteriyor.",
+      "However noktalı virgülden sonra gelir ve virgül alır; 'ancak' anlamındadır.",
+      ""
+     ],
+     [
+      "You can't deny that remote work has changed how companies operate.",
+      "Uzaktan çalışmanın şirketlerin işleyişini değiştirdiğini inkâr edemezsin.",
+      "Deny'dan sonra that cümleciği ya da -ing gelir; 'inkâr etmek' demektir.",
+      ""
+     ],
+     [
+      "If you had listened carefully, you would have noticed the flaw in his argument.",
+      "Dikkatle dinleseydin, onun argümanındaki hatayı fark ederdin.",
+      "Third conditional: if + had + V3, would have + V3; geçmişte olmayan şeyi anlatır.",
+      ""
+     ],
+     [
+      "It could be argued that strict rules do more harm than good.",
+      "Katı kuralların fayda yerine zarar verdiği savunulabilir.",
+      "It could be argued that, görüşü ihtiyatlı sunan edilgen bir akademik kalıptır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Many people assume that older workers resist change, but that isn't necessarily true.",
+      "Birçok kişi yaşlı çalışanların değişime direndiğini varsayar ama bu mutlaka doğru değil.",
+      "Not necessarily 'her zaman öyle değil' demektir; karşı görüşü yumuşakça düzeltir.",
+      ""
+     ],
+     [
+      "Let me put it another way, so that there's no misunderstanding.",
+      "Başka türlü ifade edeyim ki yanlış anlaşılma olmasın.",
+      "So that amaç bildirir; sonrasında genellikle can, could ya da present simple gelir.",
+      ""
+     ],
+     [
+      "Whatever you say, I still think we should hear both sides.",
+      "Ne dersen de, bence yine de iki tarafı da dinlemeliyiz.",
+      "Whatever 'her ne olursa' anlamında kullanılır: whatever + özne + fiil.",
+      ""
+     ],
+     [
+      "He must have misunderstood the question, otherwise he wouldn't have answered like that.",
+      "Soruyu yanlış anlamış olmalı, yoksa öyle cevap vermezdi.",
+      "Must have + V3 geçmişle ilgili güçlü çıkarım yapar; otherwise 'aksi halde' demektir.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Sağlıklı yaşam ve ruh hâli",
+   "lessons": [
+    [
+     [
+      "I've been feeling exhausted lately, probably because I haven't been sleeping well.",
+      "Son zamanlarda kendimi bitkin hissediyorum, muhtemelen iyi uyuyamadığım için.",
+      "Present perfect continuous şimdiyi etkileyen süregelen durumu anlatır: have been feeling.",
+      ""
+     ],
+     [
+      "If I got more sleep, I would probably be much less stressed.",
+      "Daha çok uyusam, muhtemelen çok daha az stresli olurdum.",
+      "Probably yardımcı fiilden sonra gelir: would probably be; olumsuzda probably wouldn't.",
+      ""
+     ],
+     [
+      "Doctors recommend that adults exercise at least thirty minutes a day.",
+      "Doktorlar yetişkinlerin günde en az otuz dakika egzersiz yapmasını önerir.",
+      "Recommend that'ten sonra fiil yalın kalır: adults exercise; -s eki gelmez.",
+      ""
+     ],
+     [
+      "Stress can be motivating in small doses, whereas constant pressure is harmful.",
+      "Stres küçük dozlarda motive edici olabilir, oysa sürekli baskı zararlıdır.",
+      "Whereas cümle ortasında karşıtlık kurar; but'tan daha resmî ve dengeli durur.",
+      ""
+     ]
+    ],
+    [
+     [
+      "I used to skip breakfast, but I can't imagine doing that now.",
+      "Eskiden kahvaltıyı atlardım ama şimdi bunu yapmayı hayal bile edemiyorum.",
+      "Can't imagine'dan sonra fiil -ing alır: doing; 'hayal edememek' anlamındadır.",
+      ""
+     ],
+     [
+      "Being surrounded by supportive friends makes it easier to cope with difficult times.",
+      "Destekleyici arkadaşlarla çevrili olmak zor zamanlarla başa çıkmayı kolaylaştırır.",
+      "Cope with 'başa çıkmak' demektir; with edatı unutulmaz; make it easier to + fiil.",
+      ""
+     ],
+     [
+      "She looks pale; she might be coming down with something.",
+      "Rengi solgun; bir şeye yakalanıyor olabilir.",
+      "Come down with 'hasta olmaya başlamak' demektir; might be + -ing tahmin bildirir.",
+      ""
+     ],
+     [
+      "I wish I had taken my mental health more seriously back then.",
+      "Keşke o zamanlar ruh sağlığımı daha ciddiye alsaydım.",
+      "Wish + past perfect geçmişteki pişmanlığı anlatır; if only ile de aynı kurulur.",
+      ""
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Kariyer ve toplantılar",
+   "lessons": [
+    [
+     [
+      "Could we go over the agenda before the others join the call?",
+      "Diğerleri görüşmeye katılmadan önce gündemi gözden geçirebilir miyiz?",
+      "Go over 'gözden geçirmek' demektir; Could we...? teklifi nazikçe sunar.",
+      ""
+     ],
+     [
+      "The deadline has been pushed back, so we have a little more time.",
+      "Son tarih ertelendi, yani biraz daha vaktimiz var.",
+      "Push back 'ertelemek' demektir; has been pushed back edilgen present perfect'tir.",
+      ""
+     ],
+     [
+      "I'd like to point out that the budget hasn't been approved yet.",
+      "Bütçenin henüz onaylanmadığını belirtmek isterim.",
+      "Point out 'belirtmek, dikkat çekmek' demektir; resmî toplantılarda sık kullanılır.",
+      ""
+     ],
+     [
+      "Should anything go wrong, please let me know straight away.",
+      "Bir şeyler ters giderse lütfen hemen haber verin.",
+      "Should + özne, 'if anything should go wrong'un devrik hâlidir; resmî yazışmalarda kullanılır.",
+      ""
+     ]
+    ],
+    [
+     [
+      "I'm hoping to be promoted by the end of next year.",
+      "Gelecek yıl sonuna kadar terfi etmeyi umuyorum.",
+      "Hope + to be + V3 edilgen kurar; promote 'terfi ettirmek' demektir.",
+      ""
+     ],
+     [
+      "She was offered a job abroad, which she turned down without hesitation.",
+      "Yurt dışında bir iş teklif edildi, o da hiç tereddüt etmeden reddetti.",
+      "Virgülden sonra which önceki cümlenin tamamına gönderme yapar; turn down 'reddetmek'.",
+      ""
+     ],
+     [
+      "Whether you stay or leave, the skills you gain will always be useful.",
+      "Kalsan da ayrılsan da kazandığın beceriler her zaman işe yarayacak.",
+      "Whether ... or 'ister ... ister' demektir; iki seçeneği birlikte kapsar.",
+      ""
+     ],
+     [
+      "It's essential that every candidate be given an equal chance to prove themselves.",
+      "Her adaya kendini kanıtlamak için eşit bir şans verilmesi şart.",
+      "It's essential that'ten sonra yalın fiil gelir: be given; should da kullanılabilir.",
+      ""
+     ]
+    ]
+   ]
+  }
+ ]
+}

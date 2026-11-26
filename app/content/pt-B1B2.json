@@ -1,0 +1,576 @@
+{
+  "B1": [
+    {
+      "title": "İş görüşmesi ve iş hayatı",
+      "lessons": [
+        [
+          [
+            "Candidatei-me à vaga de assistente comercial na sua firma.",
+            "Şirketinizdeki ticari asistanlık pozisyonuna aday oldum / başvurdum.",
+            "Candidatar-se a 'bir işe aday olmak/başvurmak'tır.",
+            ""
+          ],
+          [
+            "Exerci funções numa pequena loja durante dois anos inteiros.",
+            "Tam iki yıl boyunca küçük bir dükkânda görev icra ettim.",
+            "Exercer funções 'görev yürütmek'tir.",
+            ""
+          ],
+          [
+            "Caso me contratem, estarei pronto para começar na segunda-feira.",
+            "Beni işe alırlarsa, pazartesi günü başlamaya hazır olacağım.",
+            "Contratar 'işe almak / sözleşme yapmak'tır.",
+            ""
+          ],
+          [
+            "Perguntaram-me se eu teria disponibilidade para trabalhar aos sábados.",
+            "Bana cumartesi günleri çalışma uygunluğum olup olmadığını sordular.",
+            "Disponibilidade 'uygunluk / müsaitlik'tir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Fico no aguardo de notícias suas em breve.",
+            "En kısa zamanda sizden haber alma bekleyişindeyim.",
+            "Ficar no aguardo iş yazışmalarında kapanış nezaketidir.",
+            ""
+          ],
+          [
+            "Meu supervisor solicitou que eu entregasse o relatório ainda hoje.",
+            "Süpervizörüm raporu henüz bugün teslim etmemi rica etti.",
+            "Entregar o relatório 'raporu teslim etmek'tir.",
+            ""
+          ],
+          [
+            "O papel acabou, de modo que farei um novo pedido.",
+            "Kâğıt bitti, bu yüzden yeni bir sipariş oluşturacağım.",
+            "Acabar 'tükenmek / bitmek' fiilidir.",
+            ""
+          ],
+          [
+            "Considero o teletrabalho bem mais vantajoso que o deslocamento diário.",
+            "Uzaktan çalışmayı günlük yolculuktan çok daha avantajlı sayıyorum.",
+            "O deslocamento 'yol katetme / ulaşım'dır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Okul ve eğitim",
+      "lessons": [
+        [
+          [
+            "Estudo a língua portuguesa desde os doze anos de idade.",
+            "On iki yaşından beri Portekizce öğreniyorum.",
+            "Desde os doze anos 'on iki yaşından beri'dir.",
+            ""
+          ],
+          [
+            "Nosso professor passou uma quantia enorme de lição ontem.",
+            "Öğretmenimiz dün muazzam miktarda ödev verdi.",
+            "Passar lição 'ödev vermek'tir.",
+            ""
+          ],
+          [
+            "Se eu obtiver aprovação no exame, entrarei na universidade.",
+            "Sınavda başarı elde edersem üniversiteye gireceğim.",
+            "Obter aprovação 'onay/geçer not almak'tır.",
+            ""
+          ],
+          [
+            "Ela comunicou que faltou à aula em virtude de problemas de saúde.",
+            "Sağlık sorunları sebebiyle derse gelemediğini bildirdi.",
+            "Em virtude de '... sebebiyle' resmî ifadesidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Não consigo definir qual carreira acadêmica devo seguir.",
+            "Hangi akademik kariyeri takip etmem gerektiğini belirleyemiyorum.",
+            "Definir 'belirlemek/tanımlamak'tır.",
+            ""
+          ],
+          [
+            "A palestra foi tão monótona que quase caí no sono profundo.",
+            "Konferans öylesine tekdüzeydi ki neredeyse derin bir uykuya dalacaktım.",
+            "Cair no sono 'uykuya dalmak' deyimidir.",
+            ""
+          ],
+          [
+            "Convém revisar os apontamentos antes do início da avaliação formal.",
+            "Resmi değerlendirme başlamadan önce notları gözden geçirmek gerekir.",
+            "Apontamentos 'tutulan ders notları'dır.",
+            ""
+          ],
+          [
+            "Quem me dera dispor de mais tempo para estudar para as provas finais.",
+            "Keşke final sınavlarına çalışmak için elimin altında daha çok vakit olsaydı.",
+            "Quem me dera 'keşke / ne olurdu' dileğidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Teknoloji ve internet",
+      "lessons": [
+        [
+          [
+            "Acabei de baixar um aplicativo inovador para memorizar vocabulário.",
+            "Kelime ezberlemek için az önce yenilikçi bir uygulama indirdim.",
+            "Baixar um aplicativo 'uygulama indirmek'tir.",
+            ""
+          ],
+          [
+            "Meu aparelho trava sem parar e preciso reiniciá-lo à força.",
+            "Cihazım durmadan kilitleniyor ve zorla yeniden başlatmak durumunda kalıyorum.",
+            "Travar 'donmak/kilitlenmek' fiilidir.",
+            ""
+          ],
+          [
+            "Em caso de esquecimento da senha, acesse o link de recuperação.",
+            "Şifrenin unutulması durumunda kurtarma bağlantısına erişiniz.",
+            "O link de recuperação 'kurtarma bağlantısı'dır.",
+            ""
+          ],
+          [
+            "Ele me assegurou que havia desativado todos os avisos sonoros.",
+            "Bütün sesli uyarıları kapattığını bana temin etti.",
+            "Desativar avisos 'uyarıları kapatmak'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Você já efetuou compras através de plataformas de comércio virtual?",
+            "Hiç sanal ticaret platformları aracılığıyla alışveriş yaptınız mı?",
+            "Comércio virtual 'elektronik ticaret'tir.",
+            ""
+          ],
+          [
+            "Desconfio de portais que demandam dados confidenciais em excesso.",
+            "Aşırı derecede gizli veri talep eden portallardan kuşkulanırım.",
+            "Desconfiar de 'bir şeyden kuşkulanmak'tır.",
+            ""
+          ],
+          [
+            "As redes sociais são benéficas desde que utilizadas com moderação.",
+            "Sosyal ağlar ölçülü kullanıldığı müddetçe faydalıdır.",
+            "Desde que + conjuntivo '... olduğu sürece' şartıdır.",
+            ""
+          ],
+          [
+            "A energia elétrica caiu justamente quando eu transmitia um documento vital.",
+            "Tam hayati bir belgeyi aktarıyorken elektrik enerjisi kesildi.",
+            "Transmitir 'aktarmak/iletmek'tir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Fikir bildirme",
+      "lessons": [
+        [
+          [
+            "Sob a minha ótica, a rede de transportes urbanos deveria ser gratuita.",
+            "Benim bakış açıma göre kentsel ulaşım ağı ücretsiz olmalıdır.",
+            "Sob a minha ótica 'benim bakış açıma göre' fikir girişidir.",
+            ""
+          ],
+          [
+            "Não subscrevo integralmente a opinião que você acabou de manifestar.",
+            "Az önce dile getirdiğin fikre bütünüyle imza atmıyorum / katılmıyorum.",
+            "Subscrever 'onaylayıp katılmak'tır.",
+            ""
+          ],
+          [
+            "Por um lado demonstra praticidade, por outro gera custos expressivos.",
+            "Bir yandan pratiklik gösteriyor, diğer yandan belirgin maliyetler doğuruyor.",
+            "Custos expressivos 'belirgin maliyetler'dir.",
+            ""
+          ],
+          [
+            "Fico com a impressão de que a maioria opta por permanecer resguardada.",
+            "Çoğunluğun korunakta / evde kalmayı tercih ettiği izlenimini ediniyorum.",
+            "Permanecer resguardado 'korunmuş kalmak'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Isso depende intrinsecamente do panorama singular de cada indivíduo.",
+            "Bu esasen her bireyin kendine özgü genel görünümüne bağlıdır.",
+            "Intrinsecamente 'özü itibarıyla' zarfıdır.",
+            ""
+          ],
+          [
+            "Duvido categoricamente de que a questão se desfeche por vontade própria.",
+            "Meselenin kendi kendine sonuca bağlanacağından kesinlikle şüphe ederim.",
+            "Desfechar-se 'sonuca bağlanmak'tır.",
+            ""
+          ],
+          [
+            "Tivesse eu de me pronunciar, inclinaria a preferência pela segunda alternativa.",
+            "Bir görüş belirtmek durumunda kalsaydım, tercihi ikinci alternatife kaydırırdım.",
+            "Inclinar a preferência 'tercihini kaydırmak'tır.",
+            ""
+          ],
+          [
+            "É incontestável que o avanço tecnológico reconfigurou os costumes sociais.",
+            "Teknolojik ilerlemenin toplumsal alışkanlıkları yeniden yapılandırdığı tartışmasızdır.",
+            "Incontestável 'itiraz edilemez/tartışmasız'dır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Deneyimler ve hatıralar",
+      "lessons": [
+        [
+          [
+            "Aquele verão vivido em Coimbra foi o período mais marcante da juventude.",
+            "Coimbra'da yaşanan o yaz gençliğin en iz bırakan dönemi oldu.",
+            "Marcante 'iz bırakan / unutulmaz' sıfatıdır.",
+            ""
+          ],
+          [
+            "Jamais se apagará da lembrança o instante em que contemplei as ondas.",
+            "Dalgaları seyrettiğim o an hatıradan asla silinmeyecektir.",
+            "Contemplar 'hayranlıkla seyretmek'tir.",
+            ""
+          ],
+          [
+            "Costumávamos permanecer na varanda a prosear sem pressa de encerrar.",
+            "Balkonda bitirme telaşı olmaksızın sohbet edip durmayı alışkanlık edinmiştik.",
+            "Prosear 'tatlı tatlı sohbet etmek'tir.",
+            ""
+          ],
+          [
+            "Essa vivência formativa ensinou-me a dar apreço à simplicidade rotineira.",
+            "Bu eğitici hayat deneyimi bana rutin sadeliğe değer vermeyi öğretti.",
+            "Dar apreço 'değer vermek/takdir etmek'tir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Guardo com terna saudade as crônicas que o meu avô costumava narrar.",
+            "Dedemin anlatmayı alışkanlık edindiği hikâyeleri şefkatli bir hasretle saklıyorum.",
+            "Saudade Portekizcede 'hasret ve özlem'in eşsiz sözcüğüdür.",
+            ""
+          ],
+          [
+            "Aquele evento representou o divisor de águas na formulação das metas.",
+            "O hadise hedeflerin belirlenmesinde bir dönüm noktasını temsil etti.",
+            "O divisor de águas 'dönüm noktası' deyimidir.",
+            ""
+          ],
+          [
+            "A despeito das adversidades severas, logramos superar os reveses.",
+            "Ağır tersliklere rağmen aksiliklerin üstesinden gelmeyi başardık.",
+            "A despeito de '...-e rağmen' edatıdır.",
+            ""
+          ],
+          [
+            "Olhando retrospectivamente, constato a magnitude da sorte que desfrutei.",
+            "Geriye dönük baktığımda, sahip olduğum / tadını çıkardığım şansın büyüklüğünü tespit ediyorum.",
+            "Desfrutar de 'tadını çıkarmak / faydalanmak'tır.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ],
+  "B2": [
+    {
+      "title": "Haberler ve toplum",
+      "lessons": [
+        [
+          [
+            "O poder executivo promulgou medidas enérgicas com o fito de conter a inflação.",
+            "Yürütme erki enflasyonu dizginleme amacıyla enerjik tedbirler yayımladı.",
+            "Com o fito de 'amacıyla' yüksek resmî ifadedir.",
+            ""
+          ],
+          [
+            "As passeatas cívicas pacíficas alastraram-se pelas capitais estaduais.",
+            "Barışçıl sivil yürüyüşler eyalet başkentlerine yayıldı.",
+            "Alastrar-se 'hızla yayılmak' dönüşlü fiilidir.",
+            ""
+          ],
+          [
+            "Pesquisadores renomados alertam sobre os perigos da desinformação massiva.",
+            "Tanınmış araştırmacılar kitlesel dezenformasyonun tehlikeleri konusunda uyarıyor.",
+            "Renomado 'tanınmış / saygın' sıfatıdır.",
+            ""
+          ],
+          [
+            "O índice de desocupação apresentou retração sensível no levantamento trimestral.",
+            "İşsizlik endeksi üç aylık araştırmada hissedilir bir gerileme sergiledi.",
+            "Retração 'daralma / gerileme' iktisat terimidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Assegurar equidade no acesso ao saber formal erige-se como obrigação basilar.",
+            "Örgün bilgiye erişimde hakkaniyeti güvenceye almak temel bir yükümlülük olarak yükselir.",
+            "Obrigação basilar 'temel yükümlülük'tür.",
+            ""
+          ],
+          [
+            "A controvérsia em torno da habitação popular prossegue vívida no parlamento.",
+            "Halk konutları etrafındaki tartışma parlamentoda canlı şekilde sürmektedir.",
+            "Habitação popular 'sosyal halk konutu'dur.",
+            ""
+          ],
+          [
+            "Entidades do voluntariado cumprem incumbência fulcral no fortalecimento comunitário.",
+            "Gönüllülük kuruluşları toplumsal güçlenmede can alıcı bir vazife yerine getiriyor.",
+            "Incumbência fulcral 'merkezi / can alıcı vazife'dir.",
+            ""
+          ],
+          [
+            "Torna-se imperativo estreitar laços colaborativos entre academia e corporações.",
+            "Akademi ile şirketler arasındaki iş birliği bağlarını sıkılaştırmak zorunlu hâle geliyor.",
+            "Estreitar laços 'bağları sıkılaştırmak'tır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Çevre ve sürdürülebilirlik",
+      "lessons": [
+        [
+          [
+            "A crise climática antrópica compromete a resiliência dos biomas marítimos.",
+            "İnsan kaynaklı iklim krizi deniz biyomlarının dayanıklılığını tehlikeye atıyor.",
+            "Comprometer 'tehlikeye atmak'tır.",
+            ""
+          ],
+          [
+            "Urge erradicar o uso desmedido de descartáveis plásticos na cadeia produtiva.",
+            "Üretim zincirinde tek kullanımlık plastiklerin ölçüsüz kullanımını kökünden kazımak acildir.",
+            "Erradicar 'kökünü kazımak' fiilidir.",
+            ""
+          ],
+          [
+            "O aporte financeiro direcionado a matrizes limpas expandiu-se expressivamente.",
+            "Temiz enerji kaynaklarına yönlendirilen mali katkı belirgin biçimde genişledi.",
+            "Matrizes limpas 'temiz enerji kaynakları'dır.",
+            ""
+          ],
+          [
+            "Reter áreas florestais preservadas é indispensável para a fixação de carbono.",
+            "Korunan orman alanlarını muhafaza etmek karbonun tutulması için vazgeçilmezdir.",
+            "Fixação de carbono 'karbon tutumu'dur.",
+            ""
+          ]
+        ],
+        [
+          [
+            "A consciência ecológica reflete-se primordialmente nas escolhas de compra cotidianas.",
+            "Ekolojik bilinç öncelikle gündelik satın alma tercihlerinde yansır.",
+            "Primordialmente 'her şeyden önce / öncelikle'dir.",
+            ""
+          ],
+          [
+            "A escassez hídrica emerge como um dos maiores entraves deste século.",
+            "Su kıtlığı bu yüzyılın en büyük engellerinden biri olarak belirmektedir.",
+            "O entrave 'ayak bağı / engel'dir.",
+            ""
+          ],
+          [
+            "Metrópoles pioneiras priorizam frotas de transporte público descarbonizado.",
+            "Öncü metropoller karbonsuzlaştırılmış toplu taşıma filolarına öncelik tanıyor.",
+            "Descarbonizado 'karbonsuzlaştırılmış'tır.",
+            ""
+          ],
+          [
+            "Zelar pela integridade da biosfera traduz-se num compromisso com a posteridade.",
+            "Biyosferin bütünlüğüne göz kulak olmak gelecek nesillere yönelik bir taahhüt anlamına gelir.",
+            "Zelar por 'göz kulak olmak/korumak'tır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Tartışma ve ikna",
+      "lessons": [
+        [
+          [
+            "Os indicativos coligidos sustentam robustamente o postulado epistemológico inicial.",
+            "Derlenen göstergeler başlangıçtaki epistemolojik kabulü sağlam biçimde desteklemektedir.",
+            "Sustentar robustamente 'sağlamca desteklemek'tir.",
+            ""
+          ],
+          [
+            "Não se pode menosprezar a correlação direta manifestada entre ambas as variáveis.",
+            "Her iki değişken arasında kendini gösteren doğrudan korelasyon küçümsenemez.",
+            "Menosprezar 'hafife almak/küçümsemek'tir.",
+            ""
+          ],
+          [
+            "Conquanto entenda a sua tese, pondero que você negligencia uma variável fulcral.",
+            "Tezini anlamakla birlikte, can alıcı bir değişkeni ihmal ettiğini düşünüyorum.",
+            "Conquanto + conjuntivo 'her ne kadar ...-se de' bağlacıdır.",
+            ""
+          ],
+          [
+            "Os testemunhos arrolados no processo soam tênues perante uma análise desapaixonada.",
+            "Süreçte kayda geçirilen tanıklıklar tarafsız bir analiz karşısında zayıf kalmaktadır.",
+            "Desapaixonado 'tarafsız / serinkanlı'dır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Permita-me refutar essa premissa por meio de um caso empírico elucidativo.",
+            "Açıklayıcı ampirik bir vaka yoluyla bu öncülü çürütmeme izin veriniz.",
+            "Refutar uma premissa 'öncülü çürütmek'tir.",
+            ""
+          ],
+          [
+            "Cabe sopesar detidamente as repercussões favoráveis e os desdobramentos adversos.",
+            "Lehteki yankıları ve aleyhteki gelişmeleri etraflıca tartmak gerekir.",
+            "Desdobramentos 'ardıl gelişmeler'dir.",
+            ""
+          ],
+          [
+            "Obter uma concordância sólida demandará concessões mútuas de parte a parte.",
+            "Sağlam bir uzlaşı elde etmek taraflarca karşılıklı tavizler talep edecektir.",
+            "Concessões mútuas 'karşılıklı tavizler'dir.",
+            ""
+          ],
+          [
+            "Em última análise, a iniciativa vislumbrada supera com folga os riscos implícitos.",
+            "Son tahlilde, tasavvur edilen girişim örtük riskleri rahatlıkla aşmaktadır.",
+            "Em última análise 'son tahlilde / neticede'dir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Sağlıklı yaşam ve ruh hâli",
+      "lessons": [
+        [
+          [
+            "Preservar a sintonia equilibrada entre obrigações de ofício e lazer é capital.",
+            "İş yükümlülükleri ile serbest zaman arasındaki dengeli uyumu korumak hayati derecede mühimdir.",
+            "De ofício 'mesleki / işe dair'dir.",
+            ""
+          ],
+          [
+            "A atividade cardiovascular contínua mitiga a incidência de picos de cortisol.",
+            "Sürekli kardiyovasküler aktivite kortizol zirvelerinin ortaya çıkışını hafifletir.",
+            "Mitigar 'hafifletmek / dindirmek'tir.",
+            ""
+          ],
+          [
+            "A privação intermitente de repouso restaurador corrói a lucidez e a estabilidade emocional.",
+            "Onarıcı dinlenmenin aralıklı yoksunluğu berraklığı ve duygusal dengeyi kemirir.",
+            "Privação 'yoksunluk'tur.",
+            ""
+          ],
+          [
+            "Técnicas de presença atenta auxiliam eficazmente no abrandamento de crises agudas.",
+            "Bilinçli mevcudiyet teknikleri akut krizlerin yumuşatılmasında etkili şekilde yardım eder.",
+            "Abrandamento 'yumuşatma/hafifletme'dir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "O aporte nutricional diversificado resguarda os tecidos contra desgastes prematuros.",
+            "Çeşitlendirilmiş besinsel katkı dokuları erken yıpranmalara karşı korur.",
+            "Resguardar 'korumak/kollamak'tır.",
+            ""
+          ],
+          [
+            "Desconectar-se categoricamente nas folgas revigora o tônus mental enfraquecido.",
+            "İzin günlerinde kesin biçimde bağları koparmak zayıflamış zihinsel tonusu canlandırır.",
+            "Revigorar 'canlandırmak' fiilidir.",
+            ""
+          ],
+          [
+            "Subestimar as repercussões somáticas decorrentes da aflição psicológica é um equívoco.",
+            "Psikolojik sıkıntıdan kaynaklanan bedensel yankıları hafife almak bir yanılgıdır.",
+            "O equívoco 'yanılgı / hata'dır.",
+            ""
+          ],
+          [
+            "Dedicar-se a manifestações de arte engendra autoeficácia e plenitude perene.",
+            "Sanat ifadelerine vakit ayırmak öz yeterlilik ve kalıcı bir doyum doğurur.",
+            "Engendrar 'doğurmak / meydana getirmek'tir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Kariyer ve toplantılar",
+      "lessons": [
+        [
+          [
+            "Iniciemos os trabalhos da sessão perpassando a pauta previamente delineada.",
+            "Önceden ana hatları çizilen gündemi gözden geçirerek oturumun çalışmalarına başlayalım.",
+            "A pauta toplantılarda 'gündem listesi'dir.",
+            ""
+          ],
+          [
+            "Agradeço o ensejo de submeter à vossa apreciação nosso plano de modernização.",
+            "Modernizasyon planımızı takdirlerinize sunma fırsatı için teşekkür ederim.",
+            "O ensejo 'uygun fırsat / vesile'dir.",
+            ""
+          ],
+          [
+            "Precisamos aprimorar os trâmites vigentes para atender aos prazos estipulados.",
+            "Belirlenen teslim sürelerine yanıt vermek için yürürlükteki formaliteleri yetkinleştirmeliyiz.",
+            "Os trâmites 'resmî usuller/formaliteler'dir.",
+            ""
+          ],
+          [
+            "Permaneço à inteira disposição para prestar quaisquer esclarecimentos suplementares.",
+            "Her türlü ek açıklamayı sunmak üzere tamamen hizmetinizde kalıyorum.",
+            "Prestar esclarecimentos 'açıklamalar sunmak'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "A liderança autêntica consubstancia-se no incentivo irrestrito ao talento coletivo.",
+            "Sahici liderlik kolektif yeteneğe sınırsız teşvikte somutlaşır.",
+            "Consubstanciar-se 'somutlaşmak / vücut bulmak'tır.",
+            ""
+          ],
+          [
+            "Suplantamos com êxito os balizadores operacionais estipulados pela administração.",
+            "Yönetim tarafından belirlenen operasyonel kıstasları başarıyla geride bıraktık.",
+            "Suplantar 'aşmak / geride bırakmak'tır.",
+            ""
+          ],
+          [
+            "A flexibilidade diante de contingências adversas traduz-se em diferencial competitivo.",
+            "Ters rastlantılar karşısında esneklik rekabetçi bir fark yaratmaya dönüşür.",
+            "Diferencial competitivo 'rekabet avantajı'dır.",
+            ""
+          ],
+          [
+            "Convoquemos um alinhamento pontual com a finalidade de mapear os ganhos parciais.",
+            "Kısmi kazanımların haritasını çıkarmak amacıyla dakik bir uyum toplantısı düzenleyelim.",
+            "O alinhamento 'eşgüdüm / uyum toplantısı'dır.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ]
+}

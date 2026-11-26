@@ -1,0 +1,700 @@
+{
+ "R": [
+  [
+   {
+    "title": "Ali'nin Sabahı",
+    "text": "My name is Ali. I am twelve years old. I get up at seven o'clock every morning. I eat bread and cheese for breakfast and I drink milk. Then I go to school with my sister. We walk there.",
+    "tr": "Benim adım Ali. On iki yaşındayım. Her sabah saat yedide kalkarım. Kahvaltıda ekmek ve peynir yerim, süt içerim. Sonra kız kardeşimle okula giderim. Oraya yürüyerek gideriz.",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Ali kaç yaşında?",
+      "o": [
+       "12",
+       "10",
+       "14",
+       "7"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Ali kahvaltıda ne içer?",
+      "o": [
+       "Çay",
+       "Süt",
+       "Meyve suyu",
+       "Su"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Ali okula nasıl gider?",
+      "o": [
+       "Otobüsle",
+       "Bisikletle",
+       "Yürüyerek",
+       "Arabayla"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   {
+    "title": "Benim Kedim",
+    "text": "I have a small cat. Her name is Misty. She is white and she has green eyes. She likes fish and milk. In the evening she sleeps on my bed. I love my cat very much.",
+    "tr": "Küçük bir kedim var. Adı Misty. Beyaz ve yeşil gözleri var. Balığı ve sütü sever. Akşamları yatağımda uyur. Kedimi çok seviyorum.",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Kedinin gözleri ne renk?",
+      "o": [
+       "Mavi",
+       "Kahverengi",
+       "Sarı",
+       "Yeşil"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Kedi akşamları nerede uyur?",
+      "o": [
+       "Koltukta",
+       "Sahibinin yatağında",
+       "Bahçede",
+       "Mutfakta"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Kedi neleri sever?",
+      "o": [
+       "Et ve su",
+       "Kuş ve ekmek",
+       "Balık ve süt",
+       "Peynir ve çay"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   {
+    "title": "Kafe Duyurusu",
+    "text": "Café Sun is open every day. It opens at eight o'clock and closes at six. Tea costs two pounds. Coffee costs three pounds. A sandwich costs five pounds. There are tables in the garden. Welcome!",
+    "tr": "Café Sun her gün açıktır. Saat sekizde açılır ve altıda kapanır. Çay iki pound. Kahve üç pound. Bir sandviç beş pound. Bahçede masalar var. Hoş geldiniz!",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Kafe saat kaçta kapanır?",
+      "o": [
+       "8'de",
+       "5'te",
+       "9'da",
+       "6'da"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Kahve ne kadar?",
+      "o": [
+       "3 pound",
+       "2 pound",
+       "5 pound",
+       "4 pound"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Masalar nerede?",
+      "o": [
+       "İçeride",
+       "Sokakta",
+       "Bahçede",
+       "Çatıda"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "title": "Antalya'dan Mesaj",
+    "text": "Hi Ayşe, how are you? I am in Antalya with my family. The weather is hot and sunny, so we go to the beach every day. Yesterday we visited an old castle and took many photos. In the evening we eat fish in a small restaurant near the sea. I miss you! I will come back to Ankara next week. Let's meet on Saturday. Love, Zeynep",
+    "tr": "Merhaba Ayşe, nasılsın? Ailemle birlikte Antalya'dayım. Hava sıcak ve güneşli, bu yüzden her gün plaja gidiyoruz. Dün eski bir kaleyi gezdik ve çok fotoğraf çektik. Akşamları deniz kenarındaki küçük bir restoranda balık yiyoruz. Seni özledim! Gelecek hafta Ankara'ya döneceğim. Cumartesi buluşalım. Sevgiler, Zeynep",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Zeynep nerede?",
+      "o": [
+       "Ankara'da, arkadaşlarıyla",
+       "İstanbul'da, yalnız başına",
+       "Bodrum'da, işte",
+       "Antalya'da, ailesiyle"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Zeynep dün ne yaptı?",
+      "o": [
+       "Eski bir kaleyi gezdi",
+       "Müzeye gitti",
+       "Alışverişe çıktı",
+       "Evde dinlendi"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Zeynep Ayşe'ye ne öneriyor?",
+      "o": [
+       "Antalya'ya gelmesini",
+       "Cumartesi günü buluşmayı",
+       "Cuma günü telefonla konuşmayı",
+       "Gelecek ay görüşmeyi"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "title": "Tom'un Yeni İşi",
+    "text": "Tom started a new job last Monday. He works in a bookshop in the city centre. At first he was nervous because he did not know the customers or the books. But his boss, Mrs Brown, was very kind. She showed him the shelves and told him where everything is. Now Tom is happy. He likes talking to people about books, and he reads one new book every week.",
+    "tr": "Tom geçen pazartesi yeni bir işe başladı. Şehir merkezindeki bir kitapçıda çalışıyor. Başta gergindi çünkü ne müşterileri ne de kitapları tanıyordu. Ama patronu Bayan Brown çok nazikti. Ona rafları gösterdi ve her şeyin nerede olduğunu anlattı. Şimdi Tom mutlu. İnsanlarla kitaplar hakkında konuşmayı seviyor ve her hafta yeni bir kitap okuyor.",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Tom nerede çalışıyor?",
+      "o": [
+       "Bir kütüphanede",
+       "Bir kafede",
+       "Bir okulda",
+       "Bir kitapçıda"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Tom başta neden gergindi?",
+      "o": [
+       "Müşterileri ve kitapları tanımıyordu",
+       "Patronundan korkuyordu",
+       "İşe geç kalmıştı",
+       "Çok uzakta oturuyordu"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Bayan Brown nasıl biri?",
+      "o": [
+       "Çok sert",
+       "Çok nazik",
+       "Çok sessiz",
+       "Çok meşgul"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "title": "Kütüphane Duyurusu",
+    "text": "Notice: City Library. The library will be closed on Monday because of repairs. It will open again on Tuesday at nine o'clock. You can return your books in the blue box outside the door. Members can borrow five books for three weeks. If you want to keep a book longer, please call us or visit our website. Thank you for understanding.",
+    "tr": "Duyuru: Şehir Kütüphanesi. Kütüphane tadilat nedeniyle pazartesi günü kapalı olacaktır. Salı günü saat dokuzda yeniden açılacaktır. Kitaplarınızı kapının dışındaki mavi kutuya iade edebilirsiniz. Üyeler üç hafta için beş kitap ödünç alabilir. Bir kitabı daha uzun süre saklamak istiyorsanız lütfen bizi arayın veya internet sitemizi ziyaret edin. Anlayışınız için teşekkürler.",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Kütüphane pazartesi neden kapalı?",
+      "o": [
+       "Resmî tatil olduğu için",
+       "Çalışanlar hasta olduğu için",
+       "Tadilat yapılacağı için",
+       "Kitaplar sayıldığı için"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Kitaplar nereye iade edilebilir?",
+      "o": [
+       "Kapının dışındaki mavi kutuya",
+       "Danışma masasına",
+       "Yan binadaki ofise",
+       "Posta kutusuna"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Üyeler en fazla kaç kitap ödünç alabilir?",
+      "o": [
+       "Üç",
+       "Beş",
+       "Yedi",
+       "On"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "title": "İşe Bisikletle",
+    "text": "Last year I decided to stop taking the bus and cycle to work instead. At first it was difficult because the road to my office is long and there are some steep hills. After two weeks, however, I felt stronger and I started to enjoy it. I save about thirty pounds a month, and I no longer have to wait for late buses. The only problem is the rain. When the weather is really bad, I take the train. My colleagues say I look healthier, and I sleep much better at night. I would recommend it to anyone who lives within ten kilometres of their job.",
+    "tr": "Geçen yıl otobüse binmeyi bırakıp işe bisikletle gitmeye karar verdim. Başta zordu çünkü ofisime giden yol uzun ve bazı dik yokuşlar var. Ancak iki hafta sonra kendimi daha güçlü hissettim ve bundan keyif almaya başladım. Ayda yaklaşık otuz pound tasarruf ediyorum ve artık geç kalan otobüsleri beklemek zorunda değilim. Tek sorun yağmur. Hava gerçekten kötü olduğunda trene biniyorum. İş arkadaşlarım daha sağlıklı göründüğümü söylüyor ve geceleri çok daha iyi uyuyorum. İş yerine on kilometre mesafe içinde yaşayan herkese bunu tavsiye ederim.",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Yazar hava gerçekten kötü olduğunda ne yapıyor?",
+      "o": [
+       "Otobüse biniyor",
+       "Evde kalıyor",
+       "Trene biniyor",
+       "Arabasıyla gidiyor"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Yazar bisiklet sayesinde ayda ne kadar tasarruf ediyor?",
+      "o": [
+       "Yaklaşık yüz pound",
+       "Yaklaşık on pound",
+       "Hiç tasarruf etmiyor",
+       "Yaklaşık otuz pound"
+      ],
+      "a": 3
+     },
+     {
+      "q": "İş arkadaşları yazar hakkında ne söylüyor?",
+      "o": [
+       "Daha yorgun göründüğünü",
+       "Daha sağlıklı göründüğünü",
+       "Daha hızlı çalıştığını",
+       "Daha sık geç kaldığını"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "title": "Kayıp Bavul",
+    "text": "When Sara arrived at the airport in Lisbon, she waited for her suitcase for almost an hour, but it never came. She went to the information desk, where a friendly man asked her to fill in a form. He explained that the bag had probably stayed in Madrid and would arrive the next day. Sara was annoyed because her clothes and her camera were inside. Fortunately, she had put her phone charger and a toothbrush in her hand luggage. The airline gave her some money to buy a few things. The next evening, a driver delivered the suitcase to her hotel, and everything was still inside.",
+    "tr": "Sara Lizbon'daki havalimanına vardığında bavulunu neredeyse bir saat bekledi ama bavul hiç gelmedi. Danışma masasına gitti; orada nazik bir adam ondan bir form doldurmasını istedi. Adam, bavulun büyük olasılıkla Madrid'de kaldığını ve ertesi gün geleceğini açıkladı. Sara'nın canı sıkıldı çünkü kıyafetleri ve fotoğraf makinesi bavulun içindeydi. Neyse ki telefon şarj aletini ve bir diş fırçasını el bagajına koymuştu. Havayolu şirketi birkaç şey almak için ona biraz para verdi. Ertesi akşam bir şoför bavulu otele getirdi ve her şey hâlâ içindeydi.",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Bavul neden gelmemişti?",
+      "o": [
+       "Çalınmıştı",
+       "Yanlış otele gönderilmişti",
+       "Büyük olasılıkla Madrid'de kalmıştı",
+       "Kaybolup bulunamamıştı"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Sara'nın el bagajında ne vardı?",
+      "o": [
+       "Fotoğraf makinesi ve kıyafetler",
+       "Pasaportu ve para",
+       "Kitap ve su",
+       "Telefon şarj aleti ve diş fırçası"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Bavul Sara'ya nasıl ulaştı?",
+      "o": [
+       "Bir şoför otele getirdi",
+       "Sara havalimanından aldı",
+       "Postayla gönderildi",
+       "Bir arkadaşı getirdi"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "title": "Kasabada Yemek Festivali",
+    "text": "A small town in the north of England has organised a free food festival this weekend. More than fifty local farmers and bakers will sell cheese, bread, honey and vegetables in the main square. There will also be cooking lessons for children, and a famous chef will give a talk on Sunday afternoon. The mayor said that the aim of the festival is to help local businesses and teach people about healthy eating. Last year, about eight thousand visitors came, and this year the organisers expect even more. Parking in the town centre will be closed, so visitors are asked to use the free buses from the railway station.",
+    "tr": "İngiltere'nin kuzeyindeki küçük bir kasaba bu hafta sonu ücretsiz bir yemek festivali düzenliyor. Elliden fazla yerel çiftçi ve fırıncı ana meydanda peynir, ekmek, bal ve sebze satacak. Çocuklar için yemek dersleri de olacak ve ünlü bir şef pazar öğleden sonra bir konuşma yapacak. Belediye başkanı festivalin amacının yerel işletmelere yardım etmek ve insanlara sağlıklı beslenmeyi öğretmek olduğunu söyledi. Geçen yıl yaklaşık sekiz bin ziyaretçi geldi ve bu yıl organizatörler daha da fazlasını bekliyor. Kasaba merkezindeki park yerleri kapalı olacak, bu yüzden ziyaretçilerden tren istasyonundan kalkan ücretsiz otobüsleri kullanmaları isteniyor.",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Satıcılar ürünlerini nerede satacak?",
+      "o": [
+       "Tren istasyonunda",
+       "Okul bahçesinde",
+       "Ana meydanda",
+       "Otoparkta"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Pazar öğleden sonra ne olacak?",
+      "o": [
+       "Çocuklara yemek dersi verilecek",
+       "Belediye başkanı seçilecek",
+       "Festival sona erecek",
+       "Ünlü bir şef konuşma yapacak"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Ziyaretçiler neden ücretsiz otobüsleri kullanmalı?",
+      "o": [
+       "Kasaba merkezindeki park yerleri kapalı olacak",
+       "Bilet çok pahalı olacak",
+       "Meydana araç girmesi yasak değil",
+       "Kasaba çok uzakta"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "title": "Evden Çalışmak",
+    "text": "Since my company introduced a hybrid schedule, I have spent three days a week working from home, and my opinion of it has changed more than once. At first it felt like a luxury: no commute, no noisy open-plan office, and the freedom to organise my day as I pleased. Gradually, though, I noticed that the boundary between work and leisure was disappearing. I answered emails at ten at night and skipped lunch breaks without even realising it. I also missed the casual conversations by the coffee machine, which, it turns out, often led to my best ideas. These days I follow a few simple rules. I stop working at six, I go for a walk every lunchtime, and I schedule my most creative tasks for the days when I am in the office. The system is far from perfect, but it suits me better than either extreme.",
+    "tr": "Şirketim hibrit çalışma düzenini başlattığından beri haftada üç gün evden çalışıyorum ve bu konudaki fikrim bir kereden fazla değişti. Başta bir lüks gibi gelmişti: yolculuk yok, gürültülü açık ofis yok ve günümü istediğim gibi düzenleme özgürlüğü. Ancak zamanla iş ile boş zaman arasındaki sınırın kaybolduğunu fark ettim. Gece onda e-postaları yanıtlıyor, farkına bile varmadan öğle molalarını atlıyordum. Ayrıca kahve makinesinin başındaki gündelik sohbetleri de özledim; anlaşılan o ki en iyi fikirlerim çoğu zaman onlardan çıkıyordu. Bugünlerde birkaç basit kurala uyuyorum. Altıda çalışmayı bırakıyorum, her öğle arasında yürüyüşe çıkıyorum ve en yaratıcı işlerimi ofiste olduğum günlere planlıyorum. Sistem mükemmel olmaktan uzak ama bana iki uç seçeneğin ikisinden de daha iyi uyuyor.",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Yazar evden çalışmaya başlangıçta nasıl bakıyordu?",
+      "o": [
+       "Bir yük olarak",
+       "Bir lüks olarak",
+       "Geçici bir çözüm olarak",
+       "Bir zaman kaybı olarak"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Zamanla yazarın fark ettiği sorun neydi?",
+      "o": [
+       "Evde internetin yavaş olması",
+       "Maaşının düşmesi",
+       "İş arkadaşlarının kendisini aramaması",
+       "İş ile boş zaman arasındaki sınır kayboluyordu"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Yazar en yaratıcı işlerini ne zaman yapmaya planlıyor?",
+      "o": [
+       "Ofiste olduğu günlerde",
+       "Evde çalıştığı günlerde",
+       "Hafta sonları",
+       "Geceleri"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "title": "Yanlış Tren",
+    "text": "Daniel was late for his sister's wedding, and he knew it. He had spent the morning looking for his suit, which his flatmate had accidentally taken to the dry cleaner's, and by the time he reached the station, his train was already pulling away. He jumped on the next one, assuming that it would stop at the same places. Twenty minutes later, he realised, with growing panic, that it was an express service that would not stop anywhere near the village. A kind conductor listened to his story and, instead of simply telling him to get off at the next station, phoned a colleague who arranged for a taxi to be waiting there. Daniel arrived just as the guests were taking their seats. His sister, who had been terrified he would miss everything, hugged him so tightly that he could hardly breathe.",
+    "tr": "Daniel kız kardeşinin düğününe geç kalmıştı ve bunun farkındaydı. Sabahı, ev arkadaşının yanlışlıkla kuru temizlemeciye götürdüğü takım elbisesini arayarak geçirmişti ve istasyona vardığında treni çoktan hareket etmeye başlamıştı. Aynı yerlerde duracağını varsayarak bir sonraki trene atladı. Yirmi dakika sonra, giderek artan bir panikle, bunun köyün yakınında hiçbir yerde durmayacak bir ekspres sefer olduğunu fark etti. Nazik bir kondüktör hikâyesini dinledi ve ona sadece bir sonraki istasyonda inmesini söylemek yerine, orada bir taksi ayarlayacak bir meslektaşını aradı. Daniel tam misafirler yerlerine otururken vardı. Her şeyi kaçıracağından çok korkan kız kardeşi ona o kadar sıkı sarıldı ki neredeyse nefes alamadı.",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Daniel sabahı neden geç kaldı?",
+      "o": [
+       "Taksi bulamadı",
+       "Takım elbisesini aramakla zaman kaybetti",
+       "Alarmı çalmadı",
+       "Kız kardeşiyle tartıştı"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Kondüktör Daniel'e nasıl yardım etti?",
+      "o": [
+       "Onu kendi arabasıyla götürdü",
+       "Trenin durmasını sağladı",
+       "Bir meslektaşını arayıp taksi ayarlattı",
+       "Ona bir sonraki tren için bilet verdi"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Daniel düğüne ne zaman vardı?",
+      "o": [
+       "Misafirler yerlerini alırken",
+       "Tören bittikten sonra",
+       "Düğün başlamadan çok önce",
+       "Yemek servis edilirken"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "title": "Arabasız Şehir Merkezi",
+    "text": "Several European cities have recently experimented with closing their centres to private cars, and the results have surprised even supporters of the idea. In one Spanish town, shopkeepers initially feared that customers would stay away. In fact, the opposite happened: the number of people walking through the main street rose by almost a third, and many businesses reported higher sales within a year. Air pollution fell noticeably, and children began playing in squares that had previously been used as car parks. Not everyone is happy, however. Elderly residents and people with disabilities have complained that getting around has become more difficult, and some delivery drivers say that the new rules waste their time. Local officials admit that the policy needs adjusting, but they insist that there is no case for going back to the old system.",
+    "tr": "Birçok Avrupa şehri son zamanlarda merkezlerini özel araçlara kapatmayı denedi ve sonuçlar fikrin destekçilerini bile şaşırttı. İspanya'daki bir kasabada esnaf başlangıçta müşterilerin uzak duracağından korkuyordu. Aslında tam tersi oldu: ana caddede yürüyen insan sayısı neredeyse üçte bir oranında arttı ve pek çok işletme bir yıl içinde satışlarının yükseldiğini bildirdi. Hava kirliliği gözle görülür biçimde azaldı ve çocuklar daha önce otopark olarak kullanılan meydanlarda oynamaya başladı. Ancak herkes memnun değil. Yaşlı sakinler ve engelli kişiler ulaşımın zorlaştığından yakındı, bazı kuryeler de yeni kuralların zamanlarını boşa harcattığını söylüyor. Yerel yetkililer politikanın ayarlanması gerektiğini kabul ediyor ama eski sisteme dönmek için hiçbir gerekçe olmadığında ısrar ediyor.",
+    "rom": "",
+    "qs": [
+     {
+      "q": "İspanyol kasabasında esnaf başlangıçta neden endişeliydi?",
+      "o": [
+       "Kiraların artacağını düşünüyorlardı",
+       "Müşterilerin gelmeyeceğinden korkuyorlardı",
+       "Ürün bulamayacaklarından korkuyorlardı",
+       "Vergilerin artmasından çekiniyorlardı"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Ana caddede yürüyen insan sayısına ne oldu?",
+      "o": [
+       "İkiye katlandı",
+       "Biraz azaldı",
+       "Yaklaşık üçte bir oranında arttı",
+       "Aynı kaldı"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Yerel yetkililerin tutumu nedir?",
+      "o": [
+       "Politika tamamen kaldırılmalı",
+       "Politika olduğu gibi sürmeli",
+       "Karar halk oylamasına bırakılmalı",
+       "Politika ayarlanmalı ama eski sisteme dönülmemeli"
+      ],
+      "a": 3
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "title": "Telefonlar ve İrade",
+    "text": "It has become fashionable to blame smartphones for every problem of modern life, from poor concentration to political division. While I do not deny that these devices can be harmful, I think the debate often overlooks an uncomfortable truth: we choose how we use them. Nobody forces us to check our notifications forty times a day. The apps are, admittedly, designed by engineers whose aim is to keep us scrolling, and it would be naive to pretend that willpower alone can resist such sophisticated techniques. Yet that does not absolve us entirely. Previous generations faced their own distractions, whether television, radio or the cheap novel, and each was condemned as a threat to civilised society. What is genuinely new is the scale and personalisation of the temptation. Rather than demanding that technology companies fix everything, or retreating to a cabin in the woods, we should perhaps cultivate a more modest skill: the ability to put the phone down, deliberately, for a few hours, and notice how the world feels without it.",
+    "tr": "Odaklanma güçlüğünden siyasi bölünmeye kadar modern hayatın her sorunu için akıllı telefonları suçlamak moda hâline geldi. Bu cihazların zararlı olabileceğini inkâr etmesem de tartışmanın çoğu zaman rahatsız edici bir gerçeği gözden kaçırdığını düşünüyorum: onları nasıl kullanacağımızı biz seçiyoruz. Kimse bizi günde kırk kez bildirimlerimize bakmaya zorlamıyor. Doğrusu uygulamalar, amacı bizi kaydırmaya devam ettirmek olan mühendisler tarafından tasarlanıyor ve tek başına irade gücünün bu kadar gelişmiş tekniklere direnebileceğini sanmak saflık olur. Yine de bu bizi tümüyle aklamaz. Önceki nesillerin de televizyon, radyo ya da ucuz roman gibi kendi dikkat dağıtıcıları vardı ve her biri medeni topluma yönelik bir tehdit olarak kınandı. Gerçekten yeni olan, cazibenin ölçeği ve kişiselleştirilmiş olması. Teknoloji şirketlerinden her şeyi düzeltmelerini beklemek ya da ormanda bir kulübeye çekilmek yerine, belki daha mütevazı bir beceri geliştirmeliyiz: telefonu bilerek birkaç saatliğine bırakabilmek ve dünyanın onsuz nasıl hissettirdiğini fark edebilmek.",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Yazarın ana görüşü nedir?",
+      "o": [
+       "Telefonlar tamamen yasaklanmalıdır",
+       "Sorun kısmen telefonları nasıl kullanmayı seçtiğimizle ilgilidir",
+       "Telefonlar hiçbir zarar vermez",
+       "Sorumluluk yalnızca teknoloji şirketlerindedir"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Yazar uygulama tasarımcıları hakkında neyi kabul ediyor?",
+      "o": [
+       "Kullanıcıları bilerek zarara uğrattıklarını",
+       "Etik kurallara her zaman uyduklarını",
+       "Kullanıcıyı ekranda tutmak için tasarım yaptıklarını ve irade gücünün yetmeyebileceğini",
+       "Artık bu teknikleri kullanmadıklarını"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Önceki nesillerle ilgili hangi noktaya değiniliyor?",
+      "o": [
+       "Hiç dikkat dağıtıcıları yoktu",
+       "Daha güçlü iradeye sahiplerdi",
+       "Televizyonu hemen benimsediler",
+       "Onların da dikkat dağıtıcıları vardı ve bunlar tehdit olarak görüldü"
+      ],
+      "a": 3
+     }
+    ]
+   },
+   {
+    "title": "Balıkçı Köyüne İkinci Şans",
+    "text": "For decades, the harbour village of Porth Merrin looked destined to disappear. Fishing quotas had halved the fleet, young people left for the cities, and the village school closed its doors in 2009. Then, almost by accident, the community's fortunes began to turn. A retired marine biologist, Helen Carver, started offering guided walks to observe seals along the coast, and the idea proved unexpectedly popular, and visitors soon arrived from as far away as Germany and Japan. Within three years, the village's two guesthouses were fully booked each summer, and a former fisherman had converted his boat into a wildlife-watching vessel. Not everyone welcomes the change. Some residents complain that house prices have risen beyond the reach of local families, and that the quiet they valued is being eroded by visitors. Helen herself is sympathetic to these concerns. \"We saved the village from emptiness,\" she says, \"but we must be careful not to turn it into a museum of itself.\"",
+    "tr": "On yıllar boyunca liman köyü Porth Merrin'in yok olmaya mahkûm olduğu düşünüldü. Balıkçılık kotaları filoyu yarıya indirmişti, gençler şehirlere gitmişti ve köy okulu 2009'da kapanmıştı. Sonra, neredeyse tesadüfen, topluluğun kaderi dönmeye başladı. Emekli bir deniz biyoloğu olan Helen Carver, kıyı boyunca fokları gözlemlemek için rehberli yürüyüşler düzenlemeye başladı ve fikir beklenmedik biçimde çok tuttu ve çok geçmeden Almanya ve Japonya kadar uzaklardan ziyaretçiler gelmeye başladı. Üç yıl içinde köyün iki pansiyonu her yaz tamamen doldu ve eski bir balıkçı kendi teknesini doğa gözlem teknesine dönüştürdü. Herkes bu değişimi memnuniyetle karşılamıyor. Bazı sakinler ev fiyatlarının yerel ailelerin ulaşamayacağı kadar yükseldiğinden ve değer verdikleri sessizliğin ziyaretçiler tarafından aşındırıldığından yakınıyor. Helen bu kaygılara kendisi de sempatiyle yaklaşıyor. \"Köyü boşalmaktan kurtardık,\" diyor, \"ama onu kendi müzesine dönüştürmemeye dikkat etmeliyiz.\"",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Köyün gerilemesinin nedenleri arasında ne vardı?",
+      "o": [
+       "Balıkçılık kotaları ve gençlerin şehre gitmesi",
+       "Doğal bir afet ve yangın",
+       "Turistlerin köyü terk etmesi",
+       "Okulun çok büyümesi"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Helen Carver köyün kaderini nasıl değiştirdi?",
+      "o": [
+       "Yeni bir okul açarak",
+       "Balıkçılık kotalarını değiştirerek",
+       "Fok gözlemi için rehberli yürüyüşler düzenleyerek",
+       "Bir müze kurarak"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Bazı sakinlerin şikâyeti nedir?",
+      "o": [
+       "Pansiyonlar çok az geliyor",
+       "Turistler çok az para harcıyor",
+       "Köyde artık hiç pansiyon kalmadı",
+       "Ev fiyatları yerel ailelerin ulaşamayacağı kadar arttı"
+      ],
+      "a": 3
+     }
+    ]
+   },
+   {
+    "title": "Neden Unutuyoruz",
+    "text": "Most of us regard forgetting as a failure of memory, an irritating defect that we would remove if we could. Neuroscientists, however, increasingly argue that the opposite is true. A brain that retained every detail of every day would be overwhelmed, unable to distinguish what matters from what does not. Forgetting, in this view, is an active process by which the brain prunes away information that is unlikely to be useful, making room for patterns and general principles. Experiments support the idea: participants who were encouraged to forget irrelevant details performed better on later tasks requiring flexible thinking. This does not mean that we should abandon note-taking or neglect revision. Rather, it suggests that the most effective way to learn is to revisit material at spaced intervals, allowing the brain to decide what is worth keeping. Cramming the night before an examination may produce short-term results, but it tells the brain nothing about what is truly important.",
+    "tr": "Çoğumuz unutmayı hafızanın bir başarısızlığı, mümkün olsa ortadan kaldıracağımız can sıkıcı bir kusur olarak görürüz. Oysa nörobilimciler giderek bunun tersinin doğru olduğunu savunuyor. Her günün her ayrıntısını saklayan bir beyin bunalırdı ve neyin önemli neyin önemsiz olduğunu ayırt edemezdi. Bu görüşe göre unutma, beynin işe yarama olasılığı düşük bilgileri ayıkladığı ve örüntülere ve genel ilkelere yer açtığı etkin bir süreçtir. Deneyler bu fikri destekliyor: ilgisiz ayrıntıları unutmaya teşvik edilen katılımcılar, sonradan esnek düşünmeyi gerektiren görevlerde daha iyi performans gösterdi. Bu, not almayı bırakmamız ya da tekrarı ihmal etmemiz gerektiği anlamına gelmiyor. Daha çok, öğrenmenin en etkili yolunun konuyu aralıklı olarak yeniden gözden geçirmek ve neyin saklanmaya değer olduğuna beynin karar vermesine izin vermek olduğunu gösteriyor. Sınavdan bir gece önce ezberlemek kısa vadeli sonuç verebilir ama beyne neyin gerçekten önemli olduğu hakkında hiçbir şey söylemez.",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Nörobilimcilere göre unutma nedir?",
+      "o": [
+       "Beynin yararsız bilgiyi ayıkladığı etkin bir süreç",
+       "Beynin yaşlanma belirtisi",
+       "Dikkatsizliğin kaçınılmaz sonucu",
+       "Hastalıktan kaynaklanan bir kusur"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Deneylerde ne görülmüştür?",
+      "o": [
+       "Her şeyi hatırlayanlar daha başarılıydı",
+       "İlgisiz ayrıntıları unutmaya teşvik edilenler esnek düşünmede daha iyiydi",
+       "Not alanlar hiçbir şey öğrenmedi",
+       "Unutmaya teşvik edilenler daha kötü performans gösterdi"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Metin hangi öğrenme yöntemini öneriyor?",
+      "o": [
+       "Sınavdan önceki gece ezberlemeyi",
+       "Not almayı bırakmayı",
+       "Her şeyi tek seferde okumayı",
+       "Konuyu aralıklarla tekrar etmeyi"
+      ],
+      "a": 3
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "title": "İnce İfade Sanatı",
+    "text": "The British are often credited with a talent for understatement, though the habit is less a national virtue than a social technology. To describe a catastrophe as \"a bit of a nuisance\" is not to misjudge its gravity; it is to signal, to those who understand the code, that one has no intention of burdening the listener with one's distress. The phrase works precisely because both parties recognise what is being withheld. Foreigners, who tend to take words at face value, are frequently bewildered. A colleague who remarks that a proposal is \"interesting\" may in fact be consigning it to oblivion, while an invitation to \"pop round sometime\" is rarely meant as a literal summons. Critics regard all this as evasive, even dishonest, a culture of mutual pretence in which nobody says what they mean. Defenders reply that the convention preserves dignity and spares everyone the tedium of emotional display. My own view is that it is both, and that its charm lies in the fact that the system only functions as long as everybody is slightly complicit in it. Once explained too plainly, the joke, like most jokes, is gone.",
+    "tr": "İngilizlerin ince ifade konusunda bir yeteneği olduğu sık sık söylenir; ancak bu alışkanlık bir ulusal erdemden çok toplumsal bir teknolojidir. Bir felaketi \"biraz can sıkıcı\" diye tanımlamak onun ciddiyetini yanlış değerlendirmek değildir; kodu anlayanlara, dinleyiciyi kendi sıkıntısıyla yüklemek niyetinde olunmadığını göstermektir. Bu söz tam da iki tarafın nelerin söylenmediğini fark etmesi sayesinde işler. Sözcüklere olduğu gibi inanma eğiliminde olan yabancılar sık sık şaşkına döner. Bir öneri için \"ilginç\" diyen bir iş arkadaşı aslında onu unutulmaya terk ediyor olabilir; \"bir ara uğra\" davetiyse nadiren gerçek bir çağrı anlamına gelir. Eleştirmenler bütün bunları kaçamak, hatta dürüst olmayan, kimsenin ne düşündüğünü söylemediği karşılıklı bir yanılsama kültürü olarak görür. Savunanlar ise bu geleneğin onuru koruduğunu ve herkesi duygusal gösterinin sıkıcılığından kurtardığını söyler. Benim görüşüm, ikisinin de doğru olduğu ve cazibesinin, sistemin ancak herkes ona hafifçe suç ortağı olduğu sürece işlemesinde yattığı yönünde. Fazla açık biçimde açıklandığında, çoğu şaka gibi, şaka da ortadan kalkar.",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Yazar ince ifadeyi nasıl tanımlıyor?",
+      "o": [
+       "Ulusal bir erdemden çok toplumsal bir teknoloji olarak",
+       "Doğuştan gelen bir yetenek olarak",
+       "Eğitimle kazanılan bir meziyet olarak",
+       "Yalnızca yazılı dilde görülen bir üslup olarak"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Bir iş arkadaşı bir öneri için \"ilginç\" derse ne olabilir?",
+      "o": [
+       "Öneriyi hemen uygulayacaktır",
+       "Öneriyi aslında reddediyor olabilir",
+       "Daha fazla bilgi istiyordur",
+       "Şaka yapıyordur"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Yazarın sonuçtaki görüşü nedir?",
+      "o": [
+       "Gelenek tamamen dürüstsüzlüktür",
+       "Gelenek tamamen erdemdir",
+       "Gelenek hem kaçamak hem çekicidir ve herkesin kısmen suç ortaklığına dayanır",
+       "Gelenek yakında ortadan kalkacaktır"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   {
+    "title": "Arşivci",
+    "text": "Miriam had worked in the municipal archive for thirty-one years, and in that time she had developed a peculiar relationship with the dead. She knew their handwriting, their petty debts, the dates of their quarrels over inheritances; she could have told you which of the town's respectable families had once been prosecuted for smuggling. What she had never anticipated was that the archive itself would be threatened with closure. The council, citing budgetary constraints, proposed to digitise the most valuable documents and dispose of the rest. Miriam did not make speeches. Instead, she spent her evenings quietly compiling a catalogue of the objects that would be lost: a child's schoolbook from 1887, a ledger recording the wages of a long-vanished tannery, a letter in which a soldier apologised to his mother for a promise he could not keep. When the councillors finally read it, several admitted afterwards that they had been unable to finish it without a certain discomfort. The vote was postponed, then quietly forgotten, and Miriam returned to her desk as though nothing had happened.",
+    "tr": "Miriam belediye arşivinde otuz bir yıldır çalışıyordu ve bu süre içinde ölülerle tuhaf bir ilişki geliştirmişti. Onların el yazılarını, küçük borçlarını, miras kavgalarının tarihlerini biliyordu; kasabanın hangi saygın ailesinin bir zamanlar kaçakçılıktan yargılandığını size söyleyebilirdi. Hiç beklemediği şey, arşivin kendisinin kapanma tehdidi altına girmesiydi. Konsey, bütçe kısıtlarını gerekçe göstererek en değerli belgelerin dijitalleştirilmesini, gerisinin elden çıkarılmasını önerdi. Miriam konuşma yapmadı. Bunun yerine akşamlarını sessizce, kaybolacak nesnelerin bir kataloğunu hazırlayarak geçirdi: 1887'den kalma bir çocuğun okul kitabı, çoktan yok olmuş bir tabakhanenin ücretlerini kaydeden bir defter, bir askerin annesine tutamadığı bir söz için özür dilediği bir mektup. Konsey üyeleri sonunda katalogu okuduğunda, birkaçı sonradan onu belli bir huzursuzluk duymadan bitiremediğini itiraf etti. Oylama ertelendi, sonra sessizce unutuldu ve Miriam hiçbir şey olmamış gibi masasına döndü.",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Miriam arşivde ne kadar süredir çalışıyordu?",
+      "o": [
+       "Otuz bir yıl",
+       "On üç yıl",
+       "Yirmi yıl",
+       "Kırk yıl"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Konsey ne yapmayı önerdi?",
+      "o": [
+       "Arşivi başka bir binaya taşımayı",
+       "En değerli belgeleri dijitalleştirip gerisini elden çıkarmayı",
+       "Arşivin bütçesini artırmayı",
+       "Bütün belgeleri müzeye vermeyi"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Miriam duruma nasıl karşılık verdi?",
+      "o": [
+       "Basına açıklama yaptı",
+       "Konseye istifa dilekçesi verdi",
+       "Konuşma yapmadan kaybolacak nesnelerin kataloğunu hazırladı",
+       "Belgeleri gizlice evine götürdü"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   {
+    "title": "Otantiklik Efsanesi",
+    "text": "Travellers routinely lament that the cities they visit have lost their \"authenticity\", by which they generally mean that the streets are crowded with people like themselves. The complaint is not new, but it is curiously self-defeating. Every neighbourhood that is discovered, praised in a magazine and consequently overrun by visitors is, by that very process, altered beyond what the discoverers admired. Locals, meanwhile, rarely share the nostalgia. A baker whose family has sold bread on the same corner for generations may welcome the custom, even if he privately finds the tourists tiresome, since authenticity is a luxury that is easiest to demand of other people's livelihoods. None of this excuses the genuinely damaging consequences of mass tourism: the displacement of residents, the replacement of ordinary shops with souvenir stalls, the strain on infrastructure. But it does suggest that the debate would benefit from more candour about our own part in it. The uncomfortable possibility is that the authentic place we are searching for ceases to exist at the precise moment we arrive.",
+    "tr": "Gezginler ziyaret ettikleri şehirlerin \"otantikliğini\" yitirdiğinden düzenli olarak yakınır; bununla genellikle sokakların kendileri gibi insanlarla dolu olduğunu kastederler. Bu şikâyet yeni değil ama tuhaf biçimde kendi kendini baltalıyor. Keşfedilen, bir dergide övülen ve sonuçta ziyaretçilerce istila edilen her mahalle, tam da bu süreç yüzünden, keşfedenlerin beğendiği hâlinden öteye değişir. Yerliler ise bu özlemi nadiren paylaşır. Ailesi nesillerdir aynı köşede ekmek satan bir fırıncı, turistleri içten içe yorucu bulsa bile müşteriyi memnuniyetle karşılayabilir; çünkü otantiklik, en kolay başkalarının geçim kaynağından talep edilen bir lükstür. Bütün bunlar kitle turizminin gerçekten zarar verici sonuçlarını mazur göstermez: sakinlerin yerinden edilmesi, sıradan dükkânların yerini hediyelik eşya tezgâhlarının alması, altyapı üzerindeki baskı. Ancak bu, tartışmanın kendi payımız konusunda daha fazla açık sözlülükten yarar göreceğini düşündürüyor. Rahatsız edici ihtimal şu: aradığımız otantik yer, tam da vardığımız anda var olmaktan çıkıyor.",
+    "rom": "",
+    "qs": [
+     {
+      "q": "Yazara göre otantiklik şikâyeti neden kendi kendini baltalar?",
+      "o": [
+       "Turistler hep yanlış yerlere gider",
+       "Yerliler turistleri istemez",
+       "Şehirler hiç değişmez",
+       "Keşfedilen mahalle, keşfedilme süreciyle değişir"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Yazar fırıncı örneğiyle ne göstermek istiyor?",
+      "o": [
+       "Fırıncılar turizme karşıdır",
+       "Yerliler turist müşterileri çoğu zaman memnuniyetle karşılayabilir",
+       "Geleneksel ekmek yok olmaktadır",
+       "Turistler pahalı alışveriş yapar"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Yazarın rahatsız edici ihtimali nedir?",
+      "o": [
+       "Turizm tamamen yasaklanacaktır",
+       "Şehirler tamamen boşalacaktır",
+       "Aranan otantik yer, biz vardığımızda var olmaktan çıkar",
+       "Otantik yerler hiç bulunamaz"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ ]
+}

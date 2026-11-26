@@ -1,0 +1,18 @@
+{
+  "name": "cumle-cumle-rules-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cp ../firestore.rules ./firestore.rules && firebase emulators:exec --only firestore --project demo-cumle \"node --test rules.test.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@firebase/rules-unit-testing": "^5.0.2",
+    "firebase": "^12.19.0",
+    "firebase-tools": "^15.36.0"
+  },
+  "private": true
+}

@@ -1,0 +1,688 @@
+{
+  "G": [
+    {
+      "title": "Selamlaşma ve nezaket",
+      "lessons": [
+        [
+          [
+            "Com licença, o senhor poderia me prestar auxílio?",
+            "Affedersiniz efendim, bana yardım lütfedebilir misiniz?",
+            "Prestar auxílio 'yardım etmek' nazik ifadesidir.",
+            ""
+          ],
+          [
+            "Agradeço imensamente por todo o apoio prestado.",
+            "Gösterilen tüm destek için son derece teşekkür ederim.",
+            "Agradeço imensamente 'sonsuz teşekkürlerimi sunarım'dır.",
+            ""
+          ],
+          [
+            "Não há de quê, disponha sempre que precisar.",
+            "Rica ederim, ne zaman gerekirse buyurunuz.",
+            "Não há de quê 'rica ederim' demektir.",
+            ""
+          ],
+          [
+            "Peço imensas desculpas, mas não compreendo.",
+            "Çok özür dilerim ama anlamıyorum.",
+            "Peço desculpas 'özür diliyorum'dur.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Poderia pronunciar com mais calma, por obséquio?",
+            "Lütfen daha sakin / yavaş telaffuz edebilir misiniz?",
+            "Por obséquio 'lütfen / rica etsem' yüksek nezaketidir.",
+            ""
+          ],
+          [
+            "Como disse? Teria a bondade de repetir?",
+            "Nasıl dediniz? Tekrar etme iyiliğinde bulunur muydunuz?",
+            "Teria a bondade de '... iyiliğinde bulunur muydunuz'dur.",
+            ""
+          ],
+          [
+            "O senhor domina o idioma inglês, por casualidade?",
+            "Acaba tesadüfen İngilizce diline hâkim misiniz?",
+            "Por casualidade 'tesadüfen' demektir.",
+            ""
+          ],
+          [
+            "Como tem passado os seus dias ultimamente?",
+            "Son zamanlarda günleriniz nasıl geçiyor / nasılsınız?",
+            "Como tem passado? 'Nasıl geçiyor / nasılsınız?' sorusudur.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Havalimanında",
+      "lessons": [
+        [
+          [
+            "Apresente o seu passaporte válido, por gentileza.",
+            "Geçerli pasaportunuzu gösteriniz lütfen.",
+            "Por gentileza 'lütfen / nezaketle' kibar sözüdür.",
+            ""
+          ],
+          [
+            "Qual a finalidade primordial da sua estada?",
+            "Kalışınızın birincil gayesi nedir?",
+            "A finalidade 'gaye / amaç'tır.",
+            ""
+          ],
+          [
+            "Venho exclusivamente a passeio turístico.",
+            "Buraya sırf turistik gezi amacıyla geliyorum.",
+            "A passeio 'gezi/tatil amacıyla'dır.",
+            ""
+          ],
+          [
+            "Por quanto tempo planeja permanecer no território?",
+            "Ülkede ne kadar süre kalmayı planlıyorsunuz?",
+            "Permanecer 'ikamet etmek / kalmak'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Prefere assento junto à janela ou no corredor?",
+            "Pencere kenarında mı koridorda mı koltuk tercih edersiniz?",
+            "Junto à janela 'pencere kenarında'dır.",
+            ""
+          ],
+          [
+            "Traz consigo artigos tributáveis a declarar à alfândega?",
+            "Gümrüğe beyan edilecek vergiye tabi eşya taşıyor musunuz?",
+            "Tributável 'vergilendirilebilir'dir.",
+            ""
+          ],
+          [
+            "Onde se localiza o portão de embarque número doze?",
+            "On iki numaralı biniş kapısı nerede yer almaktadır?",
+            "O portão de embarque havalimanı biniş kapısıdır (gate).",
+            ""
+          ],
+          [
+            "Onde se procede à retirada das malas despachadas?",
+            "Uçağa verilen valizlerin teslim alınması nerede gerçekleşiyor?",
+            "A retirada das malas 'bavulları alma'dır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Taksi ve toplu taşıma",
+      "lessons": [
+        [
+          [
+            "Para o aeroporto internacional, com celeridade.",
+            "Uluslararası havalimanına lütfen, seri bir şekilde.",
+            "Com celeridade 'çabuklukla / süratle'dir.",
+            ""
+          ],
+          [
+            "Qual o valor estimado para este trajeto?",
+            "Bu güzergâh için tahmini bedel nedir?",
+            "O trajeto 'güzergâh/yol'dur.",
+            ""
+          ],
+          [
+            "Poderia acionar o taxímetro oficial, por favor?",
+            "Resmî taksimetreyi çalıştırabilir misiniz lütfen?",
+            "Acionar o taxímetro 'taksimetreyi açmak'tır.",
+            ""
+          ],
+          [
+            "Pode guardar o troco consigo, muito obrigado.",
+            "Para üstü sizde kalabilir, çok teşekkürler.",
+            "O troco 'para üstü' demektir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Um bilhete simples com destino ao centro urbano, por favor.",
+            "Kent merkezine tek yön bir bilet lütfen.",
+            "Com destino a '... istikametine'dir.",
+            ""
+          ],
+          [
+            "De qual cais tem partida o comboio pretendido?",
+            "İstenen tren hangi perondan kalkış yapmaktadır?",
+            "O cais peron/rıhtımdır.",
+            ""
+          ],
+          [
+            "Este coletivo atende aos bairros da zona histórica?",
+            "Bu belediye otobüsü tarihi bölgenin mahallelerine gidiyor mu?",
+            "O coletivo 'toplu taşıma otobüsü'dür.",
+            ""
+          ],
+          [
+            "Teria o préstimo de me avisar na minha paragem?",
+            "Durağımda bana haber verme lütfunu gösterir miydiniz?",
+            "A paragem 'durak'tır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Otele giriş",
+      "lessons": [
+        [
+          [
+            "Consta em sistema uma reserva sob o meu registo.",
+            "Sistemde kaydım altında bir rezervasyon görünmektedir.",
+            "Constar 'kayıtlı bulunmak'tır.",
+            ""
+          ],
+          [
+            "Em nome de que titular fora lavrada a estada?",
+            "Konaklama hangi hak sahibi adına tescil edilmişti?",
+            "O titular 'hak sahibi / isim'dir.",
+            ""
+          ],
+          [
+            "Aqui entrego o seu cartão de acesso aos aposentos.",
+            "İşte odalarınıza giriş erişim kartınızı teslim ediyorum.",
+            "Os aposentos otelde 'oda/daire'dir.",
+            ""
+          ],
+          [
+            "A primeira refeição do dia é servida das sete às dez.",
+            "Günün ilk öğünü (kahvaltı) saat yediden ona kadar servis edilir.",
+            "A refeição 'öğün' demektir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Haveria viabilidade para um prolongamento de saída?",
+            "Çıkışın uzatılması için bir imkân olur muydu?",
+            "O prolongamento 'uzatma'dır.",
+            ""
+          ],
+          [
+            "O climatizador do aposento não gera refrigeração.",
+            "Odanın kliması soğutma üretmiyor.",
+            "Refrigeração 'soğutma'dır.",
+            ""
+          ],
+          [
+            "Seria possível fornecer jogos suplementares de toalhas?",
+            "Ek havlu takımları temin etmek mümkün olur muydu?",
+            "Jogos de toalhas 'havlu takımları'dır.",
+            ""
+          ],
+          [
+            "Qual o limite horário para a liberação definitiva do quarto?",
+            "Odanın kesin boşaltılması için son saat sınırı nedir?",
+            "A liberação do quarto 'odanın boşaltılması'dır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Restoranda sipariş",
+      "lessons": [
+        [
+          [
+            "Apreciaríamos uma mesa sossegada para dois comensais.",
+            "İki yemek yiyen kişi için sakin bir masa takdir ederdik / rica ederdik.",
+            "Comensal 'sofrada yemek yiyen kimse'dir.",
+            ""
+          ],
+          [
+            "Seria concedido examinar o elenco de opções gastronômicas?",
+            "Gastronomik seçenekler listesini incelemeye izin verilir miydi?",
+            "O elenco de opções 'seçenekler listesi'dir.",
+            ""
+          ],
+          [
+            "Minha escolha recairá sobre o peixe fresco grelhado.",
+            "Seçimim taze ızgara balığın üzerine düşecek / onu seçeceğim.",
+            "Peixe grelhado 'ızgara balık'tır.",
+            ""
+          ],
+          [
+            "Poderia providenciar o encerramento da despesa?",
+            "Hesabın kapatılmasını sağlayabilir misiniz?",
+            "A despesa 'harcama / hesap'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Os distintos clientes estão aptos a transmitir os pedidos?",
+            "Değerli müşteriler siparişleri iletmeye hazır mıdırlar?",
+            "Apto 'hazır / yetkin' sıfatıdır.",
+            ""
+          ],
+          [
+            "Preferem água sem gás filtrada ou mineral gasosa?",
+            "Filtre edilmiş gazsız su mu yoksa madensuyu mu tercih edersiniz?",
+            "Água sem gás 'durgun su'dur.",
+            ""
+          ],
+          [
+            "Esta preparação culinária contempla derivados de nozes?",
+            "Bu mutfak hazırlığı ceviz türevleri içerir mi?",
+            "Derivados de nozes 'kuruyemiş türevleri'dir.",
+            ""
+          ],
+          [
+            "Possuo hipersensibilidade alimentar severa a castanhas.",
+            "Kestanelere / kabuklu yemişlere karşı şiddetli gıda aşırı duyarlılığım var.",
+            "Hipersensibilidade 'aşırı duyarlılık/alerji'dir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Alışveriş ve pazarlık",
+      "lessons": [
+        [
+          [
+            "Por quanto sai esta mercadoria na vitrine?",
+            "Vitrindeki bu mal kaça geliyor / fiyatı nedir?",
+            "Sair por bir ürünün fiyatı kaça geldiğidir.",
+            ""
+          ],
+          [
+            "Haveria em estoque exemplar de numeração mais folgada?",
+            "Stokta daha dökümlü / büyük numaralı bir örnek bulunur muydu?",
+            "Numeração folgada 'büyük numara/beden'dir.",
+            ""
+          ],
+          [
+            "É autorizada a experimentação na cabine própria?",
+            "Özel kabinde denemeye izin verilmiş midir?",
+            "A experimentação 'deneme'dir.",
+            ""
+          ],
+          [
+            "Apenas aprecio os mostruários sem compromisso, grato.",
+            "Yalnızca bağlayıcılık olmaksızın numuneleri seyrediyorum, minnettarım.",
+            "O mostruário 'teşhir vitrini'dir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "O montante ultrapassa com folga a verba estipulada.",
+            "Miktar belirlenen tahsisatı rahatlıkla aşıyor.",
+            "A verba estipulada 'belirlenen bütçe'dir.",
+            ""
+          ],
+          [
+            "Teria espaço para uma bonificação pecuniária amigável?",
+            "Dostane bir parasal indirim / prim için alan var mıydı?",
+            "Bonificação pecuniária 'fiyat indirimi'dir.",
+            ""
+          ],
+          [
+            "Este representa o vosso patamar mínimo inegociável?",
+            "Bu sizin müzakere edilemez asgari seviyenizi mi temsil ediyor?",
+            "O patamar inegociável 'pazarlıksız taban'dır.",
+            ""
+          ],
+          [
+            "Concordo plenamente com os termos, fico com o produto.",
+            "Şartlara tamamen katılıyorum, ürünü alıyorum.",
+            "Ficar com o produto 'ürünü satın almaya karar vermek'tir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Yol tarifi",
+      "lessons": [
+        [
+          [
+            "Onde se assenta o ponto de embarque mais próximo?",
+            "En yakın biniş durağı nerede konumlanmıştır?",
+            "O ponto de embarque 'toplu taşıma biniş durağı'dır.",
+            ""
+          ],
+          [
+            "Siga sempre sem desvio na orientação frontal.",
+            "Ön istikamette hiç sapmaksızın daima ilerleyiniz.",
+            "Orientação frontal 'dosdoğru ileri'dir.",
+            ""
+          ],
+          [
+            "Efetue conversão à esquerda no cruzamento adiante.",
+            "İlerideki kavşaktan sola dönüş gerçekleştiriniz.",
+            "A conversão trafikte 'dönüş yapma'dır.",
+            ""
+          ],
+          [
+            "O prédio almejado figurará à vossa destra.",
+            "Ulaşılmak istenen bina sağınızda belirecektir.",
+            "À destra edebi dilde 'sağda' demektir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Guarda distância vultosa em relação ao terminal?",
+            "Ana terminale kıyasla yüklü / büyük bir mesafe mi tutar?",
+            "Distância vultosa 'büyük mesafe'dir.",
+            ""
+          ],
+          [
+            "Configura meros dez minutos de caminhada despretensiosa.",
+            "Yalnızca on dakikalık sade ve telaşsız bir yürüyüş teşkil eder.",
+            "Caminhada 'yürüyüş'tür.",
+            ""
+          ],
+          [
+            "Poderia delinear o percurso correspondente no mapa?",
+            "Haritada ilgili güzergâhı çizebilir miydiniz?",
+            "O percurso 'güzergâh'tır.",
+            ""
+          ],
+          [
+            "Transponha a pista de rodagem junto à sinalização.",
+            "Trafik işaretinin yanında araç yolunu aşınız / geçiniz.",
+            "Transpor a pista 'yolu karşıdan karşıya geçmek'tir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Para ve ödeme",
+      "lessons": [
+        [
+          [
+            "Viabiliza-se a liquidação mediante transação com chip?",
+            "Çipli işlem vasıtasıyla hesap tasfiyesi mümkün müdür?",
+            "Liquidação 'hesabı kapatma/tasfiye'dir.",
+            ""
+          ],
+          [
+            "Pretende adimplir em espécie fiduciária ou por terminal?",
+            "Nakit para cinsinden mi yoksa pos terminaliyle mi ifa etmek istersiniz?",
+            "Em espécie 'nakit para olarak'tır.",
+            ""
+          ],
+          [
+            "O leitor magnético processa a tecnologia de aproximação?",
+            "Manyetik okuyucu yaklaştırma (temassız) teknolojisini işliyor mu?",
+            "Por aproximação 'temassız'dır.",
+            ""
+          ],
+          [
+            "Aqui repousa o vosso troco acompanhado da nota fiscal.",
+            "İşte faturanızla birlikte para üstünüz burada duruyor.",
+            "A nota fiscal 'resmî mali fatura'dır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Onde lograria êxito em achar uma agência de câmbio?",
+            "Nerede bir döviz bürosu bulmakta başarı sağlardım?",
+            "Agência de câmbio 'döviz bürosu'dur.",
+            ""
+          ],
+          [
+            "A taxa de serviço fora incorporada ao cômputo global?",
+            "Servis ücreti genel hesaba dâhil edilmiş miydi?",
+            "O cômputo global 'genel hesap toplamı'dır.",
+            ""
+          ],
+          [
+            "Seria facultado emitir comprovativo formal de quitação?",
+            "Resmî borç ödeme makbuzu düzenlemek mümkün kılınır mıydı?",
+            "Comprovativo de quitação 'ödendi belgesi'dir.",
+            ""
+          ],
+          [
+            "Detecto uma discrepância evidente nos valores somados.",
+            "Toplanan değerlerde apaçık bir tutarsızlık tespit ediyorum.",
+            "A discrepância 'tutarsızlık/farklılık'tır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Sağlık ve eczane",
+      "lessons": [
+        [
+          [
+            "Acomete-me uma indisposição de intensidade atípica.",
+            "Alışılmadık şiddette bir rahatsızlık bana musallat oluyor / fenalaşıyorum.",
+            "Acometer 'hastalığın hücum etmesi'dir.",
+            ""
+          ],
+          [
+            "aflige-me uma enxaqueca latejante e persistente.",
+            "Zonklayıcı ve inatçı bir migren bana eziyet veriyor.",
+            "Latejante 'zonklayıcı' sıfatıdır.",
+            ""
+          ],
+          [
+            "Qual drogaria atua em regime de plantão no circuito?",
+            "Bölgede hangi eczane nöbet düzeninde faaliyet gösteriyor?",
+            "Regime de plantão 'nöbetçi eczane düzeni'dir.",
+            ""
+          ],
+          [
+            "Teria substância eficaz para mitigar o quadro viral?",
+            "Viral tabloyu hafifletmek için etkili bir maddeniz var mıydı?",
+            "O quadro viral 'viral hastalık tablosu'dur.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Julgo imperativo me submeter a escuta médica especializada.",
+            "Uzman bir doktor dinlemesine / muayenesine tabi olmayı zorunlu buluyorum.",
+            "Submeter-se a 'tabi olmak'tır.",
+            ""
+          ],
+          [
+            "Onde se circunscreve o foco primordial da algia?",
+            "Ağrının birincil odağı nerede sınır çekiyor / nerede yer alıyor?",
+            "A algia tıpta 'ağrı' terimidir.",
+            ""
+          ],
+          [
+            "Ingira uma drágea a cada intervalo de oito horas.",
+            "Her sekiz saatlik aralıkta bir draje yutunuz.",
+            "A drágea 'kaplı hap/draje'dir.",
+            ""
+          ],
+          [
+            "Manifesto temperatura corporal febril e irritação na faringe.",
+            "Ateşli vücut sıcaklığı ve yutakta tahriş sergiliyorum.",
+            "A faringe tıpta 'yutak' bölgesidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Acil durumlar",
+      "lessons": [
+        [
+          [
+            "Valha-me Deus, acudam com máxima brevidade!",
+            "Allah aşkına, azami çabuklukla imdada yetişin!",
+            "Acudir 'yardıma koşmak/yetişmek'tir.",
+            ""
+          ],
+          [
+            "Requisitem um veículo de socorro com prioridade!",
+            "Öncelikli olarak bir acil yardım aracı talep ediniz!",
+            "Veículo de socorro 'ambulans/kurtarma aracı'dır.",
+            ""
+          ],
+          [
+            "Extraviei irremediavelmente os meus documentos consulares.",
+            "Konsolosluk belgelerimi telafisiz biçimde kaybettim.",
+            "Extraviar 'kaybetmek/yitirmek'tir.",
+            ""
+          ],
+          [
+            "Onde se situa o posto policial da circunscrição?",
+            "Bölgenin polis karakolu nerede bulunmaktadır?",
+            "A circunscrição 'bölge/mıntıka'dır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Subtraíram sorrateiramente a minha carteira de valores.",
+            "Değerli cüzdanımı sinsice ve gizlice aşırdılar / çaldılar.",
+            "Sorrateiramente 'gizlice/çaktırmadan' zarfıdır.",
+            ""
+          ],
+          [
+            "Poderia acionar imediatamente a autoridade competente?",
+            "Yetkili makamı derhâl harekete geçirebilir misiniz?",
+            "Acionar a autoridade 'makamı harekete geçirmek'tir.",
+            ""
+          ],
+          [
+            "Ocorreu uma colisão veicular violenta no cruzamento.",
+            "Kavşakta şiddetli bir araç çarpışması meydana geldi.",
+            "A colisão veicular 'araç çarpışması/kaza'dır.",
+            ""
+          ],
+          [
+            "Estou totalmente desprovido de rumo, guie-me por favor.",
+            "Tamamen rotadan yoksun kaldım, lütfen bana kılavuzluk ediniz.",
+            "Desprovido de rumo 'yönünü kaybetmiş'tir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Telefon, internet ve SIM kart",
+      "lessons": [
+        [
+          [
+            "Franqueia-se acesso a sinal telemático sem ônus aqui?",
+            "Burada külfetsiz / bedelsiz olarak uzaktan internet sinyaline erişim tanınıyor mu?",
+            "Sem ônus 'ücretsiz/külfetsiz'dir.",
+            ""
+          ],
+          [
+            "Poderia partilhar o código criptográfico de autenticação?",
+            "Doğrulama kriptografik şifresini paylaşabilir miydiniz?",
+            "Código de autenticação 'erişim/güvenlik parolası'dır.",
+            ""
+          ],
+          [
+            "Tenciono adquirir um chip telefônico pré-pago avulso.",
+            "Müstakil bir ön ödemeli telefon çipi (SIM kart) edinmek niyetindeyim.",
+            "Tencionar 'niyetinde olmak'tır.",
+            ""
+          ],
+          [
+            "Comercializam planos com tráfego irrestrito de dados?",
+            "Sınırsız veri trafiğine sahip tarifeler satıyor musunuz?",
+            "Tráfego irrestrito 'sınırsız trafik'tir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Que cota de conectividade ultrarrápida está contemplada?",
+            "Hangi ultra hızlı bağlanabilirlik kotası öngörülmüştür?",
+            "A conectividade 'bağlanabilirlik'tir.",
+            ""
+          ],
+          [
+            "Assumiria a benevolência de processar a habilitação?",
+            "Etkinleştirmeyi işleme koyma cömertliğini üstlenir miydiniz?",
+            "A habilitação 'etkinleştirme/aktivasyon'dur.",
+            ""
+          ],
+          [
+            "O terminal receptáculo não capta emissão de rede.",
+            "Alıcı cihaz hiçbir şebeke yayını yakalayamıyor.",
+            "O terminal 'cihaz/telefon alıcısı'dır.",
+            ""
+          ],
+          [
+            "Existe tomada elétrica disponível para reabastecer a bateria?",
+            "Bataryayı ikmal etmek / şarj etmek için boş elektrik prizi var mıdır?",
+            "A tomada elétrica 'elektrik prizi'dir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Gezilecek yerler",
+      "lessons": [
+        [
+          [
+            "A que hora o memorial franqueia as portas ao público?",
+            "Anıt müze kapılarını halka saat kaçta açıyor?",
+            "Franquear as portas 'kapılarını açmak'tır.",
+            ""
+          ],
+          [
+            "Qual a cifra estipulada para o ingresso regular?",
+            "Normal giriş bileti için belirlenen meblağ nedir?",
+            "A cifra estipulada 'belirlenen meblağ/fiyat'tır.",
+            ""
+          ],
+          [
+            "Vigoram abatimentos para a comunidade discente?",
+            "Öğrenci camiası için indirimler yürürlükte midir?",
+            "A comunidade discente 'öğrenci topluluğu'dur.",
+            ""
+          ],
+          [
+            "Onde se franqueia a aquisição das entradas oficiais?",
+            "Resmî giriş biletlerinin temini nereden sağlanmaktadır?",
+            "A aquisição de entradas 'biletlerin satın alımı'dır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Prestaria a fineza de eternizar nossa passagem em foto?",
+            "Geçişimizi bir fotoğrafla ebedileştirme inceliğini sunar mıydınız?",
+            "Prestar a fineza 'inceliğini göstermek'tir.",
+            ""
+          ],
+          [
+            "Realizam-se visitas mediadas por guia em português?",
+            "Portekizce rehber eşliğinde arabuluculu geziler düzenleniyor mu?",
+            "Visita mediada 'rehberli ziyaret'tir.",
+            ""
+          ],
+          [
+            "Qual roteiro memorialístico nos sugere com veemência?",
+            "Hangi anıtsal gezi güzergâhını bize hararetle önerirsiniz?",
+            "O roteiro 'gezi rotası/güzergâhı'dır.",
+            ""
+          ],
+          [
+            "Quais marcos patrimoniais justificam incondicionalmente a ida?",
+            "Hangi miras simgeleri oraya gidişi kayıtsız şartsız haklı çıkarır?",
+            "O marco patrimonial 'kültür mirası simgesi'dir.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "R": [
+    [
+      {
+        "title": "La mañana de Carlos",
+        "text": "Me llamo Carlos. Tengo veinte años. Vivo en Madrid con mi familia. Cada mañana me despierto a las siete y tomo un café con leche. Luego voy a la universidad en metro. Me gusta mucho estudiar lenguas.",
+        "tr": "Benim adım Carlos. Yirmi yaşındayım. Ailemle birlikte Madrid'de yaşıyorum. Her sabah saat yedide uyanırım ve sütlü kahve içerim. Sonra metroyla üniversiteye giderim. Dil öğrenmeyi çok severim."
+      }
+    ],
+    [
+      {
+        "title": "Una carta desde Barcelona",
+        "text": "¡Hola, amigo! Te escribo desde Barcelona. El clima es maravilloso y el mar está muy cerca. Ayer visité la Sagrada Familia y comí una paella riquísima en la playa. Espero verte pronto por aquí.",
+        "tr": "Selam dostum! Sana Barselona'dan yazıyorum. Hava harika ve deniz çok yakın. Dün Sagrada Familia'yı ziyaret ettim ve sahilde çok lezzetli bir paella yedim. Seni yakında buralarda görmeyi umuyorum."
+      }
+    ],
+    [
+      {
+        "title": "En bicicleta por la ciudad",
+        "text": "Moverse en bicicleta por la ciudad es saludable y económico. Hay muchos carriles reservados y el tráfico no te retrasa. Además, respiras aire fresco y cuidas el medio ambiente cada día.",
+        "tr": "Şehirde bisikletle dolaşmak sağlıklı ve ekonomiktir. Çok sayıda ayrılmış bisiklet yolu var ve trafik sizi geciktirmez. Ayrıca her gün temiz hava solur ve çevreyi korursunuz."
+      }
+    ],
+    [
+      {
+        "title": "El teletrabajo y la rutina",
+        "text": "Trabajar desde casa ofrece una gran flexibilidad horaria, pero exige mucha disciplina. Es importante fijar pausas regulares y separar el espacio de ocio del profesional para evitar el agotamiento.",
+        "tr": "Evden çalışmak büyük bir zaman esnekliği sunar, ancak çok fazla disiplin gerektirir. Tükenmişliği önlemek için düzenli molalar belirlemek ve dinlenme alanını çalışma alanından ayırmak önemlidir."
+      }
+    ],
+    [
+      {
+        "title": "Memoria y tecnología",
+        "text": "Los dispositivos digitales han modificado sustancialmente la forma en que retenemos la información. Al confiar los datos a la nube, ejercitamos menos la memoria inmediata, aunque ganamos acceso a un caudal inagotable de saberes.",
+        "tr": "Dijital cihazlar bilgiyi tutma biçimimizi esaslı bir şekilde değiştirdi. Verileri buluta emanet ettiğimizde tükenmez bir bilgi kaynağına erişim kazansak da anlık hafızayı daha az çalıştırmış oluyoruz."
+      }
+    ],
+    [
+      {
+        "title": "El arte de la traducción",
+        "text": "Traducir una obra literaria no consiste en trasladar vocablos de un idioma a otro, sino en captar la resonancia secreta de un universo cultural y trasplantarla con fidelidad poética a un nuevo horizonte lingüístico.",
+        "tr": "Edebi bir eseri çevirmek sözcükleri bir dilden diğerine aktarmaktan ibaret değildir; bir kültürel evrenin gizli tınısını yakalayıp onu yeni bir dilsel ufka şiirsel bir sadakatle yeniden aşılamaktır."
+      }
+    ]
+  ]
+}

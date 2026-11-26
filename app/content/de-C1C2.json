@@ -1,0 +1,462 @@
+{
+  "C1": [
+    {
+      "title": "Soyut kavramlar ve eleştirel düşünce",
+      "lessons": [
+        [
+          [
+            "Der Begriff der objektiven Wahrheit wird im postfaktischen Zeitalter unaufhörlich hinterfragt.",
+            "Nesnel hakikat kavramı hakikat-sonrası çağda durmaksızın sorgulanmaktadır.",
+            "Hinterfragen 'derinlemesine sorgulamak'tır.",
+            ""
+          ],
+          [
+            "Man muss sorgsam differenzieren zwischen tatsächlicher Kausalität und bloßer Koinzidenz.",
+            "Gerçek nedensellik ile kuru rastlantı arasında özenli bir ayrım gözetilmelidir.",
+            "Differenzieren zwischen 'arasında ayrım yapmak'tır.",
+            ""
+          ],
+          [
+            "Das aufgeworfene ethische Dilemma sprengt den eng gesteckten Rahmen rein juristischer Normen.",
+            "Ortaya atılan ahlaki ikilem salt hukuki normların dar çerçevesini paramparça etmektedir.",
+            "Den Rahmen sprengen 'çerçeveyi aşmak/patlatmak'tır.",
+            ""
+          ],
+          [
+            "Die kritische Reflexion eigener Denkmuster bildet das Fundament geistiger Unabhängigkeit.",
+            "Kişinin kendi düşünce kalıplarını eleştirel biçimde gözden geçirmesi zihinsel bağımsızlığın temelini oluşturur.",
+            "Denkmuster 'düşünce kalıpları' felsefi terimdir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Die inhärente Ambiguität dichterischer Sprache eröffnet mannigfaltige Interpretationsräume.",
+            "Şiirsel dilin doğasında var olan çok anlamlılık zengin yorum alanları açar.",
+            "Mannigfaltig 'çeşit çeşit / çok yönlü' yüksek sıfattır.",
+            ""
+          ],
+          [
+            "Kulturelle Identität ist keineswegs monolithisch, sondern konstituiert sich im permanenten Diskurs.",
+            "Kültürel kimlik asla yekpare değildir, aksine kesintisiz söylem içinde teşekkül eder.",
+            "Sich konstituieren 'kurulmak / meydana gelmek'tir.",
+            ""
+          ],
+          [
+            "Methodologische Akribie darf nicht mit unbeweglicher Dogmatik verwechselt werden.",
+            "Metodolojik kılı kırk yarma katı dogmatizm ile karıştırılmamalıdır.",
+            "Akribie 'aşırı bilimsel titizlik'tir.",
+            ""
+          ],
+          [
+            "Kritisches Hinterfragen erfordert den Mut, vorgefasste Meinungen schonungslos zu zerlegen.",
+            "Eleştirel sorgulama, peşin hükümleri acımasızca parçalarına ayırma cesaretini gerektirir.",
+            "Schonungslos 'tavizsiz / acımasız' zarfıdır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Akademik ve resmi yazışma",
+      "lessons": [
+        [
+          [
+            "Die vorliegende Abhandlung bezweckt die detaillierte Untersuchung der wirtschaftlichen Folgewirkungen.",
+            "Eldeki bilimsel inceleme ekonomik ardıl etkilerin ayrıntılı incelenmesini amaçlamaktadır.",
+            "Die Abhandlung 'bilimsel risale/makale'dir.",
+            ""
+          ],
+          [
+            "Vor dem Hintergrund neuester Erkenntnisse drängt sich eine Revision der gängigen Lehrmeinung auf.",
+            "En yeni bulguların ışığında genel kabul gören öğretinin revize edilmesi kendini dayatmaktadır.",
+            "Sich aufdrängen 'kaçınılmaz şekilde belirmek'tir.",
+            ""
+          ],
+          [
+            "Die erhobenen Datensätze untermauern die Plausibilität des formulierten Erklärungsansatzes.",
+            "Toplanan veri kümeleri formüle edilen açıklama modelinin akla yatkınlığını desteklemektedir.",
+            "Untermauern 'sağlamlaştırmak/desteklemek'tir.",
+            ""
+          ],
+          [
+            "Es sei ausdrücklich hervorgehoben, dass sich die Ergebnisse nicht vorbehaltlos verallgemeinern lassen.",
+            "Sonuçların kayıtsız şartsız genellenemeyeceği önemle vurgulanmalıdır.",
+            "Konjunktiv I resmî bilimsel aktarımdır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Gemäß den einschlägigen Bestimmungen des Paragrafen wird dem gestellten Antrag stattgegeben.",
+            "İlgili paragrafın amir hükümleri uyarınca sunulan dilekçeye muvafakat verilmiştir.",
+            "Stattgeben '+ dativ' talebi onaylamak/kabul etmektir.",
+            ""
+          ],
+          [
+            "Die Ratifizierung durch das zuständige Kontrollgremium steht gegenwärtig noch aus.",
+            "Yetkili denetim kurulu tarafından onaylanması hali hazırda henüz beklenmektedir.",
+            "Ausstehen 'henüz tamamlanmamış olmak'tır.",
+            ""
+          ],
+          [
+            "Der Verfasser entgegnet den vorgebrachten Einwänden mit bestechender sachlicher Argumentation.",
+            "Yazar öne sürülen itirazlara büyüleyici bir nesnel argümantasyonla karşılık vermektedir.",
+            "Bestechend 'hayranlık uyandıracak derecede net'tir.",
+            ""
+          ],
+          [
+            "In Erwartung Ihrer geschätzten Rückmeldung verbleibe ich mit vorzüglicher Hochachtung.",
+            "Değerli geri dönüşünüzü bekler, en derin saygılarımla mektubuma son veririm.",
+            "Mit vorzüglicher Hochachtung klasik üst düzey mektup kapanışıdır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Kültür, sanat ve medya",
+      "lessons": [
+        [
+          [
+            "Die retrospektive Werkschau wirft ein erhellendes Licht auf das vielschichtige Schaffen des Meisters.",
+            "Retrospektif sergi ustanın çok katmanlı yaratımına aydınlatıcı bir ışık tutuyor.",
+            "Vielschichtiges Schaffen 'çok boyutlu üretkenlik'tir.",
+            ""
+          ],
+          [
+            "Die filmische Erzählstruktur verwebt meisterhaft historische Traumata mit persönlicher Verstrickung.",
+            "Sinemasal anlatı kurgusu tarihsel travmalar ile kişisel çıkmazları ustalıkla harmanlıyor.",
+            "Verstricken 'düğümlenmek/içine çekilmek'tir.",
+            ""
+          ],
+          [
+            "Der Siegeszug digitaler Medienkanäle hat die Rezeption bildender Kunst von Grund auf verändert.",
+            "Dijital medya kanallarının zafer yürüyüşü plastik sanatların algılanışını temelden değiştirdi.",
+            "Der Siegeszug 'zafer yürüyüşü/hızlı yayılma'dır.",
+            ""
+          ],
+          [
+            "Die kühne Inszenierung bricht radikal mit den erstarrten ästhetischen Konventionen des Genres.",
+            "Cesur sahneleme türün katılaşmış estetik teamülleriyle radikal biçimde bağını koparıyor.",
+            "Brechen mit '... ile bağları koparmak'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Das immaterielle Kulturerbe droht unwiederbringlich zu verblassen, wenn Gegenmaßnahmen ausbleiben.",
+            "Karşı tedbirler alınmazsa somut olmayan kültürel miras telafisiz biçimde silinme tehlikesiyle yüz yüzedir.",
+            "Unwiederbringlich 'geri getirilemez biçimde'dir.",
+            ""
+          ],
+          [
+            "Das Gegenwartstheater fungiert als unerbittlicher Spiegel gesellschaftlicher Verwerfungen.",
+            "Günümüz tiyatrosu toplumsal kırılmaların acımasız bir aynası olarak işlev görmektedir.",
+            "Gesellschaftliche Verwerfungen 'toplumsal fay kırıkları'dır.",
+            ""
+          ],
+          [
+            "Das Feuilleton zollte dem Sprachwitz des Autors einhellig uneingeschränkten Beifall.",
+            "Kültür-sanat basını yazarın dil kıvraklığına oybirliğiyle sınırsız alkış tuttu.",
+            "Das Feuilleton 'kültür-sanat eki/eleştirisi'dir.",
+            ""
+          ],
+          [
+            "Lyrikübertragung erfordert die behutsame Nachschöpfung des inneren Rhythmus der Vorlage.",
+            "Şiir tercümesi özgün metnin iç ritminin hassasiyetle yeniden yaratılmasını icap ettirir.",
+            "Die Nachschöpfung 'yeniden yaratım' sanat terimidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Diplomasi ve nezaket",
+      "lessons": [
+        [
+          [
+            "Die Vertragsparteien bekräftigten ihren unerschütterlichen Willen zur friedlichen Beilegung des Konflikts.",
+            "Akit taraflar çatışmanın barışçıl yollarla çözülmesine yönelik sarsılmaz iradelerini teyit ettiler.",
+            "Beilegung des Konflikts 'ihtilafın çözümü'dür.",
+            ""
+          ],
+          [
+            "Gestatten Sie mir, im Namen unserer Delegation unser tief empfundenes Beileid auszusprechen.",
+            "Heyetimiz adına en derin taziyelerimizi ifade etmeme lütfen müsaade buyurunuz.",
+            "Tief empfundenes Beileid 'yürekten gelen taziye'dir.",
+            ""
+          ],
+          [
+            "Wir hegen die aufrichtige Hoffnung, dass die Verhandlungen in ein für beide Seiten fruchtbares Abkommen münden.",
+            "Müzakerelerin her iki taraf için verimli bir anlaşmayla neticelenmesine dair samimi bir umut besliyoruz.",
+            "Münden in '... ile sonuçlanmak'tır.",
+            ""
+          ],
+          [
+            "Die Staatengemeinschaft mahnt alle Akteure zur äußersten Zurückhaltung an.",
+            "Devletler topluluğu tüm aktörleri azami itidale davet etmektedir.",
+            "Zurückhaltung 'itidal / kendini tutma'dır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Es gereicht uns zur besonderen Ehre, Sie als Ehrengast bei diesem Festakt begrüßen zu dürfen.",
+            "Sizi bu resmî törende onur konuğu olarak selamlayabilmek bize müstesna bir onur bahşetmektedir.",
+            "Es gereicht zur Ehre 'şeref vermektedir' yüksek kalıbıdır.",
+            ""
+          ],
+          [
+            "Es versteht sich von selbst, dass auftretende Differenzen auf diplomatischem Wege beigelegt werden.",
+            "Ortaya çıkacak fikir ayrılıklarının diplomatik yollarla giderileceği kendiliğinden anlaşılır bir durumdur.",
+            "Es versteht sich von selbst 'aşikârdır ki'dir.",
+            ""
+          ],
+          [
+            "Wir wissen die außergewöhnliche Gastfreundschaft Ihres Landes zutiefst zu schätzen.",
+            "Ülkenizin sergilediği fevkalade misafirperverliği takdir etmeyi en içten şekilde biliyoruz.",
+            "Zu schätzen wissen 'kıymetini bilip takdir etmek'tir.",
+            ""
+          ],
+          [
+            "Mögen die freundschaftlichen Bande zwischen unseren Völkern auch künftig ungetrübt gedeihen.",
+            "Halklarımız arasındaki dostane bağların gelecekte de lekesizce serpilip gelişmesini temenni ederiz.",
+            "Mögen ile kurulan yüksek dilek ve temennidir.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "title": "Deyimler ve mecazlar",
+      "lessons": [
+        [
+          [
+            "Man sollte den Teufel nicht an die Wand malen, solange noch Hoffnung besteht.",
+            "Hâlâ umut varken felaket tellallığı yapıp şeytanı duvara çizmemek gerekir.",
+            "Den Teufel an die Wand malen 'kötüyü çağırıp felaket tellallığı yapmak'tır.",
+            ""
+          ],
+          [
+            "Mit dieser bestechenden Analyse traf die Forscherin zweifellos den Nagel auf den Kopf.",
+            "Bu çarpıcı analiziyle araştırmacı kadın şüphesiz çiviyi tam kafasından vurdu (taşı gediğine koydu).",
+            "Den Nagel auf den Kopf treffen 'tam isabet kaydetmek'tir.",
+            ""
+          ],
+          [
+            "Das kommt mir reichlich spanisch vor; da ist doch gewiss etwas faul im Staate.",
+            "Bu bana fazlasıyla tuhaf ve şüpheli geliyor; bu işte kesinlikle bir bit yeniği var.",
+            "Spanisch vorkommen 'tuhaf/anlaşılmaz gelmek'tir.",
+            ""
+          ],
+          [
+            "Er redete unablässig um den heißen Brei herum, anstatt Ross und Reiter zu nennen.",
+            "Açıkça isim verip doğrudan konuşmak yerine durmaksızın lafı geveleyip durdu.",
+            "Um den heißen Brei herumreden 'lafı dolandırmak'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Die Instandsetzung des historischen Anwesens hat den Eigentümern ein Vermögen gekostet.",
+            "Tarihi mülkün bakımı mülk sahiplerine tam bir servete mal oldu.",
+            "Ein Vermögen kosten 'ateş pahası olmak / servet tutmak'tır.",
+            ""
+          ],
+          [
+            "In den sauren Apfel zu beißen blieb ihr einziger Ausweg aus der verzwickten Lage.",
+            "Dişini sıkıp acı elmayı ısırmak (hoşnutsuzluğa katlanmak) bu çetrefil durumdan tek çıkış yoluydu.",
+            "In den sauren Apfel beißen 'katlanmak/razı olmak'tır.",
+            ""
+          ],
+          [
+            "Man hat ihm bei dem windigen Geschäft schlichtweg ein X für ein U vorgemacht.",
+            "Bu tekinsiz ticarette ona resmen yutturmaca yaptılar, onu kandırdılar.",
+            "Ein X für ein U vormachen 'aldatmak/kandırmak'tır.",
+            ""
+          ],
+          [
+            "Ihre wohlmeinenden Ratschläge verhallten im Nirgendwo und stießen auf taube Ohren.",
+            "Onun iyi niyetli tavsiyeleri boşlukta yankılandı ve sağır kulaklara çarptı.",
+            "Auf taube Ohren stoßen 'kulak asılmamak / duyulmamak'tır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "İnce anlam farkları",
+      "lessons": [
+        [
+          [
+            "Es klafft eine feine, gleichwohl entscheidende Kluft zwischen kluger Zurückhaltung und Feigheit.",
+            "Akıllıca bir geri duruş ile tabansız korkaklık arasında ince ama belirleyici bir uçurum açılır.",
+            "Die Kluft 'derin uçurum' anlamındadır.",
+            ""
+          ],
+          [
+            "Sich stoisch zu fügen ist beileibe nicht gleichbedeutend mit souveräner Gelassenheit.",
+            "Kaderine boyun eğmek asude bir vakur sükûnet ile katiyen eş anlamlı değildir.",
+            "Beileibe nicht 'kesinlikle ve katiyen değil'dir.",
+            ""
+          ],
+          [
+            "Sie beklagte sich mit keiner Silbe, weshalb ihre eisige Distanz umso beredter wirkte.",
+            "Tek bir heceyle bile yakınmadı; bu yüzden buz gibi mesafesi çok daha manidar görünüyordu.",
+            "Beredt 'çok şey anlatan / manidar'dır.",
+            ""
+          ],
+          [
+            "Weniger erzürnt als vielmehr zutiefst ernüchtert verfolgte er den unwürdigen Streit.",
+            "Öfkeli olmaktan ziyade son derece ayılmış ve hayal kırıklığına uğramış olarak seviyesiz kavgayı izledi.",
+            "Ernüchtert 'illüzyondan kurtulmuş / ayılmış'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Das scheinbar großzügige Angebot barg im Kleingedruckten einen tückischen Fallstrick.",
+            "Görünüşte cömert olan teklif küçük yazılarda sinsi bir tuzak barındırıyordu.",
+            "Der Fallstrick 'tuzak / ayak bağı'dır.",
+            ""
+          ],
+          [
+            "Es wäre mir ungleich lieber gewesen, du hättest reinen Tisch gemacht, als mich im Unklaren zu lassen.",
+            "Beni belirsizlikte bırakmaktansa her şeyi açıkça ortaya dökmeni katbekat yeğlerdim.",
+            "Reinen Tisch machen 'her şeyi açıkça konuşup temizlemek'tir.",
+            ""
+          ],
+          [
+            "Wie geartet seine Vorbehalte auch gewesen sein mochten, er fügte sich letztlich dem Beschluss.",
+            "Çekinceleri her ne şekilde olursa olsun, nihayetinde karara rıza gösterdi.",
+            "Wie geartet auch 'her nasıl olursa olsun'dur.",
+            ""
+          ],
+          [
+            "Sein feiner Spott entsprang keineswegs Zynismus, sondern einer melancholisch grundierten Hellsicht.",
+            "Onun ince alayı asla sinizmden değil hüzünle mayalanmış bir basiretten kaynaklanıyordu.",
+            "Hellsicht 'durugörü / yüksek basiret'tir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Edebî ve yüksek üslup",
+      "lessons": [
+        [
+          [
+            "Durch die nachtdunkle Gasse wehte der wehmütige Klang einer Geige, zart und herzzerreißend.",
+            "Gecenin karanlığına bürünmüş sokaktan bir kemanın hüzünlü sesi esti, narin ve yürek paralayıcı.",
+            "Wehmütig 'hüzünlü / nostaljik' edebi sıfattır.",
+            ""
+          ],
+          [
+            "Wenig ahnte sie in jener Schicksalsstunde, dass dies versiegelte Schreiben ihr Leben umwälzen würde.",
+            "O mühürlü yazının hayatını altüst edeceğini o kader saatinde pek de kestiremezdi.",
+            "Versiegeltes Schreiben 'mühürlü yazı'dır.",
+            ""
+          ],
+          [
+            "Das Meer ruhte reglos unter einem bleigrauen Firmament von unendlicher Schwere.",
+            "Deniz, sonsuz bir ağırlığa sahip kurşuni gökkubbenin altında kımıldamadan dinleniyordu.",
+            "Das Firmament 'gökkubbe' yüksek dildir.",
+            ""
+          ],
+          [
+            "So ehrfurchtgebietend war das Schweigen, dass selbst das Rascheln der Blätter frevelhaft anmutete.",
+            "Sessizlik öylesine huşu uyandırıcıydı ki yaprakların hışırtısı dahi hürmetsizlik gibi görünüyordu.",
+            "Frevelhaft 'günahkâr / hürmetsiz'dir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Nicht die körperlich Mächtigen überdauern den Wandel, sondern die Wandlungsfähigsten.",
+            "Değişimi atlatanlar bedenen kudretliler değil, dönüşüm yeteneği en yüksek olanlardır.",
+            "Überdauern 'sağ kalarak atlatmak'tır.",
+            ""
+          ],
+          [
+            "Umfassend zu lesen bedeutet unzählige Leben zu durchmessen; zu schreiben heißt, sie zu verewigen.",
+            "Kapsamlı okumak sayısız hayatı katetmek demektir; yazmak ise onları ölümsüzleştirmek anlamına gelir.",
+            "Verewigen 'ölümsüzleştirmek'tir.",
+            ""
+          ],
+          [
+            "Was immer die Zukunft an Wirren bereithalten mag, wir tragen die Prägung dieses Tals in uns.",
+            "Gelecek kargaşa namına ne hazırlarsa hazırlasın, bu vadinin damgasını içimizde taşıyacağız.",
+            "Die Prägung 'damga / iz'dir.",
+            ""
+          ],
+          [
+            "Kein Tag zieht ins Land, an dem ich nicht wehmutsvoll der Stätte meiner Kindheit gedenke.",
+            "Çocukluğumun geçtiği mekânı hüzünle yâd etmediğim tek bir gün bile akıp geçmiyor.",
+            "Gedenken '+ genitiv' yâd etmek/anmaktır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Ekonomi, hukuk ve bilim dili",
+      "lessons": [
+        [
+          [
+            "Die grassierende Geldentwertung hat die reale Kaufkraft untergraben und weite Bevölkerungsteile verarmt.",
+            "Hızla yayılan para değer kaybı reel alım gücünü oymuş ve toplumun geniş kesimlerini yoksullaştırmıştır.",
+            "Kaufkraft untergraben 'alım gücünü oymak/aşındırmak'tır.",
+            ""
+          ],
+          [
+            "Die drastische Nachfrageüberhitzung am Wohnungsmarkt trieb die Mieten überproportional in die Höhe.",
+            "Konut piyasasındaki sert talep aşırı ısınması kiraları orantısız biçimde yukarı tırmandırdı.",
+            "Überproportional 'orantısız şekilde'dir.",
+            ""
+          ],
+          [
+            "Wirtschaftswissenschaftler mahnen, dass eine anhaltende Stagnation strukturelle Narben im Gefüge hinterlässt.",
+            "İktisatçılar süregelen bir durgunluğun toplumsal dokuda yapısal yaralar bırakacağı konusunda uyarıyor.",
+            "Strukturelle Narben 'yapısal izler/yaralar'dır.",
+            ""
+          ],
+          [
+            "Sollte die Notenbank den Leitzins weiter anheben, dürften die Finanzierungskosten spürbar anziehen.",
+            "Merkez bankasının politika faizini daha da artırması durumunda finansman maliyetlerinin belirgin şekilde tırmanması muhtemeldir.",
+            "Der Leitzins 'politika faizi'dir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Der Beschuldigte wurde mangels hinreichender Beweise freigesprochen, das Urteil ist jedoch anfechtbar.",
+            "Sanık yeterli delil bulunmaması sebebiyle beraat etti, ancak hüküm itiraza açıktır.",
+            "Mangels hinreichender Beweise 'delil yetersizliğinden'dir.",
+            ""
+          ],
+          [
+            "Die vertragliche Vereinbarung gilt als von Rechts wegen nichtig, sofern elementare Pflichten verletzt werden.",
+            "Temel yükümlülükler ihlal edildiği takdirde sözleşme hükmü hukuken kendiliğinden batıl sayılır.",
+            "Von Rechts wegen nichtig 'hukuken hükümsüz/batıl'dır.",
+            ""
+          ],
+          [
+            "Wenngleich die Arbeitshypothese stichhaltig anmutet, bedarf sie noch der Verifikation im Labor.",
+            "Çalışma hipotezi tutarlı görünse dahi laboratuvarda doğrulanmaya muhtaçtır.",
+            "Der Verifikation bedürfen 'doğrulamaya gereksinim duymak'tır.",
+            ""
+          ],
+          [
+            "Die Resultate weisen auf eine statistisch signifikante Korrelation hin, die weiterführende Studien verlangt.",
+            "Sonuçlar daha kapsamlı çalışmaları zorunlu kılan istatistiksel açıdan anlamlı bir korelasyona işaret etmektedir.",
+            "Statistisch signifikant 'istatistiki bakımdan anlamlı'dır.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ]
+}

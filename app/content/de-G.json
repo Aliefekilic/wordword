@@ -1,0 +1,688 @@
+{
+  "G": [
+    {
+      "title": "Selamlaşma ve nezaket",
+      "lessons": [
+        [
+          [
+            "Entschuldigen Sie, könnten Sie mir kurz behilflich sein?",
+            "Affedersiniz, bana kısaca yardımcı olabilir misiniz?",
+            "Könnten Sie... behilflich sein? 'Yardımcı olabilir misiniz?' nazik kalıbıdır.",
+            ""
+          ],
+          [
+            "Vielen herzlichen Dank für alles.",
+            "Her şey için çok teşekkür ederim.",
+            "Herzlichen Dank 'yürekten teşekkürler' demektir.",
+            ""
+          ],
+          [
+            "Gern geschehen, keine Ursache.",
+            "Rica ederim, lafı bile olmaz.",
+            "Gern geschehen 'rica ederim', keine Ursache 'sorun değil'dir.",
+            ""
+          ],
+          [
+            "Es tut mir leid, aber ich verstehe das nicht.",
+            "Üzgünüm ama bunu anlamıyorum.",
+            "Es tut mir leid 'üzgünüm/özür dilerim' kalıbıdır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Könnten Sie bitte ein wenig langsamer sprechen?",
+            "Lütfen biraz daha yavaş konuşabilir misiniz?",
+            "Langsamer sprechen 'daha yavaş konuşmak'tır.",
+            ""
+          ],
+          [
+            "Wie bitte? Könnten Sie das wiederholen?",
+            "Efendim? Bunu tekrar edebilir misiniz?",
+            "Wie bitte? 'Efendim / anlayamadım' nazik soru sözüdür.",
+            ""
+          ],
+          [
+            "Sprechen Sie zufällig Englisch?",
+            "Acaba tesadüfen İngilizce biliyor musunuz?",
+            "Zufällig 'tesadüfen / acaba' kibarlık katar.",
+            ""
+          ],
+          [
+            "Wie geht es Ihnen heute?",
+            "Bugün nasılsınız?",
+            "Wie geht es Ihnen? resmî hâl hatır sormadır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Havalimanında",
+      "lessons": [
+        [
+          [
+            "Ihren Reisepass, bitte.",
+            "Pasaportunuz lütfen.",
+            "Der Reisepass 'pasaport' demektir.",
+            ""
+          ],
+          [
+            "Was ist der Zweck Ihres Aufenthalts?",
+            "Ziyaretinizin / kalışınızın amacı nedir?",
+            "Der Zweck 'amaç', der Aufenthalt 'konaklama'dır.",
+            ""
+          ],
+          [
+            "Ich bin rein privat im Urlaub hier.",
+            "Burada tamamen şahsi olarak tatildeyim.",
+            "Im Urlaub 'tatilde' demektir.",
+            ""
+          ],
+          [
+            "Wie lange beabsichtigen Sie zu bleiben?",
+            "Ne kadar süre kalmayı düşünüyorsunuz / planlıyorsunuz?",
+            "Beabsichtigen 'niyetinde olmak/planlamak'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Möchten Sie einen Fensterplatz oder Gangplatz?",
+            "Cam kenarı mı koridor kenarı mı istersiniz?",
+            "Fensterplatz 'pencere kenarı', Gangplatz 'koridor'dur.",
+            ""
+          ],
+          [
+            "Haben Sie zollpflichtige Waren anzumelden?",
+            "Gümrüğe tabi beyan edeceğiniz eşyanız var mı?",
+            "Zollpflichtig 'gümrüğe tabi' terimidir.",
+            ""
+          ],
+          [
+            "Wo genau befindet sich Flugsteig zwölf?",
+            "On iki numaralı uçuş kapısı tam olarak nerede bulunuyor?",
+            "Flugsteig havalimanında uçuş kapısıdır (gate).",
+            ""
+          ],
+          [
+            "Wo kann ich mein aufgegebenes Gepäck abholen?",
+            "Verdiğim bagajı nereden teslim alabilirim?",
+            "Gepäck abholen 'bagajı teslim almak'tır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Taksi ve toplu taşıma",
+      "lessons": [
+        [
+          [
+            "Zum Flughafen, bitte so schnell wie möglich.",
+            "Havalimanına lütfen, olabildiğince çabuk.",
+            "So schnell wie möglich 'mümkün olduğunca çabuk'tur.",
+            ""
+          ],
+          [
+            "Wie viel wird die Fahrt ungefähr kosten?",
+            "Yolculuk yaklaşık ne kadar tutacaktır?",
+            "Die Fahrt 'yolculuk/sürüş'tür.",
+            ""
+          ],
+          [
+            "Könnten Sie bitte das Taxameter einschalten?",
+            "Taksimetreyi açabilir misiniz lütfen?",
+            "Das Taxameter 'taksimetre'dir.",
+            ""
+          ],
+          [
+            "Stimmt so, vielen Dank.",
+            "Üstü kalsın, teşekkürler.",
+            "Stimmt so takside bahşiş bırakırken 'tamamdır/üstü kalsın' demektir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Eine Einzelfahrkarte in die Innenstadt, bitte.",
+            "Şehir merkezine tek yön bir bilet lütfen.",
+            "Einzelfahrkarte 'tek yön bilet'tir.",
+            ""
+          ],
+          [
+            "Von welchem Gleis fährt der Zug ab?",
+            "Tren hangi perondan kalkıyor?",
+            "Von welchem Gleis? peron sorusudur.",
+            ""
+          ],
+          [
+            "Fährt dieser Linienbus direkt ins Stadtzentrum?",
+            "Bu belediye otobüsü doğrudan şehir merkezine gidiyor mu?",
+            "Der Linienbus 'tarifeli belediye otobüsü'dür.",
+            ""
+          ],
+          [
+            "Könnten Sie mir Bescheid geben, wann ich aussteigen muss?",
+            "Ne zaman inmem gerektiğini bana haber verebilir misiniz?",
+            "Bescheid geben 'haber vermek'tir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Otele giriş",
+      "lessons": [
+        [
+          [
+            "Ich habe ein Zimmer im Voraus gebucht.",
+            "Önceden bir oda ayırtmıştım.",
+            "Im Voraus buchen 'önceden rezervasyon yaptırmak'tır.",
+            ""
+          ],
+          [
+            "Auf welchen Nachnamen lautet die Buchung?",
+            "Rezervasyon hangi soyadı üzerine kayıtlı?",
+            "Lautet auf '... adına kayıtlı olmak'tır.",
+            ""
+          ],
+          [
+            "Hier ist Ihre Zimmerkarte samt WLAN-Code.",
+            "İşte oda kartınız ve kablosuz internet kodunuz.",
+            "Samt '... ile birlikte' edatıdır.",
+            ""
+          ],
+          [
+            "Das Frühstücksbuffet steht von sieben bis zehn Uhr bereit.",
+            "Açık büfe kahvaltı saat yediden ona kadar hazırdır.",
+            "Das Frühstücksbuffet 'açık büfe kahvaltı'dır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Wäre ein späterer Check-out gegen Aufpreis denkbar?",
+            "Ek ücret karşılığında daha geç bir çıkış düşünülebilir mi?",
+            "Gegen Aufpreis 'ek ücret karşılığında'dır.",
+            ""
+          ],
+          [
+            "Die Klimaanlage kühlt leider überhaupt nicht.",
+            "Klima maalesef hiç soğutmuyor.",
+            "Kühlen 'soğutmak' fiilidir.",
+            ""
+          ],
+          [
+            "Könnten Sie uns frische Handtücher aufs Zimmer bringen?",
+            "Odaya temiz havlu getirebilir misiniz?",
+            "Frische Handtücher 'temiz havlular'dır.",
+            ""
+          ],
+          [
+            "Bis wann müssen wir das Zimmer geräumt haben?",
+            "Odayı saat kaça kadar boşaltmış olmalıyız?",
+            "Ein Zimmer räumen 'odayı boşaltmak'tır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Restoranda sipariş",
+      "lessons": [
+        [
+          [
+            "Wir hätten gerne einen ruhigen Tisch für zwei Personen.",
+            "İki kişi için sakin bir masa rica ediyoruz.",
+            "Ruhiger Tisch 'sakin masa' tamlamasıdır.",
+            ""
+          ],
+          [
+            "Dürften wir bitte einen Blick in die Weinkarte werfen?",
+            "Şarap listesine bir göz atabilir miyiz lütfen?",
+            "Einen Blick werfen 'göz atmak' deyimidir.",
+            ""
+          ],
+          [
+            "Ich entscheide mich für den gegrillten Fisch.",
+            "Ben ızgara balığı tercih ediyorum.",
+            "Sich entscheiden für '...-e karar vermek'tir.",
+            ""
+          ],
+          [
+            "Wir möchten gerne zahlen, bitte getrennt.",
+            "Hesabı ödemek istiyoruz, lütfen ayrı ayrı.",
+            "Getrennt zahlen 'ayrı ayrı ödemek'tir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Haben Sie schon gewählt oder darf ich Ihnen behilflich sein?",
+            "Seçiminizi yaptınız mı yoksa yardımcı olabilir miyim?",
+            "Wählen restoranda 'menüden seçmek'tir.",
+            ""
+          ],
+          [
+            "Wünschen Sie stilles Mineralwasser oder mit Kohlensäure?",
+            "Durgun madensuyu mu yoksa gazlı mı arzu edersiniz?",
+            "Mit Kohlensäure 'gazlı / sodalı'dır.",
+            ""
+          ],
+          [
+            "Sind in dieser Speise Spuren von Nüssen enthalten?",
+            "Bu yemekte kuruyemiş kalıntıları var mı?",
+            "Spuren enthalten 'eser miktarda içermek'tir.",
+            ""
+          ],
+          [
+            "Ich leide leider an einer ausgeprägten Glutenunverträglichkeit.",
+            "Maalesef belirgin bir glüten intoleransım var.",
+            "Die Unverträglichkeit 'intolerans/alerjik tepki'dir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Alışveriş ve pazarlık",
+      "lessons": [
+        [
+          [
+            "Was verlangen Sie für dieses Ausstellungsstück?",
+            "Bu teşhir ürünü için ne kadar talep ediyorsunuz?",
+            "Verlangen 'fiyat talep etmek'tir.",
+            ""
+          ],
+          [
+            "Führen Sie diesen Artikel auch in einer Konfektionsgröße größer?",
+            "Bu ürünü bir beden daha büyük olarak da bulunduruyor musunuz?",
+            "Einen Artikel führen 'ürünü satmak/stokta bulundurmak'tır.",
+            ""
+          ],
+          [
+            "Darf ich das kurz in der Umkleidekabine anprobieren?",
+            "Bunu soyunma kabininde kısaca deneyebilir miyim?",
+            "Anprobieren 'giysi denemek'tir.",
+            ""
+          ],
+          [
+            "Ich schaue mich vorerst bloß ein wenig um, danke.",
+            "Şimdilik yalnızca biraz etrafa bakınıyorum, teşekkürler.",
+            "Sich umschauen 'etraftaki vitrinlere bakmak'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Das übersteigt mein eingeplantes Budget doch deutlich.",
+            "Bu miktar planladığım bütçeyi oldukça aşıyor.",
+            "Das Budget übersteigen 'bütçeyi aşmak'tır.",
+            ""
+          ],
+          [
+            "Ließe sich am Preis noch ein kleiner Nachlass einräumen?",
+            "Fiyatta henüz küçük bir indirim sağlamak mümkün olur muydu?",
+            "Einen Nachlass einräumen 'indirim tanımak'tır.",
+            ""
+          ],
+          [
+            "Handelt es sich hierbei bereits um Ihr letztes Wort?",
+            "Bu teklifiniz artık son sözünüz mü?",
+            "Das letzte Wort 'son söz/fiyat'tır.",
+            ""
+          ],
+          [
+            "Einverstanden, ich nehme das Angebot dankend an.",
+            "Anlaştık, teklifi memnuniyetle kabul ediyorum.",
+            "Einverstanden 'mutabıkız / anlaştık'tır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Yol tarifi",
+      "lessons": [
+        [
+          [
+            "Wo befindet sich die nächstgelegene Haltestelle?",
+            "En yakın durak nerede bulunuyor?",
+            "Nächstgelegen 'en yakında bulunan' sıfatıdır.",
+            ""
+          ],
+          [
+            "Gehen Sie immer geradeaus weiter.",
+            "Daima dosdoğru ilerlemeye devam edin.",
+            "Immer geradeaus 'durmadan düz' demektir.",
+            ""
+          ],
+          [
+            "Biegen Sie an der übernächsten Kreuzung links ein.",
+            "Bir sonraki değil daha sonraki kavşaktan sola sapın.",
+            "Die Kreuzung 'kavşak' sözcüğüdür.",
+            ""
+          ],
+          [
+            "Das gesuchte Gebäude liegt direkt zu Ihrer Rechten.",
+            "Aradığınız bina tam sağınızda kalmaktadır.",
+            "Zu Ihrer Rechten 'sağ tarafınızda' demektir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Ist die Fußgängerzone weit von hier entlegen?",
+            "Yaya bölgesi buradan çok mu uzakta kalıyor?",
+            "Die Fußgängerzone 'yaya bölgesi'dir.",
+            ""
+          ],
+          [
+            "Das sind höchstens zehn Minuten gemächlicher Fußweg.",
+            "Burası en fazla on dakikalık aheste bir yürüme yoludur.",
+            "Gemächlicher Fußweg 'rahat yürüme mesafesi'dir.",
+            ""
+          ],
+          [
+            "Könnten Sie mir die Wegstrecke auf dem Stadtplan markieren?",
+            "Şehir haritasında güzergâhı benim için işaretleyebilir misiniz?",
+            "Die Wegstrecke 'güzergâh/yol'dur.",
+            ""
+          ],
+          [
+            "Überqueren Sie die Fahrbahn drüben bei der Fußgängerampel.",
+            "Karşıdaki yaya trafik ışığından taşıt yolunu geçiniz.",
+            "Die Fahrbahn überqueren 'yolu karşıdan karşıya geçmek'tir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Para ve ödeme",
+      "lessons": [
+        [
+          [
+            "Besteht die Möglichkeit, bargeldlos zu begleichen?",
+            "Nakit kullanmadan (kartla) hesabı kapatma imkânı var mı?",
+            "Bargeldlos begleichen 'nakitsiz ödemek'tir.",
+            ""
+          ],
+          [
+            "Möchten Sie den Betrag bar entrichten oder mit Karte?",
+            "Tutarı nakit mi ödemek istersiniz yoksa kartla mı?",
+            "Einen Betrag entrichten 'tutarı ödemek'tir.",
+            ""
+          ],
+          [
+            "Wird kontaktloses Bezahlen hier unterstützt?",
+            "Temassız ödeme burada destekleniyor mu?",
+            "Kontaktloses Bezahlen 'temassız ödeme'dir.",
+            ""
+          ],
+          [
+            "Hier haben Sie Ihr Rückgeld samt Quittung.",
+            "İşte para üstünüz ve makbuzunuz.",
+            "Das Rückgeld 'para üstü', die Quittung 'makbuz'dur.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Wo stoße ich auf die nächste Wechselstube?",
+            "En yakın döviz bürosuna nerede rastlarım / bulurum?",
+            "Die Wechselstube 'döviz bürosu'dur.",
+            ""
+          ],
+          [
+            "Ist die Bedienung bereits im Gesamtbetrag inbegriffen?",
+            "Servis ücreti toplam tutara önceden dâhil edilmiş midir?",
+            "Die Bedienung restoranda servis ücretidir.",
+            ""
+          ],
+          [
+            "Könnten Sie mir bitte einen ordentlichen Bewirtungsbeleg ausstellen?",
+            "Bana kurallara uygun bir ağırlama makbuzu düzenleyebilir misiniz?",
+            "Der Bewirtungsbeleg gider gösterilen resmî restoran fişidir.",
+            ""
+          ],
+          [
+            "Mir scheint, bei der Gesamtsumme ist ein Rechenfehler unterlaufen.",
+            "Bana öyle geliyor ki genel toplamda bir hesap hatası meydana gelmiş.",
+            "Ein Fehler ist unterlaufen 'hata meydana gelmiş'tir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Sağlık ve eczane",
+      "lessons": [
+        [
+          [
+            "Ich leide unter akutem Unwohlsein.",
+            "Şiddetli bir rahatsızlık çekiyorum.",
+            "Leiden unter '+ dativ' rahatsızlık çekmektir.",
+            ""
+          ],
+          [
+            "Mich plagen heftige Migräneanfälle.",
+            "Şiddetli migren nöbetleri bana eziyet ediyor.",
+            "Plagen 'acı vermek/eziyet etmek'tir.",
+            ""
+          ],
+          [
+            "Welche Apotheke versieht heute den Notdienst?",
+            "Bugün hangi eczane nöbetçi hizmeti veriyor?",
+            "Den Notdienst versehen 'nöbet görevini yerine getirmek'tir.",
+            ""
+          ],
+          [
+            "Haben Sie ein rezeptfreies Mittel gegen fiebrige Erkältung?",
+            "Ateşli soğuk algınlığına karşı reçetesiz bir ilacınız var mı?",
+            "Rezeptfreies Mittel 'reçetesiz ilaç'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Ich muss mich unverzüglich in ärztliche Behandlung begeben.",
+            "Derhâl bir doktora muayene olmak / tedaviye gitmek zorundayım.",
+            "In Behandlung begeben 'tedaviye başvurmak'tır.",
+            ""
+          ],
+          [
+            "Können Sie die Schmerzquelle genauer lokalisieren?",
+            "Ağrı kaynağını daha kesin şekilde belirleyebilir misiniz?",
+            "Lokalisieren 'yerini tespit etmek'tir.",
+            ""
+          ],
+          [
+            "Verabreichen Sie sich jeweils eine Dosis alle acht Stunden.",
+            "Her sekiz saatte bir defa bir doz alınız.",
+            "Eine Dosis verabreichen 'doz uygulamak/almak'tır.",
+            ""
+          ],
+          [
+            "Ich klage über hohes Fieber und heftige Halsschmerzen.",
+            "Yüksek ateş ve şiddetli boğaz ağrısından şikâyetçiyim.",
+            "Klagen über '+ akkusativ' bir rahatsızlıktan yakınmaktır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Acil durumlar",
+      "lessons": [
+        [
+          [
+            "Kommen Sie mir bitte schleunigst zu Hilfe!",
+            "Lütfen derhâl imdadıma yetişin!",
+            "Zu Hilfe kommen 'yardıma koşmak'tır.",
+            ""
+          ],
+          [
+            "Verständigen Sie augenblicklich den Rettungsdienst!",
+            "Derhâl acil yardım servisine haber verin!",
+            "Verständigen 'haberdar etmek'tir.",
+            ""
+          ],
+          [
+            "Ich habe sämtliche Ausweispapiere verloren.",
+            "Bütün kimlik evraklarımı kaybettim.",
+            "Sämtliche Ausweispapiere 'tüm kimlik evrakları'dır.",
+            ""
+          ],
+          [
+            "Wo liegt das nächste Polizeirevier?",
+            "En yakın polis karakolu nerede bulunuyor?",
+            "Das Polizeirevier 'polis karakolu'dur.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Man hat mir unbemerkt meine Geldbörse entwendet.",
+            "Fark ettirmeden cüzdanımı çaldılar.",
+            "Entwenden resmî hırsızlık tutanağında 'çalmak'tır.",
+            ""
+          ],
+          [
+            "Könnten Sie umgehend die Polizei hinzuziehen?",
+            "Gecikmeksizin polisi çağırabilir misiniz?",
+            "Die Polizei hinzuziehen 'polisi devreye sokmak'tır.",
+            ""
+          ],
+          [
+            "Dort vorne hat sich ein schwerer Verkehrsunfall ereignet.",
+            "Orada ileride ağır bir trafik kazası meydana geldi.",
+            "Sich ereignen 'meydana gelmek / vuku bulmak'tır.",
+            ""
+          ],
+          [
+            "Ich habe die Orientierung verloren, können Sie mich leiten?",
+            "Yön duygumu kaybettim / kayboldum, bana yol gösterebilir misiniz?",
+            "Die Orientierung verlieren 'yolunu şaşırmak'tır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Telefon, internet ve SIM kart",
+      "lessons": [
+        [
+          [
+            "Bieten Sie hier einen frei zugänglichen WLAN-Hotspot an?",
+            "Burada serbestçe erişilebilir bir kablosuz internet sunuyor musunuz?",
+            "Frei zugänglich 'serbestçe erişilebilir'dir.",
+            ""
+          ],
+          [
+            "Würden Sie mir freundlicherweise den Netzwerkschlüssel mitteilen?",
+            "Ağ parolasını bana lütfedip bildirebilir miydiniz?",
+            "Den Netzwerkschlüssel mitteilen 'ağ anahtarını bildirmek'tir.",
+            ""
+          ],
+          [
+            "Ich möchte eine aufladbare Prepaid-SIM-Karte erwerben.",
+            "Yüklenebilir bir ön ödemeli SIM kart satın almak istiyorum.",
+            "Erwerben 'satın almak / edinmek'tir.",
+            ""
+          ],
+          [
+            "Verkaufen Sie Tarife mit unbegrenztem Datenvolumen?",
+            "Sınırsız veri hacmine sahip tarifeler satıyor musunuz?",
+            "Unbegrenztes Datenvolumen 'sınırsız internet'tir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Wie viele Gigabyte Highspeed-Volumen sind im Paket enthalten?",
+            "Pakete kaç gigabayt yüksek hızlı internet dâhildir?",
+            "Im Paket enthalten 'pakete dâhil'dir.",
+            ""
+          ],
+          [
+            "Wären Sie so zuvorkommend, die Freischaltung für mich vorzunehmen?",
+            "Aktivasyonu benim adıma yapma nezaketini gösterir miydiniz?",
+            "Die Freischaltung vornehmen 'aktivasyonu yapmak'tır.",
+            ""
+          ],
+          [
+            "Mein Endgerät findet keinerlei Netzempfang.",
+            "Cihazım hiçbir şekilde şebeke sinyali bulamıyor.",
+            "Der Netzempfang 'şebeke çekimi'dir.",
+            ""
+          ],
+          [
+            "Hätten Sie eine freie Steckdose, an der ich kurz laden darf?",
+            "Kısaca şarj edebileceğim boş bir priziniz var mıydı?",
+            "Die Steckdose 'elektrik prizi'dir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Gezilecek yerler",
+      "lessons": [
+        [
+          [
+            "Um wie viel Uhr öffnet das Museum seine Pforten?",
+            "Müze kapılarını saat kaçta ziyaretçilere açıyor?",
+            "Die Pforten öffnen 'kapılarını açmak' mecazıdır.",
+            ""
+          ],
+          [
+            "Wie hoch beläuft sich der reguläre Eintrittspreis?",
+            "Normal giriş ücreti ne kadara tekabül etmektedir?",
+            "Sich belaufen auf 'bir tutara tekabül etmek'tir.",
+            ""
+          ],
+          [
+            "Gibt es vergünstigte Konditionen für Studierende?",
+            "Öğrenciler için indirimli koşullar mevcut mudur?",
+            "Vergünstigte Konditionen 'indirimli şartlar'dır.",
+            ""
+          ],
+          [
+            "Wo genau kann man Eintrittskarten im Vorverkauf erwerben?",
+            "Ön satış biletleri tam olarak nereden temin edilebilir?",
+            "Der Vorverkauf 'ön satış'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Wären Sie wohl so nett, ein Foto von uns zu knipsen?",
+            "Fotoğrafımızı çekme inceliğinde bulunur muydunuz acaba?",
+            "Ein Foto knipsen 'fotoğraf çekivermek' samimi kalıbıdır.",
+            ""
+          ],
+          [
+            "Werden auch Führungen in deutscher Sprache offeriert?",
+            "Almanca dilinde rehberli turlar da sunuluyor mu?",
+            "Führungen offerieren 'rehberli tur teklif etmek'tir.",
+            ""
+          ],
+          [
+            "Welche Reiseroute würden Sie uns wärmstens ans Herz legen?",
+            "Hangi gezi rotasını bize canıgönülden tavsiye ederdiniz?",
+            "Ans Herz legen 'hararetle tavsiye etmek'tir.",
+            ""
+          ],
+          [
+            "Welche historischen Sehenswürdigkeiten lohnen hier wirklich den Besuch?",
+            "Buralarda hangi tarihi görülecek yerler gerçekten ziyarete değer?",
+            "Den Besuch lohnen 'ziyarete değer olmak'tır.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ]
+}

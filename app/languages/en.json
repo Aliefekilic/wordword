@@ -1,0 +1,47 @@
+{
+  "code": "en",
+  "name": "İngilizce",
+  "nativeName": "English",
+  "flag": "🇬🇧",
+  "short": "EN",
+  "tts": "en-US",
+  "rtl": false,
+  "romanization": false,
+  "persona": {
+    "name": "Emma",
+    "role": "İngilizce koçun",
+    "hello": "Cümle: Hi! I'm Emma. What would you like to talk about today?\nTürkçesi: Selam! Ben Emma. Bugün ne hakkında konuşmak istersin?",
+    "avatar": {
+      "hair": "#4A2F22",
+      "bg": "#FFE08A",
+      "shirt": "#2447F5"
+    }
+  },
+  "aliases": [
+    "ingilizce",
+    "englisch",
+    "anglais",
+    "ingles",
+    "английский",
+    "إنجليزي"
+  ],
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "contentFiles": [
+    "A1A2",
+    "B1B2",
+    "C1C2",
+    "G",
+    "P",
+    "R",
+    "E"
+  ],
+  "sampleLine": "Hello! Nice to meet you. How are you today?",
+  "introLine": "Hello, I'm {name}."
+}

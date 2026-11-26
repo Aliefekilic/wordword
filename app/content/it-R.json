@@ -1,0 +1,46 @@
+{
+  "R": [
+    [
+      {
+        "title": "Una giornata a Roma",
+        "text": "Mi chiamo Marco. Ho ventun anni e vivo a Roma da sempre. Ogni mattina prendo la metropolitana per andare all'università. Roma è una città straordinaria, colma di storia e capolavori artistici. Adoro passeggiare per il centro antico e studiare le lingue straniere.",
+        "tr": "Benim adım Marco. Yirmi bir yaşındayım ve kendimi bildim bileli Roma'da yaşıyorum. Her sabah üniversiteye gitmek için metroya biniyorum. Roma olağanüstü, tarih ve sanat şaheserleriyle dolu bir şehirdir. Eski merkezde yürüyüş yapmayı ve yabancı diller öğrenmeyi çok severim."
+      }
+    ],
+    [
+      {
+        "title": "Saluti da Firenze",
+        "text": "Ciao carissimo! Ti scrivo dalle sponde dell'Arno a Firenze. Il paesaggio è poetico e l'aria è fresca. Ieri ho ammirato la Cupola del Brunelleschi e ho gustato un autentico gelato artigianale. Spero vivamente che verrai presto a trovarmi.",
+        "tr": "Selam en sevgili dostum! Sana Floransa'daki Arno nehrinin kıyısından yazıyorum. Manzara şiirsel ve hava tertemiz. Dün Brunelleschi'nin Kubbesi'ne hayran kaldım ve otantik el yapımı dondurma yedim. Yakında beni ziyarete geleceğini yürekten umuyorum."
+      }
+    ],
+    [
+      {
+        "title": "La mobilità sostenibile",
+        "text": "Pedalare lungo le piste ciclabili delle nostre città è un toccasana per la salute e riduce l'inquinamento atmosferico. Sempre più lavoratori abbandonano l'automobile per riscoprire il piacere del movimento all'aria aperta.",
+        "tr": "Şehirlerimizin bisiklet yolları boyunca pedal çevirmek sağlık için tam bir şifadır ve hava kirliliğini azaltır. Gittikçe daha fazla çalışan açık havada hareket etmenin zevkini yeniden keşfetmek için otomobili terk ediyor."
+      }
+    ],
+    [
+      {
+        "title": "La rivoluzione dello smart working",
+        "text": "La diffusione del lavoro agile ha mutato radicalmente i ritmi quotidiani. Pur offrendo una preziosa autonomia nell'organizzazione delle mansioni, richiede rigore metodico per preservare il confine inviolabile del tempo libero.",
+        "tr": "Esnek çalışmanın yaygınlaşması gündelik ritimleri kökten değiştirdi. Görevlerin düzenlenmesinde değerli bir özerklik sunsa da boş zamanın dokunulmaz sınırını korumak için yöntemli bir titizlik gerektirir."
+      }
+    ],
+    [
+      {
+        "title": "Sapere e memoria nell'era digitale",
+        "text": "Nell'epoca dei motori di ricerca istantanei, immagazzinare nozioni a memoria perde rilevanza rispetto alla facoltà di filtrare criticamente l'attendibilità dei flussi informativi che ci investono quotidianamente.",
+        "tr": "Anlık arama motorları çağında bilgileri hafızada depolamak, her gün üzerimize akan bilgi akışlarının güvenilirliğini eleştirel biçimde süzme yetisine kıyasla önemini yitiriyor."
+      }
+    ],
+    [
+      {
+        "title": "L'essenza della traduzione",
+        "text": "Tradurre un classico della letteratura non si riduce a un'equivalenza lessicale; significa trasporre con suprema fedeltà spirituale l'intimo respiro dell'autore entro le fibre foniche e concettuali di un'altra lingua.",
+        "tr": "Klasik bir edebiyat yapıtını çevirmek sözcüksel bir denkliğe indirgenemez; yazarın mahrem soluğunu yüce bir manevi sadakatle bir başka dilin ses ve kavram lifleri içine aktarmak demektir."
+      }
+    ]
+  ]
+}

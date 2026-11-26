@@ -1,0 +1,688 @@
+{
+  "G": [
+    {
+      "title": "Selamlaşma ve nezaket",
+      "lessons": [
+        [
+          [
+            "Disculpe, ¿podría ayudarme?",
+            "Affedersiniz, bana yardım edebilir misiniz?",
+            "¿Podría ayudarme? en yaygın kibar rica kalıbıdır.",
+            ""
+          ],
+          [
+            "Muchas gracias por todo.",
+            "Her şey için çok teşekkür ederim.",
+            "Muchas gracias por todo günlük hayatta sıkça söylenir.",
+            ""
+          ],
+          [
+            "De nada, un placer.",
+            "Rica ederim, bir zevk.",
+            "De nada 'rica ederim' demektir.",
+            ""
+          ],
+          [
+            "Lo siento, no entiendo.",
+            "Üzgünüm, anlamıyorum.",
+            "Lo siento 'üzgünüm/özür dilerim' anlamına gelir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "¿Podría hablar más despacio, por favor?",
+            "Daha yavaş konuşabilir misiniz lütfen?",
+            "Más despacio 'daha yavaş' demektir.",
+            ""
+          ],
+          [
+            "¿Perdón? ¿Podría repetirlo?",
+            "Efendim? Tekrar edebilir misiniz?",
+            "¿Podría repetirlo? tekrar isteme kalıbıdır.",
+            ""
+          ],
+          [
+            "¿Habla usted inglés?",
+            "İngilizce biliyor musunuz?",
+            "Usted resmî hitap zamiridir.",
+            ""
+          ],
+          [
+            "¿Cómo está usted hoy?",
+            "Bugün nasılsınız?",
+            "¿Cómo está usted? resmî hal hatır sormadır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Havalimanında",
+      "lessons": [
+        [
+          [
+            "Su pasaporte, por favor.",
+            "Pasaportunuz lütfen.",
+            "Su pasaporte 'pasaportunuz' anlamına gelir.",
+            ""
+          ],
+          [
+            "¿Cuál es el motivo de su visita?",
+            "Ziyaretinizin sebebi nedir?",
+            "Motivo de la visita 'ziyaret amacı' resmî sorudur.",
+            ""
+          ],
+          [
+            "Estoy aquí de vacaciones.",
+            "Burada tatildeyim.",
+            "De vacaciones 'tatilde' demektir.",
+            ""
+          ],
+          [
+            "¿Cuánto tiempo va a quedarse?",
+            "Ne kadar kalacaksınız?",
+            "¿Cuánto tiempo...? süre sorma kalıbıdır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "¿Prefiere ventanilla o pasillo?",
+            "Pencere mi koridor mu tercih edersiniz?",
+            "Ventanilla 'pencere kenarı', pasillo 'koridor'dur.",
+            ""
+          ],
+          [
+            "¿Tiene algo que declarar?",
+            "Beyan edecek bir şeyiniz var mı?",
+            "Declarar gümrükte 'beyan etmek' fiilidir.",
+            ""
+          ],
+          [
+            "¿Dónde está la puerta doce?",
+            "On iki numaralı kapı nerede?",
+            "Puerta havalimanında uçuş kapısıdır (gate).",
+            ""
+          ],
+          [
+            "¿Dónde puedo recoger mi equipaje?",
+            "Bagajımı nereden alabilirim?",
+            "Recoger el equipaje 'bagajı teslim almak'tır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Taksi ve toplu taşıma",
+      "lessons": [
+        [
+          [
+            "Al aeropuerto, por favor.",
+            "Havalimanına lütfen.",
+            "Al '...-e' yönelme kaynaşmasıdır (a + el).",
+            ""
+          ],
+          [
+            "¿Cuánto cuesta la carrera?",
+            "Ücret ne kadar tutar?",
+            "La carrera taksi mesafesi ve ücreti için kullanılır.",
+            ""
+          ],
+          [
+            "¿Podría poner el taxímetro?",
+            "Taksimetreyi açabilir misiniz?",
+            "Taxímetro 'taksimetre' cihazıdır.",
+            ""
+          ],
+          [
+            "Quédese con el cambio.",
+            "Üstü kalsın.",
+            "Quedarse con el cambio bahşiş bırakırken söylenir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Un billete para el centro, por favor.",
+            "Şehir merkezine bir bilet lütfen.",
+            "Billete 'bilet' demektir.",
+            ""
+          ],
+          [
+            "¿De qué andén sale el tren?",
+            "Tren hangi perondan kalkıyor?",
+            "¿De qué andén...? peron sorma sorusudur.",
+            ""
+          ],
+          [
+            "¿Este autobús va al centro?",
+            "Bu otobüs merkeze gidiyor mu?",
+            "Ir al centro 'merkeze gitmek' kalıbıdır.",
+            ""
+          ],
+          [
+            "¿Podría avisarme cuando lleguemos?",
+            "Vardığımızda bana haber verebilir misiniz?",
+            "Avisar 'haber vermek / uyarmak' fiilidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Otele giriş",
+      "lessons": [
+        [
+          [
+            "Tengo una reserva hecha.",
+            "Yapılmış bir rezervasyonum var.",
+            "Una reserva hecha 'yapılmış rezervasyon'dur.",
+            ""
+          ],
+          [
+            "¿A qué nombre está?",
+            "Hangi isim adına?",
+            "¿A qué nombre está? otel girişinde sorulur.",
+            ""
+          ],
+          [
+            "Aquí tiene su tarjeta llave.",
+            "İşte oda kartınız.",
+            "Tarjeta llave 'kart anahtar' demektir.",
+            ""
+          ],
+          [
+            "El desayuno se sirve de siete a diez.",
+            "Kahvaltı saat yediden ona kadar servis edilir.",
+            "Se sirve 'servis edilir' edilgen yapıdır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "¿Podría dejar la habitación más tarde?",
+            "Odayı daha geç boşaltabilir miyim?",
+            "Dejar la habitación 'odadan çıkış yapmak'tır.",
+            ""
+          ],
+          [
+            "El aire acondicionado no funciona.",
+            "Klima çalışmıyor.",
+            "Aire acondicionado 'klima'dır.",
+            ""
+          ],
+          [
+            "¿Podrían subir toallas limpias?",
+            "Temiz havlu gönderebilir misiniz?",
+            "Toallas limpias 'temiz havlular'dır.",
+            ""
+          ],
+          [
+            "¿A qué hora es el registro de salida?",
+            "Çıkış saati kaçta?",
+            "Registro de salida 'check-out' terimidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Restoranda sipariş",
+      "lessons": [
+        [
+          [
+            "Una mesa para dos, por favor.",
+            "İki kişilik bir masa lütfen.",
+            "Para dos 'iki kişilik' demektir.",
+            ""
+          ],
+          [
+            "¿Nos permite ver la carta?",
+            "Menüyü görebilir miyiz?",
+            "La carta restorandaki yemek listesidir.",
+            ""
+          ],
+          [
+            "Para mí, el pescado a la plancha.",
+            "Benim için ızgara balık lütfen.",
+            "A la plancha 'ızgarada pişirilmiş' demektir.",
+            ""
+          ],
+          [
+            "La cuenta cuando pueda, por favor.",
+            "Müsait olduğunuzda hesap lütfen.",
+            "La cuenta 'hesap' demektir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "¿Están listos para pedir?",
+            "Sipariş vermek için hazır mısınız?",
+            "Pedir restoranda 'sipariş vermek'tir.",
+            ""
+          ],
+          [
+            "¿Agua mineral con o sin gas?",
+            "Madensuyu gazlı mı gazsız mı olsun?",
+            "Sin gas 'durgun su', con gas 'gazlı/maden suyu'dur.",
+            ""
+          ],
+          [
+            "¿Lleva algún tipo de carne este plato?",
+            "Bu yemekte herhangi bir et var mı?",
+            "Llevar yemek içeriklerinde 'içermek' anlamındadır.",
+            ""
+          ],
+          [
+            "Tengo alergia a los frutos secos.",
+            "Kuruyemişlere alerjim var.",
+            "Frutos secos 'kuruyemişler' demektir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Alışveriş ve pazarlık",
+      "lessons": [
+        [
+          [
+            "¿Cuánto vale esto?",
+            "Bunun fiyatı ne kadar?",
+            "¿Cuánto vale? fiyat sormada sık kullanılır.",
+            ""
+          ],
+          [
+            "¿Lo tiene en una talla más grande?",
+            "Bunun daha büyük bir bedeni var mı?",
+            "Talla más grande 'daha büyük beden'dir.",
+            ""
+          ],
+          [
+            "¿Me lo puedo probar?",
+            "Bunu deneyebilir miyim?",
+            "Probarse 'giysi denemek' dönüşlü fiilidir.",
+            ""
+          ],
+          [
+            "Solo estoy mirando, gracias.",
+            "Yalnızca bakıyorum, teşekkürler.",
+            "Solo estoy mirando kibar dükkan cevabıdır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Es demasiado caro para mi presupuesto.",
+            "Bütçem için çok pahalı.",
+            "Demasiado caro 'aşırı pahalı' demektir.",
+            ""
+          ],
+          [
+            "¿Me haría una rebaja?",
+            "Bana bir indirim yapar mısınız?",
+            "Hacer una rebaja 'indirim yapmak'tır.",
+            ""
+          ],
+          [
+            "¿Es este su precio definitivo?",
+            "Son fiyatınız bu mu?",
+            "Precio definitivo 'son/nihai fiyat' demektir.",
+            ""
+          ],
+          [
+            "De acuerdo, me lo quedo.",
+            "Anlaştık, bunu alıyorum.",
+            "Quedarse algo 'bir şeyi satın almaya karar vermek'tir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Yol tarifi",
+      "lessons": [
+        [
+          [
+            "¿Dónde está la parada de autobús más próxima?",
+            "En yakın otobüs durağı nerede?",
+            "Parada de autobús 'otobüs durağı'dır.",
+            ""
+          ],
+          [
+            "Siga todo recto hacia adelante.",
+            "Dosdoğru ileriye gidin.",
+            "Todo recto 'dosdoğru' demektir.",
+            ""
+          ],
+          [
+            "Gire a la izquierda en la esquina.",
+            "Köşeden sola dönün.",
+            "En la esquina 'köşede' demektir.",
+            ""
+          ],
+          [
+            "Le quedará a mano derecha.",
+            "Sağ kolunuzda kalacaktır.",
+            "A mano derecha 'sağ tarafta' yer ifadesidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "¿Está muy retirado de la estación?",
+            "İstasyondan çok uzakta mı?",
+            "Retirado 'uzak / sapa' anlamına gelebilir.",
+            ""
+          ],
+          [
+            "Está a unos cinco minutos andando.",
+            "Yürüyerek yaklaşık beş dakika mesafededir.",
+            "Andando 'yürüyerek' zarf fiilidir.",
+            ""
+          ],
+          [
+            "¿Podría indicármelo en el mapa?",
+            "Harita üzerinde gösterebilir misiniz?",
+            "En el mapa 'haritada' demektir.",
+            ""
+          ],
+          [
+            "Cruce la calzada en el semáforo.",
+            "Trafik ışıklarında karşıya geçin.",
+            "Cruzar la calzada 'caddeden karşıya geçmek'tir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Para ve ödeme",
+      "lessons": [
+        [
+          [
+            "¿Se puede pagar con tarjeta?",
+            "Kartla ödeme yapılabilir mi?",
+            "¿Se puede pagar...? genel izin/olanak sorusudur.",
+            ""
+          ],
+          [
+            "¿Va a pagar en efectivo o con tarjeta?",
+            "Nakit mi kartla mı ödeyeceksiniz?",
+            "En efectivo o con tarjeta ödeme tercihleridir.",
+            ""
+          ],
+          [
+            "¿Aceptan tarjetas contactless?",
+            "Temassız kart kabul ediyor musunuz?",
+            "Contactless 'temassız ödeme' teknolojisidir.",
+            ""
+          ],
+          [
+            "Aquí tiene el cambio y su recibo.",
+            "İşte para üstünüz ve makbuzunuz.",
+            "Recibo 'fiş / makbuz' demektir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "¿Dónde hay una casa de cambio?",
+            "Nerede bir döviz bürosu var?",
+            "Casa de cambio 'döviz bürosu'dur.",
+            ""
+          ],
+          [
+            "¿El servicio viene incluido?",
+            "Servis ücreti dâhil mi?",
+            "Servicio incluido 'bahşiş/servis dâhil' demektir.",
+            ""
+          ],
+          [
+            "¿Me entrega una factura con IVA?",
+            "KDV'li bir fatura verir misiniz?",
+            "Factura con IVA 'KDV'li fatura'dır.",
+            ""
+          ],
+          [
+            "Creo que hay un error en la suma.",
+            "Sanırım toplamda bir hata var.",
+            "Error en la suma 'hesap toplamında hata'dır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Sağlık ve eczane",
+      "lessons": [
+        [
+          [
+            "Me siento bastante indispuesto.",
+            "Kendimi oldukça rahatsız hissediyorum.",
+            "Indispuesto 'rahatsız/keyifsiz' demektir.",
+            ""
+          ],
+          [
+            "Tengo una jaqueca insoportable.",
+            "Dayanılmaz bir baş ağrım var.",
+            "Jaqueca 'migren/şiddetli baş ağrısı'dır.",
+            ""
+          ],
+          [
+            "¿Hay alguna farmacia de guardia cerca?",
+            "Yakında nöbetçi bir eczane var mı?",
+            "Farmacia de guardia 'nöbetçi eczane' demektir.",
+            ""
+          ],
+          [
+            "¿Tiene algo eficaz contra el resfriado?",
+            "Soğuk algınlığına karşı etkili bir şeyiniz var mı?",
+            "Contra el resfriado 'soğuk algınlığına karşı'dır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Necesito ver a un médico con urgencia.",
+            "Acilen bir doktora görünmem gerekiyor.",
+            "Con urgencia 'acilen' demektir.",
+            ""
+          ],
+          [
+            "¿En qué parte exactamente le duele?",
+            "Tam olarak neresi ağrıyor?",
+            "¿Dónde le duele? doktorun ağrı sorma cümlesidir.",
+            ""
+          ],
+          [
+            "Tome un comprimido cada ocho horas.",
+            "Her sekiz saatte bir tablet alın.",
+            "Cada ocho horas 'sekiz saatte bir'dir.",
+            ""
+          ],
+          [
+            "Tengo fiebre alta y dolor de garganta.",
+            "Yüksek ateşim ve boğaz ağrım var.",
+            "Dolor de garganta 'boğaz ağrısı'dır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Acil durumlar",
+      "lessons": [
+        [
+          [
+            "¡Por favor, socorro!",
+            "Lütfen, yardım edin!",
+            "¡Socorro! 'İmdat / yardım!' acil durum nidasıdır.",
+            ""
+          ],
+          [
+            "¡Llamen a una ambulancia de inmediato!",
+            "Derhâl bir ambulans çağırın!",
+            "Llamen resmî çoğul emir kipidir.",
+            ""
+          ],
+          [
+            "He extraviado mi documentación.",
+            "Evraklarımı / kimliğimi kaybettim.",
+            "Extraviar 'kaybetmek / yitirmek'tir.",
+            ""
+          ],
+          [
+            "¿Dónde se halla la comisaría de policía?",
+            "Polis karakolu nerede bulunuyor?",
+            "Comisaría de policía 'polis merkezi'dir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Me han sustraído la cartera.",
+            "Cüzdanımı çaldılar.",
+            "Sustraer 'çalmak/aşırılmak' resmî tutanak ifadesidir.",
+            ""
+          ],
+          [
+            "¿Podría avisar a las autoridades?",
+            "Yetkililere haber verebilir misiniz?",
+            "Las autoridades 'güvenlik/resmi yetkililer'dir.",
+            ""
+          ],
+          [
+            "Ha habido una colisión en el cruce.",
+            "Kavşakta bir çarpışma/kaza oldu.",
+            "Ha habido 'meydana geldi' ifadesidir.",
+            ""
+          ],
+          [
+            "Estoy desorientado, ¿me echa una mano?",
+            "Yolumu kaybettim, bana bir el uzatır mısınız?",
+            "Echar una mano 'yardım etmek' deyimidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Telefon, internet ve SIM kart",
+      "lessons": [
+        [
+          [
+            "¿Tienen conexión wifi abierta aquí?",
+            "Burada açık kablosuz bağlantı var mı?",
+            "Conexión wifi 'kablosuz internet'tir.",
+            ""
+          ],
+          [
+            "¿Me facilita la clave de acceso a la red?",
+            "Ağın erişim şifresini verebilir misiniz?",
+            "Clave de acceso 'erişim parolası'dır.",
+            ""
+          ],
+          [
+            "Quisiera adquirir una tarjeta SIM prepago.",
+            "Ön ödemeli bir SIM kart satın almak istiyorum.",
+            "SIM prepago 'ön ödemeli SIM'dir.",
+            ""
+          ],
+          [
+            "¿Venden tarjetas con datos móviles?",
+            "Mobil verili kartlar satıyor musunuz?",
+            "Datos móviles 'mobil internet/veri'dir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "¿Cuántos gigas incluye el plan?",
+            "Paket kaç gigabayt içeriyor?",
+            "Gigas 'gigabayt' ifadesidir.",
+            ""
+          ],
+          [
+            "¿Tendría la amabilidad de activármela?",
+            "Benim için etkinleştirme nezaketini gösterir misiniz?",
+            "Tener la amabilidad 'nezaketinde bulunmak'tır.",
+            ""
+          ],
+          [
+            "Mi terminal no capta señal de cobertura.",
+            "Cihazım kapsama alanı sinyali almıyor.",
+            "Cobertura 'şebeke çekimi' terimidir.",
+            ""
+          ],
+          [
+            "¿Dispone de una toma para cargar el móvil?",
+            "Telefon şarj etmek için bir priziniz var mı?",
+            "Toma de corriente 'elektrik prizi'dir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Gezilecek yerler",
+      "lessons": [
+        [
+          [
+            "¿A qué hora abre sus puertas el museo?",
+            "Müze kapılarını saat kaçta açıyor?",
+            "Abrir las puertas 'hizmete girmek/açılmak'tır.",
+            ""
+          ],
+          [
+            "¿Cuánto cuesta el billete de entrada?",
+            "Giriş bileti ücreti ne kadardır?",
+            "Billete de entrada 'giriş bileti'dir.",
+            ""
+          ],
+          [
+            "¿Aplican descuento para estudiantes?",
+            "Öğrencilere indirim uyguluyor musunuz?",
+            "Descuento para estudiantes 'öğrenci indirimi'dir.",
+            ""
+          ],
+          [
+            "¿Dónde se pueden adquirir los pases?",
+            "Giriş kartları nereden temin edilebilir?",
+            "Adquirir pases 'biletleri/kartları almak'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "¿Sería tan amable de tomarnos una instantánea?",
+            "Bir fotoğrafımızı çekme nezaketinde bulunur musunuz?",
+            "Tomar una instantánea 'fotoğraf çekmek'tir.",
+            ""
+          ],
+          [
+            "¿Disponen de recorridos guiados en español?",
+            "İspanyolca rehberli turlarınız var mı?",
+            "Recorridos guiados 'rehberli turlar'dır.",
+            ""
+          ],
+          [
+            "¿Qué itinerario nos aconseja seguir?",
+            "Hangi güzergâhı izlememizi önerirsiniz?",
+            "Aconsejar un itinerario 'rota önermek'tir.",
+            ""
+          ],
+          [
+            "¿Qué monumentos emblemáticos merece la pena visitar?",
+            "Buralarda görülmeye değer hangi simgesel anıtlar var?",
+            "Merecer la pena 'değer olmak' deyimidir.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ]
+}

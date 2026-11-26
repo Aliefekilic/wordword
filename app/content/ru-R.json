@@ -1,0 +1,700 @@
+{
+ "R": [
+  [
+   {
+    "title": "Tanışma",
+    "text": "Привет! Меня зовут Али. Мне двадцать лет. Я живу в Стамбуле. Это моя сестра Айше. Она студентка. Она любит читать книги. Мы живём в маленькой квартире. У нас есть кот.",
+    "tr": "Merhaba! Benim adım Ali. Yirmi yaşındayım. İstanbul'da yaşıyorum. Bu benim kız kardeşim Ayşe. O bir öğrenci. Kitap okumayı seviyor. Küçük bir dairede yaşıyoruz. Bir kedimiz var.",
+    "qs": [
+     {
+      "q": "Ali nerede yaşıyor?",
+      "o": [
+       "İstanbul'da",
+       "Moskova'da",
+       "Ankara'da",
+       "Kazan'da"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Ayşe, Ali'nin nesi?",
+      "o": [
+       "Annesi",
+       "Arkadaşı",
+       "Kız kardeşi",
+       "Eşi"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Ali'nin evinde ne var?",
+      "o": [
+       "Bir köpek",
+       "Bir kedi",
+       "Bir kuş",
+       "Bir balık"
+      ],
+      "a": 1
+     }
+    ],
+    "rom": "Privet! Menya zovut Ali. Mne dvadtsat let. Ya zhivu v Stambule. Eto moya sestra Ayshe. Ona studentka. Ona lyubit chitat knigi. My zhivyom v malenkoy kvartire. U nas yest kot."
+   },
+   {
+    "title": "Kafede",
+    "text": "Анна в кафе. Она хочет чай и пирог. Официант спрашивает: «Что вы хотите?» Анна отвечает: «Чай и пирог, пожалуйста». Чай стоит сто рублей. Пирог стоит двести рублей. Анна платит триста рублей. Она говорит: «Спасибо!»",
+    "tr": "Anna kafede. Çay ve turta istiyor. Garson soruyor: “Ne istersiniz?” Anna cevap veriyor: “Çay ve turta, lütfen.” Çay yüz ruble. Turta iki yüz ruble. Anna üç yüz ruble ödüyor. “Teşekkürler!” diyor.",
+    "qs": [
+     {
+      "q": "Anna ne istiyor?",
+      "o": [
+       "Kahve ve turta",
+       "Çay ve ekmek",
+       "Süt ve turta",
+       "Çay ve turta"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Anna toplam ne kadar ödüyor?",
+      "o": [
+       "100 ruble",
+       "200 ruble",
+       "500 ruble",
+       "300 ruble"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Çayın fiyatı ne kadar?",
+      "o": [
+       "200 ruble",
+       "100 ruble",
+       "300 ruble",
+       "50 ruble"
+      ],
+      "a": 1
+     }
+    ],
+    "rom": "Anna v kafe. Ona khochet chay i pirog. Ofitsiant sprashivayet: \"Chto vy khotite?\" Anna otvechayet: \"Chay i pirog, pozhaluysta\". Chay stoit sto rubley. Pirog stoit dvesti rubley. Anna platit trista rubley. Ona govorit: \"Spasibo!\""
+   },
+   {
+    "title": "Ivan'ın günü",
+    "text": "Иван встаёт в семь часов. Он пьёт кофе и идёт на работу. Он работает в школе. Он учитель. Вечером он дома. Он читает газету и смотрит телевизор. В субботу он идёт в парк с друзьями.",
+    "tr": "Ivan saat yedide kalkıyor. Kahve içiyor ve işe gidiyor. Okulda çalışıyor. O bir öğretmen. Akşamları evde. Gazete okuyor ve televizyon izliyor. Cumartesi günü arkadaşlarıyla parka gidiyor.",
+    "qs": [
+     {
+      "q": "Ivan saat kaçta kalkıyor?",
+      "o": [
+       "Yedide",
+       "Altıda",
+       "Sekizde",
+       "Dokuzda"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Ivan'ın mesleği nedir?",
+      "o": [
+       "Doktor",
+       "Garson",
+       "Öğretmen",
+       "Şoför"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Cumartesi günü Ivan nereye gidiyor?",
+      "o": [
+       "Okula",
+       "Kafeye",
+       "Parka",
+       "Müzeye"
+      ],
+      "a": 2
+     }
+    ],
+    "rom": "Ivan vstayot v sem chasov. On pyot kofe i idyot na rabotu. On rabotayet v shkole. On uchitel. Vecherom on doma. On chitayet gazetu i smotrit televizor. V subbotu on idyot v park s druzyami."
+   }
+  ],
+  [
+   {
+    "title": "Anna'dan mesaj",
+    "text": "Привет, Айше! Как дела? Я сейчас в Москве. Здесь очень холодно, но город красивый. Вчера мы гуляли по Красной площади и ели блины в маленьком кафе. Завтра я поеду в Санкт-Петербург на поезде. Там я хочу посмотреть музей Эрмитаж. Ты не хочешь приехать в гости летом? Напиши мне! Твоя Анна.",
+    "tr": "Merhaba Ayşe! Nasılsın? Şu an Moskova'dayım. Burada çok soğuk ama şehir güzel. Dün Kızıl Meydan'da gezdik ve küçük bir kafede krep yedik. Yarın trenle Sankt-Peterburg'a gideceğim. Orada Ermitaj Müzesi'ni görmek istiyorum. Yazın misafirliğe gelmek ister misin? Bana yaz! Senin Anna'n.",
+    "qs": [
+     {
+      "q": "Anna şu an nerede?",
+      "o": [
+       "Moskova'da",
+       "Sankt-Peterburg'da",
+       "Kazan'da",
+       "İstanbul'da"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Anna dün ne yedi?",
+      "o": [
+       "Çorba",
+       "Pasta",
+       "Pilav",
+       "Krep"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Anna yarın ne yapacak?",
+      "o": [
+       "Müzeye uçakla gidecek",
+       "Trenle Sankt-Peterburg'a gidecek",
+       "Evine dönecek",
+       "Kızıl Meydan'da gezecek"
+      ],
+      "a": 1
+     }
+    ],
+    "rom": "Privet, Ayshe! Kak dela? Ya seychas v Moskve. Zdes ochen kholodno, no gorod krasivyy. Vchera my gulyali po Krasnoy ploshchadi i yeli bliny v malenkom kafe. Zavtra ya poyedu v Sankt-Peterburg na poyezde. Tam ya khochu posmotret muzey Ermitazh. Ty ne khochesh priyekhat v gosti letom? Napishi mne! Tvoya Anna."
+   },
+   {
+    "title": "Duyuru",
+    "text": "Объявление. Уважаемые жильцы! В субботу, 12 мая, с девяти утра до шести вечера в нашем доме не будет горячей воды. Рабочие будут менять трубы. Если у вас есть вопросы, звоните в управляющую компанию по телефону, который написан внизу. Просим вас заранее набрать воду и не оставлять машины около подъезда. Спасибо за понимание.",
+    "tr": "Duyuru. Sayın sakinler! 12 Mayıs Cumartesi günü sabah dokuzdan akşam altıya kadar binamızda sıcak su olmayacak. İşçiler boruları değiştirecek. Sorularınız varsa, aşağıda yazılı telefondan yönetim şirketini arayın. Önceden su biriktirmenizi ve arabaları bina girişinin yakınında bırakmamanızı rica ederiz. Anlayışınız için teşekkür ederiz.",
+    "qs": [
+     {
+      "q": "Sıcak su ne zaman kesilecek?",
+      "o": [
+       "Pazar günü bütün gün",
+       "Cumartesi günü sabahtan akşama kadar",
+       "Cuma akşamı",
+       "Cumartesi gece boyunca"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Su neden kesilecek?",
+      "o": [
+       "Bina boyanacak",
+       "Kazan bozulmuş",
+       "Para ödenmemiş",
+       "İşçiler boruları değiştirecek"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Sakinlerden ne isteniyor?",
+      "o": [
+       "Evden çıkmamaları",
+       "Yönetime para ödemeleri",
+       "Önceden su biriktirmeleri",
+       "Pencereleri kapatmaları"
+      ],
+      "a": 2
+     }
+    ],
+    "rom": "Obyavleniye. Uvazhayemyye zhiltsy! V subbotu, 12 maya, s devyati utra do shesti vechera v nashem dome ne budet goryachey vody. Rabochiye budut menyat truby. Yesli u vas yest voprosy, zvonite v upravlyayushchuyu kompaniyu po telefonu, kotoryy napisan vnizu. Prosim vas zaraneye nabrat vodu i ne ostavlyat mashiny okolo podyezda. Spasibo za ponimaniye."
+   },
+   {
+    "title": "Kazan'da bir hafta",
+    "text": "В прошлом году Али ездил в Россию на неделю. Он жил в русской семье в Казани. Хозяйка, Ольга, очень вкусно готовила. Каждое утро она давала ему кашу и чай. Али хорошо понимал её, потому что учил русский язык два года. Вечером они вместе смотрели фильмы. Он хочет поехать в Казань ещё раз.",
+    "tr": "Geçen yıl Ali bir haftalığına Rusya'ya gitti. Kazan'da bir Rus ailesinin yanında kaldı. Ev sahibesi Olga çok lezzetli yemek yapıyordu. Her sabah ona yulaf lapası ve çay veriyordu. Ali onu iyi anlıyordu, çünkü iki yıl Rusça öğrenmişti. Akşamları birlikte film izliyorlardı. Kazan'a bir kez daha gitmek istiyor.",
+    "qs": [
+     {
+      "q": "Ali Rusya'da ne kadar kaldı?",
+      "o": [
+       "Bir hafta",
+       "Bir ay",
+       "İki yıl",
+       "Üç gün"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Yemekleri kim yapıyordu?",
+      "o": [
+       "Olga",
+       "Ali",
+       "Anna",
+       "Ayşe"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Ali ev sahibesini neden iyi anlıyordu?",
+      "o": [
+       "Annesi Rus'tu",
+       "Rusya'da doğmuştu",
+       "İki yıldır Rusça öğreniyordu",
+       "Tercüman vardı"
+      ],
+      "a": 2
+     }
+    ],
+    "rom": "V proshlom godu Ali yezdil v Rossiyu na nedelyu. On zhil v russkoy semye v Kazani. Khozyayka, Olga, ochen vkusno gotovila. Kazhdoye utro ona davala yemu kashu i chay. Ali khorosho ponimal yeyo, potomu chto uchil russkiy yazyk dva goda. Vecherom oni vmeste smotreli filmy. On khochet poyekhat v Kazan yeshchyo raz."
+   }
+  ],
+  [
+   {
+    "title": "Evden çalışmak",
+    "text": "Многие люди сегодня работают из дома, и я думаю, что это удобно. Во-первых, не нужно каждое утро тратить час на дорогу. Во-вторых, можно самому планировать день и чаще обедать с семьёй. Но у такой работы есть и минусы. Мне, например, иногда не хватает общения с коллегами. Дома трудно отдыхать, потому что компьютер всегда рядом. Поэтому я решил работать из дома только три дня в неделю, а два дня ходить в офис. Мне кажется, это лучший вариант.",
+    "tr": "Bugün birçok insan evden çalışıyor ve bence bu rahat bir şey. Birincisi, her sabah yola bir saat harcamak gerekmiyor. İkincisi, günü kendin planlayabiliyorsun ve ailenle daha sık öğle yemeği yiyebiliyorsun. Ama böyle bir işin eksileri de var. Örneğin ben bazen iş arkadaşlarımla sohbeti özlüyorum. Evde dinlenmek zor, çünkü bilgisayar hep yanında. Bu yüzden haftada sadece üç gün evden çalışmaya, iki gün de ofise gitmeye karar verdim. Bence en iyi seçenek bu.",
+    "qs": [
+     {
+      "q": "Yazar haftada kaç gün evden çalışıyor?",
+      "o": [
+       "İki gün",
+       "Üç gün",
+       "Beş gün",
+       "Dört gün"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Yazarın belirttiği bir olumsuz yön hangisi?",
+      "o": [
+       "Maaş düşüyor",
+       "İnternet yavaş",
+       "Evde gürültü var",
+       "İş arkadaşlarıyla sohbet azalıyor"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Evden çalışmanın avantajı olarak ne söyleniyor?",
+      "o": [
+       "Daha çok para kazanılıyor",
+       "Daha az çalışılıyor",
+       "Yemek bedava",
+       "Yolda zaman kaybedilmiyor"
+      ],
+      "a": 3
+     }
+    ],
+    "rom": "Mnogiye lyudi segodnya rabotayut iz doma, i ya dumayu, chto eto udobno. Vo-pervykh, ne nuzhno kazhdoye utro tratit chas na dorogu. Vo-vtorykh, mozhno samomu planirovat den i chashche obedat s semyoy. No u takoy raboty yest i minusy. Mne, naprimer, inogda ne khvatayet obshcheniya s kollegami. Doma trudno otdykhat, potomu chto kompyuter vsegda ryadom. Poetomu ya reshil rabotat iz doma tolko tri dnya v nedelyu, a dva dnya khodit v ofis. Mne kazhetsya, eto luchshiy variant."
+   },
+   {
+    "title": "Kaçırılan tren",
+    "text": "Вчера мы с Айше опоздали на поезд. Мы приехали на вокзал за десять минут до отправления, но не могли найти нужную платформу. Когда мы наконец нашли её, поезд уже уехал. Нам было очень досадно. В кассе нам сказали, что следующий поезд будет только через три часа. Мы купили новые билеты, взяли горячий чай и сели ждать в зале. Айше сказала, что в следующий раз мы приедем заранее и будем внимательнее смотреть на табло.",
+    "tr": "Dün Ayşe'yle trene yetişemedik. Gara kalkıştan on dakika önce varmamıza rağmen doğru peronu bulamadık. Sonunda bulduğumuzda tren çoktan gitmişti. Çok canımız sıkıldı. Gişede bize bir sonraki trenin ancak üç saat sonra olacağını söylediler. Yeni biletler aldık, sıcak çay alıp salonda beklemeye oturduk. Ayşe, bir dahaki sefere erkenden geleceğimizi ve tabelaya daha dikkatli bakacağımızı söyledi.",
+    "qs": [
+     {
+      "q": "Tren neden kaçırıldı?",
+      "o": [
+       "Bilet alınmadı",
+       "Doğru peron bulunamadı",
+       "Garda geç kalındı",
+       "Tren erken kalktı"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Bir sonraki tren ne zaman?",
+      "o": [
+       "Üç saat sonra",
+       "Bir saat sonra",
+       "Ertesi gün",
+       "On dakika sonra"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Ayşe bir dahaki sefere ne yapacaklarını söylüyor?",
+      "o": [
+       "Arabayla gidecekler",
+       "Bilet almayacaklar",
+       "Erken gelip tabelaya dikkat edecekler",
+       "Başka bir şehre gidecekler"
+      ],
+      "a": 2
+     }
+    ],
+    "rom": "Vchera my s Ayshe opozdali na poyezd. My priyekhali na vokzal za desyat minut do otpravleniya, no ne mogli nayti nuzhnuyu platformu. Kogda my nakonets nashli yeyo, poyezd uzhe uyekhal. Nam bylo ochen dosadno. V kasse nam skazali, chto sleduyushchiy poyezd budet tolko cherez tri chasa. My kupili novyye bilety, vzyali goryachiy chay i seli zhdat v zale. Ayshe skazala, chto v sleduyushchiy raz my priyedem zaraneye i budem vnimatelneye smotret na tablo."
+   },
+   {
+    "title": "Yeni kütüphane",
+    "text": "В нашем городе открылась новая библиотека. Она находится в центре, рядом с парком. Здание старое, но внутри всё современное: есть удобные кресла, бесплатный интернет и даже комната для детей. Библиотека работает каждый день с десяти утра до девяти вечера. Чтобы получить читательский билет, нужно только показать паспорт. Директор библиотеки говорит, что в будущем здесь будут проходить встречи с писателями и уроки иностранных языков. Жители города уже записались на первые занятия.",
+    "tr": "Şehrimizde yeni bir kütüphane açıldı. Merkezde, parkın yanında bulunuyor. Bina eski ama içi tamamen modern: rahat koltuklar, ücretsiz internet ve hatta bir çocuk odası var. Kütüphane her gün sabah ondan akşam dokuza kadar açık. Okur kartı almak için yalnızca pasaportunuzu göstermeniz yeterli. Kütüphane müdürü, gelecekte burada yazarlarla buluşmalar ve yabancı dil dersleri yapılacağını söylüyor. Şehir sakinleri ilk derslere şimdiden kaydoldu.",
+    "qs": [
+     {
+      "q": "Kütüphane nerede?",
+      "o": [
+       "Okulun yanında",
+       "Şehir dışında",
+       "Merkezde, parkın yanında",
+       "Gara yakın"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Okur kartı için ne gerekli?",
+      "o": [
+       "Pasaport göstermek",
+       "Ücret ödemek",
+       "Başvuru dilekçesi",
+       "Referans mektubu"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Gelecekte kütüphanede neler olacak?",
+      "o": [
+       "Konserler ve filmler",
+       "Spor kursları",
+       "Kitap satışı",
+       "Yazarlarla buluşmalar ve dil dersleri"
+      ],
+      "a": 3
+     }
+    ],
+    "rom": "V nashem gorode otkrylas novaya biblioteka. Ona nakhoditsya v tsentre, ryadom s parkom. Zdaniye staroye, no vnutri vsyo sovremennoye: yest udobnyye kresla, besplatnyy internet i dazhe komnata dlya detey. Biblioteka rabotayet kazhdyy den s desyati utra do devyati vechera. Chtoby poluchit chitatelskiy bilet, nuzhno tolko pokazat pasport. Direktor biblioteki govorit, chto v budushchem zdes budut prokhodit vstrechi s pisatelyami i uroki inostrannykh yazykov. Zhiteli goroda uzhe zapisalis na pervyye zanyatiya."
+   }
+  ],
+  [
+   {
+    "title": "Sosyal medya ve gençler",
+    "text": "Недавно я прочитала статью о том, как социальные сети влияют на молодёжь, и она заставила меня задуматься. Автор утверждает, что подростки проводят в телефонах в среднем пять часов в день, причём большую часть времени они просто листают ленту, а не общаются с друзьями. Многие признаются, что после этого чувствуют усталость и тревогу. Конечно, нельзя сказать, что интернет приносит только вред: благодаря ему люди учатся, находят работу и поддерживают связь с родными, живущими в других странах. Однако, по мнению психологов, важно не запрещать, а учить детей пользоваться технологиями разумно. Я согласна с этим. Если родители сами не расстаются с телефоном за ужином, им трудно требовать другого от своих детей.",
+    "tr": "Geçenlerde sosyal medyanın gençleri nasıl etkilediği üzerine bir makale okudum ve bu beni düşündürdü. Yazar, gençlerin telefonda günde ortalama beş saat geçirdiğini, üstelik zamanlarının çoğunda arkadaşlarıyla konuşmak yerine sadece akışı kaydırdıklarını iddia ediyor. Çoğu bundan sonra yorgunluk ve kaygı hissettiğini itiraf ediyor. Elbette internetin yalnızca zarar getirdiği söylenemez: sayesinde insanlar öğreniyor, iş buluyor ve başka ülkelerde yaşayan yakınlarıyla bağlantıda kalıyor. Ancak psikologlara göre önemli olan yasaklamak değil, çocuklara teknolojiyi akılcı kullanmayı öğretmek. Ben buna katılıyorum. Ebeveynler akşam yemeğinde bile telefonu bırakmıyorsa, çocuklarından başka bir şey beklemeleri zor.",
+    "qs": [
+     {
+      "q": "Makaleye göre gençler günde ortalama kaç saat telefonda geçiriyor?",
+      "o": [
+       "İki saat",
+       "Beş saat",
+       "Üç saat",
+       "Sekiz saat"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Psikologlar ne öneriyor?",
+      "o": [
+       "Telefonu tamamen yasaklamayı",
+       "Çocuklara teknolojiyi akılcı kullanmayı öğretmeyi",
+       "İnterneti kısıtlamayı",
+       "Sosyal medyayı kapatmayı"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Yazar ebeveynler hakkında ne düşünüyor?",
+      "o": [
+       "Çocuklarını yeterince denetlemiyorlar",
+       "Telefon almamalılar",
+       "Teknolojiyi hiç bilmiyorlar",
+       "Kendileri telefonu bırakmazsa çocuklarından beklemeleri zor"
+      ],
+      "a": 3
+     }
+    ],
+    "rom": "Nedavno ya prochitala statyu o tom, kak sotsialnyye seti vliyayut na molodyozh, i ona zastavila menya zadumatsya. Avtor utverzhdayet, chto podrostki provodyat v telefonakh v srednem pyat chasov v den, prichyom bolshuyu chast vremeni oni prosto listayut lentu, a ne obshchayutsya s druzyami. Mnogiye priznayutsya, chto posle etogo chuvstvuyut ustalost i trevogu. Konechno, nelzya skazat, chto internet prinosit tolko vred: blagodarya yemu lyudi uchatsya, nakhodyat rabotu i podderzhivayut svyaz s rodnymi, zhivushchimi v drugikh stranakh. Odnako, po mneniyu psikhologov, vazhno ne zapreshchat, a uchit detey polzovatsya tekhnologiyami razumno. Ya soglasna s etim. Yesli roditeli sami ne rasstayutsya s telefonom za uzhinom, im trudno trebovat drugogo ot svoikh detey."
+   },
+   {
+    "title": "Yeni komşu",
+    "text": "Когда Иван переехал в новый город, он почти никого там не знал. Первые недели он возвращался с работы и сидел один в пустой квартире. Однажды сосед по лестнице, пожилой мужчина по имени Пётр Сергеевич, пригласил его на чай. Иван сначала хотел отказаться, потому что очень устал, но потом всё-таки согласился. Оказалось, что Пётр Сергеевич двадцать лет преподавал историю и знает невероятное количество интересных историй о городе. Они проговорили до полуночи, хотя Иван обычно ложился спать рано. С тех пор Иван стал заходить к соседу каждую пятницу. Теперь он говорит, что именно этот разговор помог ему почувствовать себя дома, а не просто жильцом в чужом городе.",
+    "tr": "Ivan yeni bir şehre taşındığında orada neredeyse kimseyi tanımıyordu. İlk haftalar işten dönüp boş dairede tek başına oturuyordu. Bir gün merdiven komşusu, Pyotr Sergeyeviç adında yaşlı bir adam onu çaya davet etti. Ivan önce çok yorgun olduğu için reddetmek istedi, ama sonunda kabul etti. Pyotr Sergeyeviç'in yirmi yıl tarih öğretmenliği yaptığı ve şehir hakkında inanılmaz sayıda ilginç hikâye bildiği ortaya çıktı. Ivan genelde erken yatmasına rağmen gece yarısına kadar konuştular. O zamandan beri Ivan her cuma komşusuna uğramaya başladı. Şimdi, kendisini yabancı bir şehirde sadece bir kiracı değil, evinde hissettiren şeyin tam da bu sohbet olduğunu söylüyor.",
+    "qs": [
+     {
+      "q": "Pyotr Sergeyeviç eskiden ne işle uğraşmış?",
+      "o": [
+       "Doktorluk yapmış",
+       "Kütüphanecilik yapmış",
+       "Yirmi yıl tarih öğretmenliği yapmış",
+       "Şoförlük yapmış"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Sohbet ne zamana kadar sürdü?",
+      "o": [
+       "Gece yarısına kadar",
+       "Akşam yemeğine kadar",
+       "Sabaha kadar",
+       "Bir saat kadar"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Ivan şimdi bu sohbet hakkında ne düşünüyor?",
+      "o": [
+       "Kendini evinde hissetmesine yardımcı oldu",
+       "Vakit kaybıydı",
+       "Şehirden taşınmasına yol açtı",
+       "Yeni bir iş buldurdu"
+      ],
+      "a": 0
+     }
+    ],
+    "rom": "Kogda Ivan pereyekhal v novyy gorod, on pochti nikogo tam ne znal. Pervyye nedeli on vozvrashchalsya s raboty i sidel odin v pustoy kvartire. Odnazhdy sosed po lestnitse, pozhiloy muzhchina po imeni Pyotr Sergeyevich, priglasil yego na chay. Ivan snachala khotel otkazatsya, potomu chto ochen ustal, no potom vsyo-taki soglasilsya. Okazalos, chto Pyotr Sergeyevich dvadtsat let prepodaval istoriyu i znayet neveroyatnoye kolichestvo interesnykh istoriy o gorode. Oni progovorili do polunochi, khotya Ivan obychno lozhilsya spat rano. S tekh por Ivan stal zakhodit k sosedu kazhduyu pyatnitsu. Teper on govorit, chto imenno etot razgovor pomog yemu pochuvstvovat sebya doma, a ne prosto zhiltsom v chuzhom gorode."
+   },
+   {
+    "title": "Bisiklet yolları",
+    "text": "Городской совет объявил о новом проекте: в следующем году в центре города появится сеть велодорожек. Сейчас велосипедисты вынуждены ездить по проезжей части или по тротуарам, что опасно как для них, так и для пешеходов. По плану, строительство начнётся весной и займёт около восьми месяцев. Стоимость проекта оценивается в пятьдесят миллионов рублей, часть которых выделит областной бюджет. Некоторые автомобилисты уже выразили недовольство, потому что в центре станет меньше парковочных мест. Представители совета, однако, уверяют, что общественный транспорт и новые дорожки помогут сократить пробки. Кроме того, они напоминают, что подобные проекты уже успешно реализованы в других российских городах. Окончательное решение будет принято после публичных слушаний, которые состоятся в конце месяца.",
+    "tr": "Belediye meclisi yeni bir proje açıkladı: gelecek yıl şehir merkezinde bir bisiklet yolu ağı kurulacak. Şu anda bisikletliler araç yolunda ya da kaldırımlarda gitmek zorunda kalıyor; bu hem kendileri hem de yayalar için tehlikeli. Plana göre inşaat baharda başlayacak ve yaklaşık sekiz ay sürecek. Projenin maliyetinin elli milyon ruble olduğu tahmin ediliyor ve bir kısmını bölge bütçesi karşılayacak. Bazı sürücüler merkezde otopark yerleri azalacağı için şimdiden memnuniyetsizliklerini dile getirdi. Ancak meclis temsilcileri, toplu taşımanın ve yeni yolların trafik sıkışıklığını azaltmaya yardım edeceğini söylüyor. Ayrıca bu tür projelerin Rusya'nın diğer şehirlerinde zaten başarıyla uygulandığını hatırlatıyorlar. Nihai karar, ay sonunda yapılacak halk dinleme toplantılarından sonra verilecek.",
+    "qs": [
+     {
+      "q": "İnşaatın ne kadar süreceği söyleniyor?",
+      "o": [
+       "Yaklaşık iki yıl",
+       "Yaklaşık üç ay",
+       "Yaklaşık sekiz ay",
+       "Yaklaşık bir hafta"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Sürücüler neden memnun değil?",
+      "o": [
+       "Yollar kapatılacak",
+       "Merkezde otopark yerleri azalacak",
+       "Benzin pahalanacak",
+       "Ücretli geçiş olacak"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Nihai karar ne zaman verilecek?",
+      "o": [
+       "İnşaat bittikten sonra",
+       "Seçimlerden önce",
+       "Baharda hemen",
+       "Halk dinleme toplantılarından sonra"
+      ],
+      "a": 3
+     }
+    ],
+    "rom": "Gorodskoy sovet obyavil o novom proyekte: v sleduyushchem godu v tsentre goroda poyavitsya set velodorozhek. Seychas velosipedisty vynuzhdeny yezdit po proyezzhey chasti ili po trotuaram, chto opasno kak dlya nikh, tak i dlya peshekhodov. Po planu, stroitelstvo nachnyotsya vesnoy i zaymyot okolo vosmi mesyatsev. Stoimost proyekta otsenivayetsya v pyatdesyat millionov rubley, chast kotorykh vydelit oblastnoy byudzhet. Nekotoryye avtomobilisty uzhe vyrazili nedovolstvo, potomu chto v tsentre stanet menshe parkovochnykh mest. Predstaviteli soveta, odnako, uveryayut, chto obshchestvennyy transport i novyye dorozhki pomogut sokratit probki. Krome togo, oni napominayut, chto podobnyye proyekty uzhe uspeshno realizovany v drugikh rossiyskikh gorodakh. Okonchatelnoye resheniye budet prinyato posle publichnykh slushaniy, kotoryye sostoyatsya v kontse mesyatsa."
+   }
+  ],
+  [
+   {
+    "title": "Yetişkinlikte dil öğrenmek",
+    "text": "Принято считать, что выучить иностранный язык во взрослом возрасте почти невозможно. Между тем исследования последних лет показывают, что дело не столько в возрасте, сколько в способе обучения. Дети усваивают язык, потому что ежедневно погружены в него и не боятся ошибок, тогда как взрослые, как правило, стремятся к безупречности и потому молчат. При этом именно разговорная практика, пусть даже несовершенная, позволяет мозгу закрепить новые конструкции. Не стоит недооценивать и роль мотивации: тот, кому язык действительно нужен для работы, переезда или любимых книг, занимается регулярнее и добивается результатов быстрее. Немалую пользу приносят также чтение и аудирование: чем чаще человек встречает слова в живом контексте, тем прочнее они запоминаются. Разумеется, взрослому труднее избавиться от акцента, однако полноценному общению это не мешает. Таким образом, главным препятствием оказывается не возраст, а привычка откладывать начало и бояться показаться смешным. Тот, кто преодолеет этот страх, вскоре с удивлением обнаружит, что язык, казавшийся неприступным, постепенно становится частью его собственной жизни.",
+    "tr": "Yetişkinlikte yabancı dil öğrenmenin neredeyse imkânsız olduğu düşünülür. Oysa son yıllardaki araştırmalar, meselenin yaştan çok öğrenme yönteminde olduğunu gösteriyor. Çocuklar dili her gün içine gömüldükleri ve hatadan korkmadıkları için edinirler; yetişkinler ise genellikle kusursuzluğa ulaşmak ister ve bu yüzden susar. Oysa beynin yeni yapıları pekiştirmesini sağlayan tam da konuşma pratiğidir, kusurlu olsa bile. Motivasyonun rolünü de küçümsememek gerekir: dile iş, taşınma ya da sevdiği kitaplar için gerçekten ihtiyaç duyan kişi daha düzenli çalışır ve daha hızlı sonuç alır. Okuma ve dinleme de hatırı sayılır fayda sağlar: insan kelimelerle canlı bağlamda ne kadar sık karşılaşırsa, onlar o kadar kalıcı olarak hatırlanır. Elbette yetişkinin aksandan kurtulması daha zordur, ancak bu, tam anlamıyla iletişim kurmaya engel değildir. Dolayısıyla asıl engel yaş değil, başlamayı ertelemek ve gülünç görünmekten korkmaktır. Bu korkuyu aşan kişi, ulaşılmaz görünen dilin yavaş yavaş kendi hayatının bir parçası olduğunu şaşkınlıkla fark edecektir.",
+    "qs": [
+     {
+      "q": "Metnin ana fikri nedir?",
+      "o": [
+       "Yetişkinler dil öğrenemez",
+       "Çocuklar her zaman daha başarılıdır",
+       "Dil öğrenmek için yurt dışına taşınmak şarttır",
+       "Asıl engel yaş değil, öğrenme yöntemi ve korkudur"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Yetişkinler neden sık sık konuşmaktan kaçınır?",
+      "o": [
+       "Kelime bilmedikleri için",
+       "Kusursuz olmak istedikleri için",
+       "Zamanları olmadığı için",
+       "Dil sevmedikleri için"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Metne göre yetişkinler için hangi zorluk gerçekten kalıyor?",
+      "o": [
+       "Aksandan kurtulmak",
+       "Dilbilgisini anlamak",
+       "Kelime ezberlemek",
+       "Motivasyon bulmak"
+      ],
+      "a": 0
+     }
+    ],
+    "rom": "Prinyato schitat, chto vyuchit inostrannyy yazyk vo vzroslom vozraste pochti nevozmozhno. Mezhdu tem issledovaniya poslednikh let pokazyvayut, chto delo ne stolko v vozraste, skolko v sposobe obucheniya. Deti usvaivayut yazyk, potomu chto yezhednevno pogruzheny v nego i ne boyatsya oshibok, togda kak vzroslyye, kak pravilo, stremyatsya k bezuprechnosti i potomu molchat. Pri etom imenno razgovornaya praktika, pust dazhe nesovershennaya, pozvolyayet mozgu zakrepit novyye konstruktsii. Ne stoit nedootsenivat i rol motivatsii: tot, komu yazyk deystvitelno nuzhen dlya raboty, pereyezda ili lyubimykh knig, zanimayetsya regulyarneye i dobivayetsya rezultatov bystreye. Nemaluyu polzu prinosyat takzhe chteniye i audirovaniye: chem chashche chelovek vstrechayet slova v zhivom kontekste, tem prochneye oni zapominayutsya. Razumeyetsya, vzroslomu trudneye izbavitsya ot aktsenta, odnako polnotsennomu obshcheniyu eto ne meshayet. Takim obrazom, glavnym prepyatstviyem okazyvayetsya ne vozrast, a privychka otkladyvat nachalo i boyatsya pokazatsya smeshnym. Tot, kto preodoleyet etot strakh, vskore s udivleniyem obnaruzhit, chto yazyk, kazavshiysya nepristupnym, postepenno stanovitsya chastyu yego sobstvennoy zhizni."
+   },
+   {
+    "title": "İstasyonda",
+    "text": "Станция была пуста. Дождь, начавшийся ещё днём, превратил платформу в сплошное зеркало, в котором дрожали огни далёкого семафора. Анна, не успевшая взять зонт, стояла под козырьком и в который раз перечитывала письмо, полученное утром. Каждая строчка была написана аккуратно и сдержанно, как будто отец долго выбирал слова и всё равно остался недоволен результатом. Отец, с которым она не разговаривала почти восемь лет, просил её приехать: дом в деревне нужно было продавать, и он хотел, чтобы последнее лето там они провели вместе. Она долго не решалась ответить. Телефон лежал в кармане, но пальцы не слушались. Обида, казавшаяся давно остывшей, поднялась снова, стоило ей увидеть знакомый почерк. И всё же, когда из тумана показались огни поезда, Анна, сама не понимая почему, шагнула не к вагону, идущему в город, а к тому, который уходил на север. Билет она купила уже в дороге, не желая оставлять себе времени передумать.",
+    "tr": "İstasyon bomboştu. Öğleden beri yağan yağmur peronu koskoca bir aynaya çevirmişti; aynada uzaktaki semaforun ışıkları titriyordu. Şemsiyesini almaya fırsat bulamayan Anna sundurmanın altında durmuş, sabah aldığı mektubu kaçıncı kez okuyordu. Her satır özenle ve ölçülü yazılmıştı; sanki babası sözcükleri uzun uzun seçmiş ve yine de sonuçtan memnun kalmamıştı. Yaklaşık sekiz yıldır konuşmadığı babası onu gelmeye çağırıyordu: köydeki evin satılması gerekiyordu ve son yazı orada birlikte geçirmek istiyordu. Cevap vermeye uzun süre cesaret edemedi. Telefon cebindeydi ama parmakları söz dinlemiyordu. Çoktan sönmüş sandığı kırgınlık, tanıdık el yazısını görür görmez yeniden yükseldi. Yine de sisin içinden trenin ışıkları göründüğünde Anna, nedenini kendisi de anlamadan, şehre giden vagona değil kuzeye giden vagona doğru yürüdü. Bileti yolda aldı; vazgeçmek için kendine zaman bırakmak istemiyordu.",
+    "qs": [
+     {
+      "q": "Anna'nın babası ondan ne istiyor?",
+      "o": [
+       "Kendisini şehre götürmesini",
+       "Para göndermesini",
+       "Köydeki evde son yazı birlikte geçirmeyi",
+       "Evi hemen satmasını"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Anna sonunda ne yapıyor?",
+      "o": [
+       "Şehre dönüyor",
+       "İstasyonda kalıyor",
+       "Kuzeye giden trene biniyor",
+       "Babasına telefon ediyor"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Anna'nın bileti yolda alması neyi gösteriyor?",
+      "o": [
+       "Fikrini değiştirmesine fırsat vermek istemediğini",
+       "Parasının olmadığını",
+       "Gara geç kaldığını",
+       "Biletin ucuz olduğunu"
+      ],
+      "a": 0
+     }
+    ],
+    "rom": "Stantsiya byla pusta. Dozhd, nachavshiysya yeshchyo dnyom, prevratil platformu v sploshnoye zerkalo, v kotorom drozhali ogni dalyokogo semafora. Anna, ne uspevshaya vzyat zont, stoyala pod kozyrkom i v kotoryy raz perechityvala pismo, poluchennoye utrom. Kazhdaya strochka byla napisana akkuratno i sderzhanno, kak budto otets dolgo vybiral slova i vsyo ravno ostalsya nedovolen rezultatom. Otets, s kotorym ona ne razgovarivala pochti vosem let, prosil yeyo priyekhat: dom v derevne nuzhno bylo prodavat, i on khotel, chtoby posledneye leto tam oni proveli vmeste. Ona dolgo ne reshalas otvetit. Telefon lezhal v karmane, no paltsy ne slushalis. Obida, kazavshayasya davno ostyvshey, podnyalas snova, stoilo yey uvidet znakomyy pocherk. I vsyo zhe, kogda iz tumana pokazalis ogni poyezda, Anna, sama ne ponimaya pochemu, shagnula ne k vagonu, idushchemu v gorod, a k tomu, kotoryy ukhodil na sever. Bilet ona kupila uzhe v doroge, ne zhelaya ostavlyat sebe vremeni peredumat."
+   },
+   {
+    "title": "Arabasız kent yaşamı",
+    "text": "В последние годы всё больше городских жителей отказываются от личного автомобиля, и этому есть несколько причин. Прежде всего, содержание машины обходится дорого: бензин, страховка, парковка и ремонт нередко съедают значительную часть семейного бюджета. Кроме того, в крупных городах передвигаться на автомобиле зачастую медленнее, чем на метро или велосипеде, поскольку пробки стали неотъемлемой частью повседневности. Не последнюю роль играет и растущая экологическая сознательность: многие готовы пожертвовать комфортом ради чистого воздуха. Показательно, что даже владельцы машин всё чаще признают: по будням они пользуются ею лишь для поездок, которые можно было бы совершить иначе. Тем не менее отказ от машины возможен лишь там, где хорошо развит общественный транспорт. В небольших городах и сельской местности, где автобусы ходят раз в несколько часов, автомобиль остаётся не роскошью, а необходимостью. Поэтому, на мой взгляд, призывы пересесть на велосипед имеют смысл только тогда, когда власти заранее создают для этого условия.",
+    "tr": "Son yıllarda şehirlerde yaşayan giderek daha fazla insan özel araçtan vazgeçiyor ve bunun birkaç nedeni var. Her şeyden önce araba bakımı pahalıya geliyor: benzin, sigorta, otopark ve onarım, aile bütçesinin önemli bir kısmını çoğu zaman yutuyor. Ayrıca büyük şehirlerde arabayla gitmek çoğu zaman metroya ya da bisiklete göre daha yavaş, çünkü trafik sıkışıklığı gündelik hayatın ayrılmaz bir parçası oldu. Artan çevre bilinci de az rol oynamıyor: birçok kişi temiz hava uğruna konfordan fedakârlık etmeye hazır. Dikkat çekici olan, araba sahiplerinin bile giderek daha sık, hafta içi arabayı yalnızca başka türlü de yapılabilecek yolculuklar için kullandıklarını kabul etmesi. Yine de arabadan vazgeçmek ancak toplu taşımanın iyi geliştiği yerlerde mümkün. Otobüslerin birkaç saatte bir kalktığı küçük şehirlerde ve kırsalda araba lüks değil, zorunluluk olmaya devam ediyor. Bu yüzden bence bisiklete geçme çağrıları ancak yetkililer bunun için önceden koşulları hazırladığında anlam taşır.",
+    "qs": [
+     {
+      "q": "Metinde arabadan vazgeçmenin ilk nedeni olarak ne sayılıyor?",
+      "o": [
+       "Çevre kirliliği yasası",
+       "Yeni metro hatları",
+       "Sürücü belgesi bulmanın zorluğu",
+       "Araba bakımının pahalı olması"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Hangi yerlerde araba hâlâ zorunluluk?",
+      "o": [
+       "Büyük şehir merkezlerinde",
+       "Toplu taşımanın seyrek olduğu küçük şehirlerde ve kırsalda",
+       "Metro olan her yerde",
+       "Sadece tatil bölgelerinde"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Yazarın sonuçtaki görüşü nedir?",
+      "o": [
+       "Arabalar tamamen yasaklanmalı",
+       "Bisiklet çağrıları ancak yetkililer koşulları hazırlarsa anlamlıdır",
+       "Bisiklet herkes için en iyisidir",
+       "Toplu taşıma gereksizdir"
+      ],
+      "a": 1
+     }
+    ],
+    "rom": "V posledniye gody vsyo bolshe gorodskikh zhiteley otkazyvayutsya ot lichnogo avtomobilya, i etomu yest neskolko prichin. Prezhde vsego, soderzhaniye mashiny obkhoditsya dorogo: benzin, strakhovka, parkovka i remont neredko syedayut znachitelnuyu chast semeynogo byudzheta. Krome togo, v krupnykh gorodakh peredvigatsya na avtomobile zachastuyu medlenneye, chem na metro ili velosipede, poskolku probki stali neotyemlemoy chastyu povsednevnosti. Ne poslednyuyu rol igrayet i rastushchaya ekologicheskaya soznatelnost: mnogiye gotovy pozhertvovat komfortom radi chistogo vozdukha. Pokazatelno, chto dazhe vladeltsy mashin vsyo chashche priznayut: po budnyam oni polzuyutsya yeyu lish dlya poyezdok, kotoryye mozhno bylo by sovershit inache. Tem ne meneye otkaz ot mashiny vozmozhen lish tam, gde khorosho razvit obshchestvennyy transport. V nebolshikh gorodakh i selskoy mestnosti, gde avtobusy khodyat raz v neskolko chasov, avtomobil ostayotsya ne roskoshyu, a neobkhodimostyu. Poetomu, na moy vzglyad, prizyvy peresest na velosiped imeyut smysl tolko togda, kogda vlasti zaraneye sozdayut dlya etogo usloviya."
+   }
+  ],
+  [
+   {
+    "title": "Toska",
+    "text": "Набоков в комментариях к «Евгению Онегину» заметил, что ни одно английское слово не способно передать всех оттенков русской тоски. Он писал о том, что в самой тяжёлой своей форме она означает мучительную душевную боль, лишённую видимой причины, а в более лёгкой — смутное беспокойство, ноющую грусть, томление по чему-то неопределённому. Любопытно, что русские сами редко пытаются это чувство определить: оно для них скорее обстоятельство жизни, нежели недуг, требующий лечения. Недаром литература, от Чехова до Бродского, так охотно обращается к нему, видя в нём не слабость, а особую форму внимания к миру. Тот, кто тоскует, как будто острее, чем другие, ощущает несоответствие между тем, что есть, и тем, чего ему недостаёт. Разумеется, подобное объяснение не исчерпывает предмета, и переводчики по-прежнему вынуждены выбирать между «печалью», «хандрой» и «томлением», заранее зная, что любой выбор окажется приблизительным. Быть может, именно в этой невозможности точного перевода и заключается главная тайна слова. Ведь слово, которое можно перевести без остатка, обычно перестаёт быть тайной и превращается в простой термин, а тоска, судя по всему, к терминам не относится.",
+    "tr": "Nabokov, “Yevgeni Onegin” şerhlerinde hiçbir İngilizce sözcüğün Rus “toska”sının tüm tonlarını aktaramadığını belirtmişti. En ağır biçiminde bunun görünür bir nedeni olmayan, kıvrandırıcı bir ruhsal acı, daha hafif biçiminde ise belirsiz bir huzursuzluk, sızlayan bir hüzün, tam olarak tanımlanamayan bir şeye duyulan özlem anlamına geldiğini yazmıştı. İlginçtir, Ruslar bu duyguyu kendileri nadiren tanımlamaya çalışır: onlar için bu, tedavi gerektiren bir hastalıktan çok bir yaşam durumudur. Çehov'dan Brodski'ye kadar edebiyatın ona bu kadar istekle yönelmesi boşuna değil; onda bir zayıflık değil, dünyaya gösterilen özel bir dikkat biçimi görür. Toska çeken kişi, olanla eksik olan arasındaki uyumsuzluğu sanki başkalarından daha keskin hisseder. Elbette böyle bir açıklama konuyu tüketmez ve çevirmenler, her seçimin yaklaşık kalacağını önceden bilerek hâlâ “keder”, “melankoli” ve “özlem” arasında seçim yapmak zorunda kalıyor. Belki de sözcüğün asıl sırrı, tam da kesin çevirisinin imkânsızlığında yatıyor. Zira kalıntısız çevrilebilen bir sözcük genellikle gizemini yitirip sade bir terime dönüşür; toska ise anlaşılan o ki terimlerden değildir.",
+    "qs": [
+     {
+      "q": "Nabokov'un gözlemi nedir?",
+      "o": [
+       "Toska Rusça'ya özgü bir hastalıktır",
+       "Toska kolayca çevrilebilir",
+       "Toska yalnızca edebiyatta vardır",
+       "Hiçbir İngilizce sözcük toska'nın tüm tonlarını veremez"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Ruslar bu duyguya nasıl yaklaşır?",
+      "o": [
+       "Utanç verici bir zayıflık olarak",
+       "Kesin biçimde tanımlanması gereken bir kavram olarak",
+       "Tedavi gerektiren hastalıktan çok yaşamın bir durumu olarak",
+       "Yalnızca şairlere özgü bir duygu olarak"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Çevirmenlerin seçimleri neden hep yaklaşık kalır?",
+      "o": [
+       "Sözcüğün tüm tonlarını karşılayan tek bir karşılık yoktur",
+       "Çevirmenler Rusça bilmez",
+       "Sözcük çok eskidir",
+       "Çevirmenler dikkatsizdir"
+      ],
+      "a": 0
+     }
+    ],
+    "rom": "Nabokov v kommentariyakh k \"Yevgeniyu Oneginu\" zametil, chto ni odno angliyskoye slovo ne sposobno peredat vsekh ottenkov russkoy toski. On pisal o tom, chto v samoy tyazhyoloy svoyey forme ona oznachayet muchitelnuyu dushevnuyu bol, lishyonnuyu vidimoy prichiny, a v boleye lyogkoy - smutnoye bespokoystvo, noyushchuyu grust, tomleniye po chemu-to neopredelyonnomu. Lyubopytno, chto russkiye sami redko pytayutsya eto chuvstvo opredelit: ono dlya nikh skoreye obstoyatelstvo zhizni, nezheli nedug, trebuyushchiy lecheniya. Nedarom literatura, ot Chekhova do Brodskogo, tak okhotno obrashchayetsya k nemu, vidya v nyom ne slabost, a osobuyu formu vnimaniya k miru. Tot, kto toskuyet, kak budto ostreye, chem drugiye, oshchushchayet nesootvetstviye mezhdu tem, chto yest, i tem, chego yemu nedostayot. Razumeyetsya, podobnoye obyasneniye ne ischerpyvayet predmeta, i perevodchiki po-prezhnemu vynuzhdeny vybirat mezhdu \"pechalyu\", \"khandroy\" i \"tomleniyem\", zaraneye znaya, chto lyuboy vybor okazhetsya priblizitelnym. Byt mozhet, imenno v etoy nevozmozhnosti tochnogo perevoda i zaklyuchayetsya glavnaya tayna slova. Ved slovo, kotoroye mozhno perevesti bez ostatka, obychno perestayot byt taynoy i prevrashchayetsya v prostoy termin, a toska, sudya po vsemu, k terminam ne otnositsya."
+   },
+   {
+    "title": "Saatçi",
+    "text": "Старый часовщик Матвей Ильич, у которого я в детстве покупал батарейки для отцовских часов, закрыл свою мастерскую в тот год, когда в нашем квартале открылся третий по счёту торговый центр. Он не жаловался и не устраивал прощальных речей; просто однажды утром на двери появился листок с лаконичной надписью «Закрыто навсегда». Я узнал об этом случайно, много лет спустя, когда вернулся в родной город и обнаружил на месте мастерской кофейню с неоновой вывеской. Удивительно, но меня охватила не столько ностальгия, сколько странное чувство вины, словно я мог что-то предотвратить, хотя в действительности был тогда не более чем мальчишкой с мелочью в кармане. Я зашёл внутрь, заказал эспрессо и долго смотрел на стену, где, по моим расчётам, когда-то висели десятки ходиков, и каждый из них показывал своё, никому не нужное время. Теперь здесь тикали только электронные часы, и их ровный, безликий ход, казалось, окончательно отменял то, чего уже нельзя было вернуть. Расплатившись, я вышел на улицу и впервые за долгое время подумал о том, что отцовские часы до сих пор лежат у меня в ящике стола и до сих пор идут.",
+    "tr": "Çocukluğumda babamın saatleri için pil aldığım yaşlı saatçi Matvey İlyiç, mahallemizde üçüncü alışveriş merkezinin açıldığı yıl dükkânını kapattı. Şikâyet etmedi, veda konuşması da yapmadı; bir sabah kapıda “Sonsuza dek kapalı” yazan kısa bir kâğıt belirdi. Bunu tesadüfen, yıllar sonra memleketime döndüğümde, atölyenin yerinde neon tabelalı bir kafe bulunca öğrendim. Şaşırtıcı ama beni nostaljiden çok garip bir suçluluk duygusu sardı; sanki bir şeyi önleyebilirmişim gibi, oysa gerçekte o zamanlar cebinde bozuk para olan bir oğlandan başka bir şey değildim. İçeri girip bir espresso söyledim ve hesaplarıma göre bir zamanlar onlarca duvar saatinin asılı olduğu, her birinin kendine ait, kimsenin ihtiyaç duymadığı bir zamanı gösterdiği duvara uzun uzun baktım. Şimdi burada yalnızca elektronik saatler tıkırdıyordu ve onların düzgün, kimliksiz işleyişi, geri getirilemeyeni sanki kesin olarak ortadan kaldırıyordu. Hesabı ödeyip sokağa çıktım ve uzun zamandır ilk kez, babamın saatlerinin hâlâ masamın çekmecesinde durduğunu ve hâlâ işlediğini düşündüm.",
+    "qs": [
+     {
+      "q": "Anlatıcı saatçinin kapandığını nasıl öğrendi?",
+      "o": [
+       "Yıllar sonra tesadüfen",
+       "Kapıdaki duyurudan o gün",
+       "Saatçinin kendisinden",
+       "Gazeteden"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Anlatıcıyı ağırlıklı olarak hangi duygu sardı?",
+      "o": [
+       "Öfke",
+       "Sevinç",
+       "Nostaljiden çok suçluluk",
+       "Hiçbir şey hissetmedi"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Dükkânın yerinde şimdi ne var?",
+      "o": [
+       "Bir alışveriş merkezi",
+       "Neon tabelalı bir kafe",
+       "Başka bir saatçi",
+       "Boş bir bina"
+      ],
+      "a": 1
+     }
+    ],
+    "rom": "Staryy chasovshchik Matvey Ilich, u kotorogo ya v detstve pokupal batareyki dlya ottsovskikh chasov, zakryl svoyu masterskuyu v tot god, kogda v nashem kvartale otkrylsya tretiy po schyotu torgovyy tsentr. On ne zhalovalsya i ne ustraival proshchalnykh rechey; prosto odnazhdy utrom na dveri poyavilsya listok s lakonichnoy nadpisyu \"Zakryto navsegda\". Ya uznal ob etom sluchayno, mnogo let spustya, kogda vernulsya v rodnoy gorod i obnaruzhil na meste masterskoy kofeynyu s neonovoy vyveskoy. Udivitelno, no menya okhvatila ne stolko nostalgiya, skolko strannoye chuvstvo viny, slovno ya mog chto-to predotvratit, khotya v deystvitelnosti byl togda ne boleye chem malchishkoy s melochyu v karmane. Ya zashyol vnutr, zakazal espresso i dolgo smotrel na stenu, gde, po moim raschyotam, kogda-to viseli desyatki khodikov, i kazhdyy iz nikh pokazyval svoyo, nikomu ne nuzhnoye vremya. Teper zdes tikali tolko elektronnyye chasy, i ikh rovnyy, bezlikiy khod, kazalos, okonchatelno otmenyal to, chego uzhe nelzya bylo vernut. Rasplativshis, ya vyshel na ulitsu i vpervyye za dolgoye vremya podumal o tom, chto ottsovskiye chasy do sikh por lezhat u menya v yashchike stola i do sikh por idut."
+   },
+   {
+    "title": "Okumanın paradoksu",
+    "text": "Принято сетовать на то, что чтение переживает кризис, и вместе с тем статистика издателей упрямо свидетельствует об обратном: тиражи не падают, а книжные клубы множатся. Парадокс, по-видимому, объясняется тем, что изменилось не количество читающих, а сам характер чтения. Прежде книга была почти единственным способом заполнить вечер, и потому её открывали, не особенно задумываясь о выборе. Сегодня же, когда внимание атакуют сотни конкурентов, человек, садящийся с книгой, делает это сознательно, как бы отстаивая у мира право на тишину. Отсюда, вероятно, и возрождение интереса к медленному чтению, к бумажным изданиям, к текстам, требующим усилия. Скептики, правда, возразят, что такое чтение превращается в элитарную привычку, доступную тем, кому позволяют время и достаток. Возражение справедливое, и всё же оно не отменяет главного: если книга перестала быть привычкой, то она, как ни странно, впервые стала выбором, а выбор, в отличие от привычки, предполагает ответственность. Возможно, именно поэтому так важно, чтобы у каждого оставалась возможность сделать этот выбор, а не только сетовать на отсутствие времени и тишины.",
+    "tr": "Okumanın kriz yaşadığından yakınmak adettendir; oysa yayıncıların istatistikleri inatla tersini gösteriyor: tirajlar düşmüyor, kitap kulüpleri çoğalıyor. Paradoks görünüşe göre, değişenin okuyucu sayısı değil, okumanın niteliği olmasıyla açıklanıyor. Eskiden kitap bir akşamı doldurmanın neredeyse tek yoluydu ve bu yüzden seçime pek kafa yormadan açılırdı. Bugün ise dikkate yüzlerce rakip saldırırken kitapla oturan insan bunu bilinçli olarak, sanki dünyadan sessizlik hakkını söküp alırcasına yapıyor. Yavaş okumaya, basılı kitaplara, çaba gerektiren metinlere duyulan ilginin yeniden canlanması da muhtemelen buradan geliyor. Şüpheciler ise bu tür okumanın zamanı ve geliri elverenlere özgü seçkin bir alışkanlığa dönüştüğünü söyleyecektir. Haklı bir itiraz, ama asıl noktayı geçersiz kılmıyor: kitap alışkanlık olmaktan çıktıysa, ilginç biçimde ilk kez bir seçim hâline gelmiştir ve seçim, alışkanlığın aksine sorumluluk gerektirir. Belki de bu yüzden herkesin bu seçimi yapabilme imkânının kalması, yalnızca zaman ve sessizlik eksikliğinden yakınmamak açısından önemlidir.",
+    "qs": [
+     {
+      "q": "Metinde sözü edilen paradoks nedir?",
+      "o": [
+       "Kitaplar pahalı ama herkes alıyor",
+       "Gençler okuyor, yaşlılar okumuyor",
+       "Basılı kitaplar yok oluyor",
+       "Okuma krizi söyleniyor ama kitap satışları düşmüyor"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Bugün kitapla oturan kişi neden farklı davranıyor?",
+      "o": [
+       "Başka seçeneği yok",
+       "Zorunlu olduğu için",
+       "Sadece moda olduğu için",
+       "Bunu bilinçli bir tercih olarak yapıyor"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Şüphecilerin itirazı nedir?",
+      "o": [
+       "Kitaplar çok pahalı",
+       "Bu tür okuma, zamanı ve parası olanlara özgü bir ayrıcalığa dönüşüyor",
+       "İnsanlar artık hiç okumuyor",
+       "Yavaş okuma verimsiz"
+      ],
+      "a": 1
+     }
+    ],
+    "rom": "Prinyato setovat na to, chto chteniye perezhivayet krizis, i vmeste s tem statistika izdateley upryamo svidetelstvuyet ob obratnom: tirazhi ne padayut, a knizhnyye kluby mnozhatsya. Paradoks, po-vidimomu, obyasnyayetsya tem, chto izmenilos ne kolichestvo chitayushchikh, a sam kharakter chteniya. Prezhde kniga byla pochti yedinstvennym sposobom zapolnit vecher, i potomu yeyo otkryvali, ne osobenno zadumyvayas o vybore. Segodnya zhe, kogda vnimaniye atakuyut sotni konkurentov, chelovek, sadyashchiysya s knigoy, delayet eto soznatelno, kak by otstaivaya u mira pravo na tishinu. Otsyuda, veroyatno, i vozrozhdeniye interesa k medlennomu chteniyu, k bumazhnym izdaniyam, k tekstam, trebuyushchim usiliya. Skeptiki, pravda, vozrazyat, chto takoye chteniye prevrashchayetsya v elitarnuyu privychku, dostupnuyu tem, komu pozvolyayut vremya i dostatok. Vozrazheniye spravedlivoye, i vsyo zhe ono ne otmenyayet glavnogo: yesli kniga perestala byt privychkoy, to ona, kak ni stranno, vpervyye stala vyborom, a vybor, v otlichiye ot privychki, predpolagayet otvetstvennost. Vozmozhno, imenno poetomu tak vazhno, chtoby u kazhdogo ostavalas vozmozhnost sdelat etot vybor, a ne tolko setovat na otsutstviye vremeni i tishiny."
+   }
+  ]
+ ]
+}

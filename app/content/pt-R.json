@@ -1,0 +1,46 @@
+{
+  "R": [
+    [
+      {
+        "title": "Um dia em Lisboa",
+        "text": "Chamo-me Tiago. Tenho vinte anos e moro em Lisboa. Todas as manhãs apanho o elétrico para ir para a universidade. Lisboa é uma cidade cheia de luz, com miradouros deslumbrantes sobre o rio Tejo. Adoro passear pelos bairros antigos e aprender idiomas.",
+        "tr": "Benim adım Tiago. Yirmi yaşındayım ve Lizbon'da yaşıyorum. Her sabah üniversiteye gitmek için tramvaya biniyorum. Lizbon Tejo nehri üzerinde göz alıcı seyir teraslarıyla dolu ışıl ışıl bir şehirdir. Eski mahallelerde gezinmeyi ve diller öğrenmeyi çok severim."
+      }
+    ],
+    [
+      {
+        "title": "Lembranças do Porto",
+        "text": "Olá meu caro! Escrevo-te a partir das margens do Douro, na cidade do Porto. A brisa atlântica é revigorante e a gastronomia local é formidável. Ontem atravessei a ponte D. Luís e provei as famosas iguarias nortenhas. Mal posso esperar pela tua visita.",
+        "tr": "Merhaba sevgili dostum! Sana Porto şehrinde Douro kıyılarından yazıyorum. Atlantik esintisi canlandırıcı ve yerel gastronomi muazzam. Dün D. Luís köprüsünü geçtim ve meşhur kuzey lezzetlerini tattım. Senin ziyaretini sabırsızlıkla bekliyorum."
+      }
+    ],
+    [
+      {
+        "title": "A mobilidade suave",
+        "text": "Pedalar pelas ciclovias urbanas tem-se tornado uma prática cada vez mais habitual. Economiza-se no combustível, evita-se o tráfego caótico e contribui-se para um ambiente mais saudável e silencioso.",
+        "tr": "Kentsel bisiklet yollarında pedal çevirmek gittikçe daha alışılagelmiş bir pratik haline geldi. Yakıttan tasarruf ediliyor, kaotik trafikten kaçınılıyor ve daha sağlıklı, sessiz bir çevreye katkıda bulunuluyor."
+      }
+    ],
+    [
+      {
+        "title": "O novo mundo do trabalho",
+        "text": "A consolidação do trabalho à distância trouxe uma flexibilidade sem precedentes aos profissionais. Torna-se, todavia, fulcral saber traçar uma fronteira nítida entre as obrigações profissionais e o repouso familiar.",
+        "tr": "Uzaktan çalışmanın sağlamlaşması çalışanlara emsalsiz bir esneklik getirdi. Ancak mesleki yükümlülükler ile aile içi dinlenme arasında net bir sınır çizmeyi bilmek can alıcı hâle gelmektedir."
+      }
+    ],
+    [
+      {
+        "title": "Memória e era digital",
+        "text": "A facilidade de acesso instantâneo aos repositórios de dados na internet alterou a nossa relação com a memória. Em vez de reter pormenores exaustivos, a competência crítica reside em distinguir o fidedigno do enganoso.",
+        "tr": "İnternetteki veri havuzlarına anlık erişim kolaylığı hafızayla olan ilişkimizi değiştirdi. Kapsamlı ayrıntıları akılda tutmak yerine, eleştirel yetkinlik güvenilir olanı yanıltıcı olandan ayırt etmekte yatıyor."
+      }
+    ],
+    [
+      {
+        "title": "A arte de traduzir",
+        "text": "A tradução literária genuína é um exercício de recriação poética. Não basta transferir léxico; é imperioso transplantar a alma, o ritmo e o timbre peculiar da obra de partida para a nova matriz linguística.",
+        "tr": "Sahici edebi çeviri şiirsel bir yeniden yaratım egzersizidir. Yalnızca sözlük aktarmak yetmez; kaynak eserin ruhunu, ritmini ve kendine has tınısını yeni dilsel matrise aşılamak zorunludur."
+      }
+    ]
+  ]
+}

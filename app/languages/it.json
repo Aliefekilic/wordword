@@ -1,0 +1,48 @@
+{
+  "code": "it",
+  "name": "İtalyanca",
+  "nativeName": "Italiano",
+  "flag": "🇮🇹",
+  "short": "IT",
+  "tts": "it-IT",
+  "rtl": false,
+  "romanization": false,
+  "persona": {
+    "name": "Marco",
+    "role": "İtalyanca koçun",
+    "hello": "Cümle: Ciao! Sono Marco. Di cosa vorresti parlare oggi?\nTürkçesi: Selam! Ben Marco. Bugün ne hakkında konuşmak istersin?",
+    "avatar": {
+      "hair": "#2B1D0C",
+      "bg": "#FFF3E0",
+      "shirt": "#008855"
+    }
+  },
+  "aliases": [
+    "italyanca",
+    "italian",
+    "italienisch",
+    "italien",
+    "italiano",
+    "итальянский",
+    "إيطالي"
+  ],
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "contentFiles": [
+    "A1A2",
+    "B1B2",
+    "C1C2",
+    "G",
+    "P",
+    "R"
+  ],
+  "sampleLine": "Ciao! Piacere di conoscerti. Come stai oggi?",
+  "introLine": "Ciao, mi chiamo {name}."
+}
+

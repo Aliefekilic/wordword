@@ -1,0 +1,576 @@
+{
+  "B1": [
+    {
+      "title": "İş görüşmesi ve iş hayatı",
+      "lessons": [
+        [
+          [
+            "He solicitado el puesto de asistente de ventas en su empresa.",
+            "Şirketinizdeki satış asistanı pozisyonuna başvurdum.",
+            "Solicitar un puesto 'bir pozisyona başvurmak' resmî iş ifadesidir.",
+            ""
+          ],
+          [
+            "He trabajado en una tienda pequeña durante dos años.",
+            "İki yıl boyunca küçük bir mağazada çalıştım.",
+            "Durante 'boyunca' zaman süresi belirtir.",
+            ""
+          ],
+          [
+            "Si me contratan, podré empezar el próximo lunes.",
+            "Beni işe alırsanız, önümüzdeki pazartesi başlayabilirim.",
+            "Contratar 'işe almak / sözleşme yapmak' fiilidir.",
+            ""
+          ],
+          [
+            "Me preguntaron si podía trabajar los fines de semana.",
+            "Bana hafta sonları çalışıp çalışamayacağımı sordular.",
+            "Me preguntaron si 'bana ... olup olmadığını sordular' aktarma cümlesidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Espero tener noticias suyas pronto.",
+            "En kısa zamanda sizden haber almayı umuyorum.",
+            "İş yazışmalarında kullanılan kapanış nezaket cümlesidir.",
+            ""
+          ],
+          [
+            "Mi responsable me dijo que entregara el informe hoy.",
+            "Yöneticim raporu bugün teslim etmemi söyledi.",
+            "Entregar 'teslim etmek / elden vermek' fiilidir.",
+            ""
+          ],
+          [
+            "Nos hemos quedado sin papel, así que pediré más.",
+            "Kağıdımız bitti, bu yüzden biraz daha sipariş edeceğim.",
+            "Quedarse sin 'bir şeyin tükenmesi / kalmaması' deyimidir.",
+            ""
+          ],
+          [
+            "Creo que el teletrabajo es mejor que desplazarse a diario.",
+            "Evden çalışmanın her gün gidip gelmekten daha iyi olduğunu düşünüyorum.",
+            "Teletrabajo 'uzaktan çalışma', desplazarse 'yolculuk etmek' demektir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Okul ve eğitim",
+      "lessons": [
+        [
+          [
+            "Llevo estudiando español desde los doce años.",
+            "On iki yaşımdan beri İspanyolca öğreniyorum.",
+            "Llevar + gerundio bir eylemin ne kadar süredir yapıldığını anlatır.",
+            ""
+          ],
+          [
+            "Nuestro profesor nos mandó muchos deberes ayer.",
+            "Öğretmenimiz dün bize çok ödev verdi.",
+            "Mandar deberes 'ödev vermek' kalıbıdır.",
+            ""
+          ],
+          [
+            "Si apruebo el examen, solicitaré plaza en la universidad.",
+            "Sınavı geçersem üniversiteye başvuracağım.",
+            "Aprobar el examen 'sınavı geçmek/başarmak' demektir.",
+            ""
+          ],
+          [
+            "Dijo que había faltado a clase porque estaba enferma.",
+            "Hasta olduğu için derse gelemediğini söyledi.",
+            "Faltar a clase 'derse gelmemek / devamsızlık yapmak' ifadesidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "No logro decidir qué curso debería elegir.",
+            "Hangi kursu seçmem gerektiğine bir türlü karar veremiyorum.",
+            "No lograr decidir 'karar vermeyi başaramamak' anlamındadır.",
+            ""
+          ],
+          [
+            "La clase fue tan aburrida que casi me quedo dormido.",
+            "Ders o kadar sıkıcıydı ki neredeyse uyuyakalacaktım.",
+            "Quedarse dormido 'uyuyakalmak' deyimidir.",
+            ""
+          ],
+          [
+            "Deberías repasar tus apuntes antes de que empiece el examen.",
+            "Sınav başlamadan önce notlarını gözden geçirmelisin.",
+            "Repasar apuntes 'notları tekrar etmek/gözden geçirmek'tir.",
+            ""
+          ],
+          [
+            "Ojalá tuviera más tiempo para preparar los exámenes finales.",
+            "Keşke final sınavlarına hazırlanmak için daha fazla vaktim olsaydı.",
+            "Ojalá + subjuntivo 'keşke ... olsa' dilek yapısıdır.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Teknoloji ve internet",
+      "lessons": [
+        [
+          [
+            "Acabo de descargar una nueva aplicación para aprender vocabulario.",
+            "Kelime öğrenmek için az önce yeni bir uygulama indirdim.",
+            "Acabar de + mastar 'bir eylemi henüz / az önce yapmış olmak' kalıbıdır.",
+            ""
+          ],
+          [
+            "Mi móvil se bloquea constantemente y tengo que reiniciarlo.",
+            "Telefonum sürekli donuyor ve yeniden başlatmak zorunda kalıyorum.",
+            "Bloquearse 'donmak/kilitlenmek', reiniciar 'yeniden başlatmak'tır.",
+            ""
+          ],
+          [
+            "Si olvidas tu contraseña, haz clic en el enlace de restablecimiento.",
+            "Şifreni unutursan, sıfırlama bağlantısına tıkla.",
+            "Hacer clic en el enlace 'bağlantıya tıklamak' demektir.",
+            ""
+          ],
+          [
+            "Me dijo que había desactivado todas sus notificaciones.",
+            "Bana tüm bildirimlerini kapattığını söyledi.",
+            "Desactivar notificaciones 'bildirimleri kapatmak' ifadesidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "¿Alguna vez has comprado algo en una tienda en línea?",
+            "Hiç çevrim içi bir mağazadan bir şey satın aldın mı?",
+            "¿Alguna vez has...? 'Hiç yaptın mı?' hayat tecrübesi sorusudur.",
+            ""
+          ],
+          [
+            "No confío en los sitios web que piden demasiados datos personales.",
+            "Çok fazla kişisel bilgi isteyen web sitelerine güvenmem.",
+            "Confiar en 'birine/bir şeye güvenmek' yapısıdır.",
+            ""
+          ],
+          [
+            "Las redes sociales son útiles siempre que se usen con cuidado.",
+            "Sosyal medya dikkatli kullanıldığı sürece faydalıdır.",
+            "Siempre que + subjuntivo '... olduğu sürece' şart bağlacıdır.",
+            ""
+          ],
+          [
+            "Se fue la luz mientras estaba subiendo un archivo importante.",
+            "Önemli bir dosya yüklerken elektrikler kesildi.",
+            "Subir un archivo 'dosya yüklemek (upload)' terimidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Fikir bildirme",
+      "lessons": [
+        [
+          [
+            "Desde mi punto de vista, el transporte público debería ser gratuito.",
+            "Benim bakış açıma göre toplu taşıma ücretsiz olmalıdır.",
+            "Desde mi punto de vista 'benim bakış açıma göre' fikir girişidir.",
+            ""
+          ],
+          [
+            "No estoy del todo de acuerdo con lo que acabas de decir.",
+            "Az önce söylediğin şeye tamamen katılmıyorum.",
+            "No estar del todo de acuerdo 'tamamen aynı fikirde olmamak'tır.",
+            ""
+          ],
+          [
+            "Por un lado es práctico, pero por otro es bastante caro.",
+            "Bir yandan pratik ama diğer yandan oldukça pahalı.",
+            "Por un lado... por otro 'bir yandan... diğer yandan' dengeli ifadedir.",
+            ""
+          ],
+          [
+            "Me parece que la mayoría de la gente prefiere quedarse en casa.",
+            "Bana öyle geliyor ki insanların çoğu evde kalmayı tercih ediyor.",
+            "Me parece que 'bana öyle geliyor ki' kişisel kanı bildirir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Depende de la situación de cada persona.",
+            "Her bireyin kendi durumuna bağlıdır.",
+            "Depender de '...-e bağlı olmak' edatlı fiilidir.",
+            ""
+          ],
+          [
+            "Dudo mucho que el problema se resuelva por sí solo.",
+            "Sorunun kendi kendine çözüleceğinden çok şüpheliyim.",
+            "Dudar que + subjuntivo şüphe bildirdiğinde subjuntivo gerektirir.",
+            ""
+          ],
+          [
+            "Si tuviera que elegir, optaría por la segunda opción.",
+            "Seçmek zorunda kalsaydım, ikinci seçeneği tercih ederdim.",
+            "Optar por '...-i tercih etmek / seçmek' demektir.",
+            ""
+          ],
+          [
+            "Es innegable que la tecnología ha transformado nuestras vidas.",
+            "Teknolojinin hayatlarımızı dönüştürdüğü inkâr edilemez.",
+            "Es innegable que 'inkâr edilemez ki' kesinlik vurgusudur.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Deneyimler ve hatıralar",
+      "lessons": [
+        [
+          [
+            "Aquel verano en Granada fue el más inolvidable de mi juventud.",
+            "Granada'daki o yaz gençliğimin en unutulmaz yazıydı.",
+            "Inolvidable 'unutulmaz' sıfatıdır.",
+            ""
+          ],
+          [
+            "Nunca olvidaré la primera vez que vi el mar.",
+            "Denizi ilk gördüğüm ânı asla unutmayacağım.",
+            "Nunca olvidaré 'asla unutmayacağım' güçlü gelecek zaman ifadesidir.",
+            ""
+          ],
+          [
+            "Solíamos pasar horas conversando en el balcón.",
+            "Balkonda saatlerce sohbet ederdik.",
+            "Solíamos geçmişteki düzenli alışkanlıkları (imperfecto) ifade eder.",
+            ""
+          ],
+          [
+            "Esa experiencia me enseñó a valorar las cosas sencillas.",
+            "O deneyim bana basit şeylerin değerini bilmeyi öğretti.",
+            "Valorar 'değer vermek, kıymetini bilmek' fiilidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Recuerdo con cariño las historias que nos contaba mi abuelo.",
+            "Dedemin bize anlattığı hikâyeleri sevgiyle hatırlıyorum.",
+            "Recordar con cariño 'sevgi ve özlemle hatırlamak' kalıbıdır.",
+            ""
+          ],
+          [
+            "Fue un momento decisivo que cambió mi perspectiva.",
+            "Bakış açımı değiştiren belirleyici bir andı.",
+            "Momento decisivo 'dönüm noktası / belirleyici an' tamlamasıdır.",
+            ""
+          ],
+          [
+            "A pesar de las dificultades, logramos salir adelante.",
+            "Zorluklara rağmen üstesinden gelmeyi başardık.",
+            "A pesar de '...-e rağmen', salir adelante 'başarıyla aşmak'tır.",
+            ""
+          ],
+          [
+            "Mirando atrás, me doy cuenta de lo afortunado que fui.",
+            "Geriye dönüp baktığımda ne kadar şanslı olduğumu anlıyorum.",
+            "Darse cuenta de 'farkına varmak / anlamak' dönüşlü kalıbıdır.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ],
+  "B2": [
+    {
+      "title": "Haberler ve toplum",
+      "lessons": [
+        [
+          [
+            "El gobierno ha anunciado nuevas medidas para frenar la inflación.",
+            "Hükümet enflasyonu dizginlemek için yeni tedbirler açıkladı.",
+            "Frenar la inflación 'enflasyonu frenlemek/dizginlemek' kalıbıdır.",
+            ""
+          ],
+          [
+            "Las protestas pacíficas se extendieron por las principales ciudades.",
+            "Barışçıl protestolar büyük şehirlere yayıldı.",
+            "Extenderse 'yayılmak / genişlemek' fiilidir.",
+            ""
+          ],
+          [
+            "Los expertos advierten sobre el impacto de la desinformación.",
+            "Uzmanlar dezenformasyonun etkileri konusunda uyarıda bulunuyor.",
+            "Advertir sobre 'bir konuda uyarmak' demektir.",
+            ""
+          ],
+          [
+            "La tasa de desempleo ha experimentado una leve disminución este trimestre.",
+            "İşsizlik oranı bu çeyrekte hafif bir düşüş kaydetti.",
+            "Tasa de desempleo 'işsizlik oranı' ekonomik terimidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Es fundamental garantizar el acceso universal a la educación.",
+            "Eğitime evrensel erişimi güvence altına almak esastır.",
+            "Garantizar el acceso 'erişimi garanti etmek' kalıbıdır.",
+            ""
+          ],
+          [
+            "El debate sobre la vivienda pública continúa abierto en el parlamento.",
+            "Kamu konutları hakkındaki tartışma parlamentoda açık kalmaya devam ediyor.",
+            "Vivienda pública 'sosyal / kamu konutu' demektir.",
+            ""
+          ],
+          [
+            "Las organizaciones sin ánimo de lucro desempeñan un papel crucial.",
+            "Kâr amacı gütmeyen kuruluşlar çok önemli bir rol oynuyor.",
+            "Desempeñar un papel 'bir rol oynamak/üstlenmek' fiilidir.",
+            ""
+          ],
+          [
+            "Se requiere una cooperación más estrecha entre sectores.",
+            "Sektörler arasında daha sıkı bir iş birliği gerekiyor.",
+            "Estrecha cooperación 'yakın/sıkı iş birliği' demektir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Çevre ve sürdürülebilirlik",
+      "lessons": [
+        [
+          [
+            "El cambio climático amenaza la biodiversidad de los ecosistemas marinos.",
+            "İklim değişikliği deniz ekosistemlerinin biyolojik çeşitliliğini tehdit ediyor.",
+            "Biodiversidad 'biyolojik çeşitlilik' terimidir.",
+            ""
+          ],
+          [
+            "Debemos reducir drásticamente el uso de plásticos de un solo uso.",
+            "Tek kullanımlık plastik kullanımını kökten azaltmalıyız.",
+            "De un solo uso 'tek kullanımlık' anlamına gelir.",
+            ""
+          ],
+          [
+            "La inversión en energías renovables ha aumentado considerablemente.",
+            "Yenilenebilir enerji yatırımları kayda değer biçimde arttı.",
+            "Energías renovables 'yenilenebilir enerjiler' terimidir.",
+            ""
+          ],
+          [
+            "Proteger los bosques es vital para absorber las emisiones de carbono.",
+            "Ormanları korumak karbon emisyonlarını emmek için hayati öneme sahiptir.",
+            "Absorber emisiones 'emisyonları emmek/tutmak'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Cada ciudadano puede contribuir adoptando hábitos de consumo responsable.",
+            "Her vatandaş sorumlu tüketim alışkanlıkları edinerek katkı sağlayabilir.",
+            "Consumo responsable 'bilinçli tüketim' demektir.",
+            ""
+          ],
+          [
+            "La escasez de agua potable es uno de los mayores retos del siglo XXI.",
+            "İçme suyu kıtlığı 21. yüzyılın en büyük zorluklarından biridir.",
+            "Escasez 'kıtlık, azlık' sözcüğüdür.",
+            ""
+          ],
+          [
+            "Las ciudades inteligentes promueven el transporte no contaminante.",
+            "Akıllı şehirler kirletici olmayan ulaşımı teşvik ediyor.",
+            "Promover 'teşvik etmek, öne çıkarmak' fiilidir.",
+            ""
+          ],
+          [
+            "Preservar el entorno natural es un deber hacia las generaciones futuras.",
+            "Doğal çevreyi korumak gelecek nesillere karşı bir borçtur.",
+            "Preservar el entorno 'çevreyi korumak' ifadesidir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Tartışma ve ikna",
+      "lessons": [
+        [
+          [
+            "Los datos disponibles respaldan claramente nuestra hipótesis inicial.",
+            "Mevcut veriler başlangıçtaki varsayımımızı açıkça destekliyor.",
+            "Respaldar 'desteklemek / arkasında durmak' fiilidir.",
+            ""
+          ],
+          [
+            "No se puede ignorar la correlación entre ambos fenómenos.",
+            "Her iki olgu arasındaki korelasyon göz ardı edilemez.",
+            "Correlación 'karşılıklı ilişki' terimidir.",
+            ""
+          ],
+          [
+            "Aunque comprendo tu postura, considero que pasas por alto un aspecto clave.",
+            "Duruşunu anlasam da kilit bir boyutu gözden kaçırdığını düşünüyorum.",
+            "Pasar por alto 'gözden kaçırmak / atlamak' deyimidir.",
+            ""
+          ],
+          [
+            "La evidencia presentada hasta el momento resulta poco convincente.",
+            "Şu ana kadar sunulan deliller pek ikna edici görünmüyor.",
+            "Poco convincente 'yetersiz ikna edicilikte' demektir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Permíteme rebatir ese argumento con un ejemplo concreto.",
+            "Somut bir örnekle bu argümanı çürütmeme izin ver.",
+            "Rebatir un argumento 'bir savı çürütmek' fiilidir.",
+            ""
+          ],
+          [
+            "Conviene sopesar detenidamente los pros y los contras.",
+            "Artıları ve eksileri etraflıca tartmak gerekir.",
+            "Sopesar 'tartmak / etraflıca değerlendirmek' demektir.",
+            ""
+          ],
+          [
+            "Llegar a un consenso exigirá concesiones por ambas partes.",
+            "Uzlaşmaya varmak her iki tarafın da taviz vermesini gerektirecek.",
+            "Exigir concesiones 'tavizler talep etmek' kalıbıdır.",
+            ""
+          ],
+          [
+            "En resumidas cuentas, la propuesta actual ofrece más ventajas que riesgos.",
+            "Özetle, mevcut öneri risklerden çok avantaj sunuyor.",
+            "En resumidas cuentas 'özetle / neticede' geçiş sözüdür.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Sağlıklı yaşam ve ruh hâli",
+      "lessons": [
+        [
+          [
+            "Mantener un equilibrio entre la vida laboral y personal es esencial.",
+            "İş ve özel yaşam arasında denge kurmak şarttır.",
+            "Equilibrio laboral y personal 'iş-yaşam dengesi'dir.",
+            ""
+          ],
+          [
+            "El ejercicio físico regular reduce significativamente los niveles de estrés.",
+            "Düzenli fiziksel egzersiz stres seviyesini belirgin ölçüde düşürür.",
+            "Niveles de estrés 'stres seviyeleri' tamlamasıdır.",
+            ""
+          ],
+          [
+            "La falta de sueño reparador afecta negativamente a la concentración.",
+            "Dinlendirici uyku eksikliği odaklanmayı olumsuz etkiler.",
+            "Sueño reparador 'dinlendirici/onarıcı uyku' demektir.",
+            ""
+          ],
+          [
+            "Practicar la atención plena ayuda a gestionar la ansiedad cotidiana.",
+            "Farkındalık (mindfulness) uygulamak günlük kaygıyı yönetmeye yardım eder.",
+            "Atención plena 'bilinçli farkındalık' terimidir.",
+            ""
+          ]
+        ],
+        [
+          [
+            "Una dieta equilibrada rica en verduras previene enfermedades crónicas.",
+            "Sebze bakımından zengin dengeli bir beslenme kronik hastalıkları önler.",
+            "Prevenir enfermedades 'hastalıkları önlemek' fiilidir.",
+            ""
+          ],
+          [
+            "Saber desconectar los fines de semana recarga la energía mental.",
+            "Hafta sonları bağlantıyı kesebilmek zihinsel enerjiyi tazeler.",
+            "Desconectar 'zihnen dinlenmek / işten kopmak'tır.",
+            ""
+          ],
+          [
+            "A menudo subestimamos el impacto de la salud mental en el bienestar físico.",
+            "Ruh sağlığının fiziksel sağlık üzerindeki etkisini çoğu zaman azımsarız.",
+            "Subestimar 'hafife almak / azımsamak' fiilidir.",
+            ""
+          ],
+          [
+            "Cultivar aficiones creativas contribuye a una mayor satisfacción personal.",
+            "Yaratıcı hobiler edinmek daha yüksek kişisel doyuma katkıda bulunur.",
+            "Cultivar aficiones 'hobiler geliştirmek/edinmek'tir.",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "title": "Kariyer ve toplantılar",
+      "lessons": [
+        [
+          [
+            "Demos comienzo a la reunión repasando los puntos de la agenda.",
+            "Gündem maddelerini gözden geçirerek toplantıya başlayalım.",
+            "Puntos de la agenda 'gündem maddeleri' iş terimidir.",
+            ""
+          ],
+          [
+            "Agradezco la oportunidad de presentarles nuestro proyecto estratégico.",
+            "Stratejik projemizi sizlere sunma fırsatı için teşekkür ederim.",
+            "Proyecto estratégico 'stratejik proje' tamlamasıdır.",
+            ""
+          ],
+          [
+            "Debemos optimizar los flujos de trabajo para cumplir con los plazos.",
+            "Teslim tarihlerine uymak için iş akışlarını eniyilemeliyiz.",
+            "Cumplir con los plazos 'vadelere riayet etmek' kalıbıdır.",
+            ""
+          ],
+          [
+            "Quedo a su entera disposición para cualquier aclaración posterior.",
+            "Daha sonraki sorularınız ve açıklamalar için tamamen emrinizdeyim.",
+            "Quedar a disposición 'hizmetinde/emrinde olmak'tır.",
+            ""
+          ]
+        ],
+        [
+          [
+            "El liderazgo eficaz consiste en empoderar a los miembros del equipo.",
+            "Etkili liderlik ekip üyelerini güçlendirmekten geçer.",
+            "Empoderar 'yetkilendirmek / güçlendirmek' fiilidir.",
+            ""
+          ],
+          [
+            "Hemos superado los objetivos trimestrales fijados por la dirección.",
+            "Yönetim tarafından belirlenen üç aylık hedefleri aştık.",
+            "Superar objetivos 'hedefleri aşmak' ifadesidir.",
+            ""
+          ],
+          [
+            "La capacidad de adaptación es una de las competencias más valoradas.",
+            "Uyum sağlama yeteneği en çok değer verilen yetkinliklerden biridir.",
+            "Competencias 'mesleki yetkinlikler/beceriler'dir.",
+            ""
+          ],
+          [
+            "Programemos una sesión de seguimiento para evaluar los avances.",
+            "Gelişmeleri değerlendirmek üzere bir takip oturumu planlayalım.",
+            "Sesión de seguimiento 'takip toplantısı' terimidir.",
+            ""
+          ]
+        ]
+      ]
+    }
+  ]
+}

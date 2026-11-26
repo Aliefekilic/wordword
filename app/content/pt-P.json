@@ -1,0 +1,198 @@
+{
+  "P": {
+    "A1": [
+      [
+        [
+          "Olá",
+          "Merhaba",
+          ""
+        ],
+        [
+          "Chamo-me …",
+          "Benim adım …",
+          ""
+        ],
+        [
+          "Como se chama?",
+          "Adınız ne?",
+          ""
+        ],
+        [
+          "Muito prazer",
+          "Çok memnun oldum",
+          ""
+        ],
+        [
+          "De onde é?",
+          "Nerelisiniz?",
+          ""
+        ],
+        [
+          "Sou de …",
+          "…-lıyım",
+          ""
+        ]
+      ],
+      [
+        [
+          "Esta é …",
+          "Bu … (dişil)",
+          ""
+        ],
+        [
+          "Este é …",
+          "Bu … (eril)",
+          ""
+        ],
+        [
+          "A minha família",
+          "Ailem",
+          ""
+        ],
+        [
+          "Tem irmãos?",
+          "Kardeşiniz var mı?",
+          ""
+        ],
+        [
+          "Tenho …",
+          "…-m var",
+          ""
+        ],
+        [
+          "Não tenho …",
+          "…-m yok",
+          ""
+        ]
+      ],
+      [
+        [
+          "Uma mesa para dois",
+          "İki kişilik masa",
+          ""
+        ],
+        [
+          "O cardápio, por favor",
+          "Menü lütfen",
+          ""
+        ],
+        [
+          "Gostaria de …",
+          "… rica ediyorum",
+          ""
+        ],
+        [
+          "A conta, por favor",
+          "Hesap lütfen",
+          ""
+        ],
+        [
+          "Muito saboroso",
+          "Çok lezzetli",
+          ""
+        ],
+        [
+          "Quanto é?",
+          "Ne kadar tutuyor?",
+          ""
+        ]
+      ],
+      [
+        [
+          "Quanto custa?",
+          "Ne kadar?",
+          ""
+        ],
+        [
+          "É muito caro",
+          "Çok pahalı",
+          ""
+        ],
+        [
+          "Um tamanho menor",
+          "Daha küçük beden",
+          ""
+        ],
+        [
+          "Fico com este",
+          "Bunu alıyorum",
+          ""
+        ],
+        [
+          "Onde pago?",
+          "Nerede ödüyorum?",
+          ""
+        ],
+        [
+          "Em dinheiro",
+          "Nakit olarak",
+          ""
+        ]
+      ],
+      [
+        [
+          "Onde fica …?",
+          "… nerede?",
+          ""
+        ],
+        [
+          "Em frente",
+          "Düz",
+          ""
+        ],
+        [
+          "À esquerda",
+          "Sola",
+          ""
+        ],
+        [
+          "À direita",
+          "Sağa",
+          ""
+        ],
+        [
+          "Fica perto",
+          "Yakında",
+          ""
+        ],
+        [
+          "Fica longe",
+          "Uzakta",
+          ""
+        ]
+      ],
+      [
+        [
+          "Acordo às …",
+          "Saat …-de uyanırım",
+          ""
+        ],
+        [
+          "Tomo o pequeno-almoço",
+          "Kahvaltı yaparım",
+          ""
+        ],
+        [
+          "Vou trabalhar",
+          "İşe giderim",
+          ""
+        ],
+        [
+          "Volto para casa",
+          "Eve dönerim",
+          ""
+        ],
+        [
+          "Vou dormir",
+          "Uyumaya giderim",
+          ""
+        ],
+        [
+          "No fim de semana",
+          "Hafta sonu",
+          ""
+        ]
+      ]
+    ]
+  }
+}

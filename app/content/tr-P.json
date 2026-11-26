@@ -1,0 +1,198 @@
+{
+  "P": {
+    "A1": [
+      [
+        [
+          "Merhaba",
+          "Hello",
+          ""
+        ],
+        [
+          "Benim adım …",
+          "My name is …",
+          ""
+        ],
+        [
+          "Senin adın ne?",
+          "What is your name?",
+          ""
+        ],
+        [
+          "Memnun oldum",
+          "Nice to meet you",
+          ""
+        ],
+        [
+          "Nerelisin?",
+          "Where are you from?",
+          ""
+        ],
+        [
+          "Ben …-lıyım",
+          "I am from …",
+          ""
+        ]
+      ],
+      [
+        [
+          "Bu …",
+          "This is …",
+          ""
+        ],
+        [
+          "Benim ailem",
+          "My family",
+          ""
+        ],
+        [
+          "Babam",
+          "My father",
+          ""
+        ],
+        [
+          "Annem",
+          "My mother",
+          ""
+        ],
+        [
+          "Kardeşin var mı?",
+          "Do you have siblings?",
+          ""
+        ],
+        [
+          "Benim … var",
+          "I have …",
+          ""
+        ]
+      ],
+      [
+        [
+          "İki kişilik masa",
+          "Table for two",
+          ""
+        ],
+        [
+          "Menü lütfen",
+          "Menu please",
+          ""
+        ],
+        [
+          "… rica ediyorum",
+          "I'd like …",
+          ""
+        ],
+        [
+          "Hesap lütfen",
+          "Bill please",
+          ""
+        ],
+        [
+          "Çok lezzetli",
+          "Very delicious",
+          ""
+        ],
+        [
+          "Ne kadar tuttu?",
+          "How much is it?",
+          ""
+        ]
+      ],
+      [
+        [
+          "Ne kadar?",
+          "How much?",
+          ""
+        ],
+        [
+          "Çok pahalı",
+          "Too expensive",
+          ""
+        ],
+        [
+          "Bir beden küçük",
+          "One size smaller",
+          ""
+        ],
+        [
+          "Bunu alıyorum",
+          "I'll take this",
+          ""
+        ],
+        [
+          "Nerede ödenir?",
+          "Where to pay?",
+          ""
+        ],
+        [
+          "Nakit ödeme",
+          "Cash payment",
+          ""
+        ]
+      ],
+      [
+        [
+          "… nerede?",
+          "Where is …?",
+          ""
+        ],
+        [
+          "Dümdüz gidin",
+          "Go straight",
+          ""
+        ],
+        [
+          "Sola dönün",
+          "Turn left",
+          ""
+        ],
+        [
+          "Sağa dönün",
+          "Turn right",
+          ""
+        ],
+        [
+          "Çok yakın",
+          "Very close",
+          ""
+        ],
+        [
+          "Çok uzak",
+          "Very far",
+          ""
+        ]
+      ],
+      [
+        [
+          "Saat …-de kalkarım",
+          "I get up at …",
+          ""
+        ],
+        [
+          "Kahvaltı yaparım",
+          "I have breakfast",
+          ""
+        ],
+        [
+          "İşe giderim",
+          "I go to work",
+          ""
+        ],
+        [
+          "Eve dönerim",
+          "I return home",
+          ""
+        ],
+        [
+          "Yatarım",
+          "I go to sleep",
+          ""
+        ],
+        [
+          "Hafta sonu",
+          "Weekend",
+          ""
+        ]
+      ]
+    ]
+  }
+}

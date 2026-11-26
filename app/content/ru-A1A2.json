@@ -1,0 +1,690 @@
+{
+ "A1": [
+  {
+   "title": "Tanışma",
+   "lessons": [
+    [
+     [
+      "Привет, меня зовут Али.",
+      "Merhaba, benim adım Ali.",
+      "Меня зовут: 'beni çağırırlar', yani adım demektir.",
+      "Privet, menya zovut Ali."
+     ],
+     [
+      "Как тебя зовут?",
+      "Senin adın ne?",
+      "Ты ile konuşurken тебя, вы ile konuşurken вас kullanılır.",
+      "Kak tebya zovut?"
+     ],
+     [
+      "Меня зовут Айше. Очень приятно!",
+      "Adım Ayşe. Çok memnun oldum!",
+      "Очень приятно, tanışma sonrası söylenen çekimsiz bir kalıptır.",
+      "Menya zovut Ayshe. Ochen priyatno!"
+     ],
+     [
+      "Я из Турции, а ты?",
+      "Ben Türkiye'denim, sen?",
+      "из + genitif: Турции, Турция sözcüğünün genitif hâlidir.",
+      "Ya iz Turtsii, a ty?"
+     ]
+    ],
+    [
+     [
+      "Вы говорите по-русски?",
+      "Rusça konuşuyor musunuz?",
+      "Вы nazik hitaptır; говорите ikinci çoğul şahıs çekimidir.",
+      "Vy govorite po-russki?"
+     ],
+     [
+      "Да, я немного говорю по-русски.",
+      "Evet, biraz Rusça konuşuyorum.",
+      "Я говорю: говорить fiili я ile говорю şeklini alır.",
+      "Da, ya nemnogo govoryu po-russki."
+     ],
+     [
+      "Я не понимаю. Повторите, пожалуйста.",
+      "Anlamıyorum. Lütfen tekrar edin.",
+      "Не fiilin önüne gelir; Повторите nazik emir kipidir.",
+      "Ya ne ponimayu. Povtorite, pozhaluysta."
+     ],
+     [
+      "Приятно познакомиться, до встречи!",
+      "Tanıştığımıza memnun oldum, görüşmek üzere!",
+      "Приятно познакомиться, mastarla kurulan tanışma kalıbıdır.",
+      "Priyatno poznakomitsya, do vstrechi!"
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Aile ve arkadaşlar",
+   "lessons": [
+    [
+     [
+      "Это моя семья.",
+      "Bu benim ailem.",
+      "Семья dişil olduğu için моя kullanılır.",
+      "Eto moya semya."
+     ],
+     [
+      "Это мой брат Иван.",
+      "Bu erkek kardeşim Ivan.",
+      "Мой eril, моя dişil isimle kullanılır.",
+      "Eto moy brat Ivan."
+     ],
+     [
+      "У меня есть сестра.",
+      "Bir kız kardeşim var.",
+      "У меня есть: 'bende var'; sahiplik bu kalıpla anlatılır.",
+      "U menya yest sestra."
+     ],
+     [
+      "У Анны двое детей.",
+      "Anna'nın iki çocuğu var.",
+      "У + genitif sahipliği gösterir; есть günlük dilde atlanabilir.",
+      "U Anny dvoye detey."
+     ]
+    ],
+    [
+     [
+      "Это мой друг Али.",
+      "Bu arkadaşım Ali.",
+      "Друг eril olduğu için мой gelir; kız arkadaş подруга olur.",
+      "Eto moy drug Ali."
+     ],
+     [
+      "Он живёт в Стамбуле.",
+      "O İstanbul'da yaşıyor.",
+      "В + prepozisyonel: в Стамбуле, bulunulan yeri gösterir.",
+      "On zhivyot v Stambule."
+     ],
+     [
+      "Моя подруга работает в школе.",
+      "Kız arkadaşım okulda çalışıyor.",
+      "В школе: dişil isim prepozisyonelde -е eki alır.",
+      "Moya podruga rabotayet v shkole."
+     ],
+     [
+      "Мы с друзьями гуляем в парке.",
+      "Arkadaşlarımla parkta yürüyoruz.",
+      "С друзьями: с + enstrümental, 'ile' anlamı verir.",
+      "My s druzyami gulyayem v parke."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Kafede ve restoranda",
+   "lessons": [
+    [
+     [
+      "Можно меню, пожалуйста?",
+      "Menüyü alabilir miyim, lütfen?",
+      "Можно + isim: bir şey isterken kullanılan nazik kalıptır.",
+      "Mozhno menyu, pozhaluysta?"
+     ],
+     [
+      "Я хочу кофе с молоком.",
+      "Sütlü kahve istiyorum.",
+      "С + enstrümental: с молоком, 'sütle' anlamına gelir.",
+      "Ya khochu kofe s molokom."
+     ],
+     [
+      "Мне чай и пирожок, пожалуйста.",
+      "Bana bir çay ve börek, lütfen.",
+      "Мне dativdir; sipariş verirken 'bana' anlamıyla kullanılır.",
+      "Mne chay i pirozhok, pozhaluysta."
+     ],
+     [
+      "Принесите счёт, пожалуйста.",
+      "Hesabı getirin, lütfen.",
+      "Принесите nazik emir kipidir; garsona вы ile hitap edilir.",
+      "Prinesite schyot, pozhaluysta."
+     ]
+    ],
+    [
+     [
+      "У вас есть столик на двоих?",
+      "İki kişilik masanız var mı?",
+      "У вас есть: 'sizde var mı'; на двоих: iki kişilik.",
+      "U vas yest stolik na dvoikh?"
+     ],
+     [
+      "Я возьму суп и салат.",
+      "Çorba ve salata alacağım.",
+      "Возьму: tamamlanmış fiilin şimdiki çekimi gelecek anlamı verir.",
+      "Ya vozmu sup i salat."
+     ],
+     [
+      "Это очень вкусно, спасибо!",
+      "Bu çok lezzetli, teşekkürler!",
+      "Вкусно durum bildiren bir zarftır; çekim almaz.",
+      "Eto ochen vkusno, spasibo!"
+     ],
+     [
+      "Я не ем мясо, я вегетарианец.",
+      "Et yemiyorum, vejetaryenim.",
+      "Не ем: olumsuzluk не fiilin hemen önüne gelir.",
+      "Ya ne yem myaso, ya vegetariyanets."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Alışveriş",
+   "lessons": [
+    [
+     [
+      "Сколько это стоит?",
+      "Bu ne kadar?",
+      "Сколько стоит: fiyat sorma kalıbıdır; стоит tekil kalır.",
+      "Skolko eto stoit?"
+     ],
+     [
+      "Это слишком дорого.",
+      "Bu çok pahalı.",
+      "Слишком 'fazla, aşırı' demektir ve olumsuz bir ton taşır.",
+      "Eto slishkom dorogo."
+     ],
+     [
+      "Есть размер поменьше?",
+      "Daha küçük beden var mı?",
+      "Поменьше: меньше sözcüğünün 'biraz daha küçük' anlamlı hâlidir.",
+      "Yest razmer pomenshe?"
+     ],
+     [
+      "Хорошо, я беру эту куртку.",
+      "Tamam, bu montu alıyorum.",
+      "Куртку akuzatiftir; dişil -а sonu akuzatifte -у olur.",
+      "Khorosho, ya beru etu kurtku."
+     ]
+    ],
+    [
+     [
+      "Мне нужен хлеб.",
+      "Ekmeğe ihtiyacım var.",
+      "Мне нужен eril isimle gelir; dişil için нужна, çoğul için нужны.",
+      "Mne nuzhen khleb."
+     ],
+     [
+      "Дайте, пожалуйста, два яблока.",
+      "Lütfen iki elma verin.",
+      "Два sonrası tekil genitif gelir: яблока.",
+      "Dayte, pozhaluysta, dva yabloka."
+     ],
+     [
+      "Можно платить картой?",
+      "Kartla ödeyebilir miyim?",
+      "Картой enstrümental hâlde olup araç anlamı verir.",
+      "Mozhno platit kartoy?"
+     ],
+     [
+      "Мне нужна сумка, а не пакет.",
+      "Poşet değil, çanta lazım.",
+      "Нужна dişil сумка ile uyumludur; а не 'değil' anlamında karşıtlık kurar.",
+      "Mne nuzhna sumka, a ne paket."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Yol sorma",
+   "lessons": [
+    [
+     [
+      "Извините, где здесь аптека?",
+      "Affedersiniz, burada eczane nerede?",
+      "Где ile yer sorulur; Извините вы ile nazik dikkat çekme kalıbıdır.",
+      "Izvinite, gde zdes apteka?"
+     ],
+     [
+      "Идите прямо, потом налево.",
+      "Düz gidin, sonra sola.",
+      "Идите вы'ye verilen emirdir; прямо ve налево yön zarflarıdır.",
+      "Idite pryamo, potom nalevo."
+     ],
+     [
+      "Это далеко отсюда?",
+      "Buradan uzak mı?",
+      "Отсюда 'buradan' demektir ve hareketin başlangıcını gösterir.",
+      "Eto daleko otsyuda?"
+     ],
+     [
+      "Нет, пять минут пешком.",
+      "Hayır, yürüyerek beş dakika.",
+      "Пять sonrası genitif çoğul gelir: минут; пешком 'yürüyerek' demektir.",
+      "Net, pyat minut peshkom."
+     ]
+    ],
+    [
+     [
+      "Как дойти до вокзала?",
+      "Gara nasıl gidilir?",
+      "До + genitif: вокзала, 'e kadar' anlamı verir.",
+      "Kak doyti do vokzala?"
+     ],
+     [
+      "Вокзал находится рядом с парком.",
+      "Gar parkın yanında.",
+      "Рядом с + enstrümental: парком, 'yanında' anlamı verir.",
+      "Vokzal nakhoditsya ryadom s parkom."
+     ],
+     [
+      "Сначала перейдите улицу, потом поверните направо.",
+      "Önce caddeyi geçin, sonra sağa dönün.",
+      "Улицу akuzatiftir; перейти geçişli fiil olduğundan akuzatif ister.",
+      "Snachala pereydite ulitsu, potom povernite napravo."
+     ],
+     [
+      "Спасибо большое за помощь!",
+      "Yardımınız için çok teşekkürler!",
+      "За + akuzatif: за помощь, teşekkürün sebebini bildirir.",
+      "Spasibo bolshoye za pomoshch!"
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Günlük rutin",
+   "lessons": [
+    [
+     [
+      "Я встаю в семь часов.",
+      "Saat yedide kalkarım.",
+      "Saat belirtirken в + akuzatif kullanılır: в семь часов.",
+      "Ya vstayu v sem chasov."
+     ],
+     [
+      "Потом я пью кофе.",
+      "Sonra kahve içerim.",
+      "Пью: пить fiilinin я çekimidir ve düzensizdir.",
+      "Potom ya pyu kofe."
+     ],
+     [
+      "Я еду на работу на автобусе.",
+      "İşe otobüsle giderim.",
+      "На автобусе: araç belirtmek için на + prepozisyonel kullanılır.",
+      "Ya yedu na rabotu na avtobuse."
+     ],
+     [
+      "Вечером я обычно читаю дома.",
+      "Akşamları genelde evde okurum.",
+      "Вечером enstrümental zarftır; дома 'evde' demektir.",
+      "Vecherom ya obychno chitayu doma."
+     ]
+    ],
+    [
+     [
+      "Во сколько ты обедаешь?",
+      "Saat kaçta öğle yemeği yersin?",
+      "Во сколько 'saat kaçta' demektir; обедаешь ты çekimidir.",
+      "Vo skolko ty obedayesh?"
+     ],
+     [
+      "Я обедаю в час.",
+      "Saat birde öğle yemeği yerim.",
+      "Saat bir için один denmez; sadece в час denir.",
+      "Ya obedayu v chas."
+     ],
+     [
+      "После работы я иду в спортзал.",
+      "İşten sonra spor salonuna giderim.",
+      "После + genitif: работы; иду yürüyerek gitmeyi bildirir.",
+      "Posle raboty ya idu v sportzal."
+     ],
+     [
+      "Ночью я ложусь спать в одиннадцать.",
+      "Geceleri saat on birde yatarım.",
+      "Ложусь спать: -ся eki fiile dönüşlü anlam katar.",
+      "Nochyu ya lozhus spat v odinnadtsat."
+     ]
+    ]
+   ]
+  }
+ ],
+ "A2": [
+  {
+   "title": "Seyahat ve ulaşım",
+   "lessons": [
+    [
+     [
+      "Вчера мы ездили в Анкару на поезде.",
+      "Dün Ankara'ya trenle gittik.",
+      "Ездили gidip dönmeyi bildirir; в + akuzatif yönü gösterir.",
+      "Vchera my yezdili v Ankaru na poyezde."
+     ],
+     [
+      "Поезд отправляется в девять утра.",
+      "Tren sabah dokuzda kalkıyor.",
+      "Отправляется dönüşlü fiildir; в + akuzatif saati belirtir.",
+      "Poyezd otpravlyayetsya v devyat utra."
+     ],
+     [
+      "Мне нужен билет до Измира на завтра.",
+      "İzmir'e yarın için bir bilet lazım.",
+      "До + genitif: Измира; на завтра 'yarın için' demektir.",
+      "Mne nuzhen bilet do Izmira na zavtra."
+     ],
+     [
+      "Я купил билет, потому что поезд быстрее автобуса.",
+      "Bileti aldım, çünkü tren otobüsten hızlı.",
+      "Karşılaştırmada genitif kullanılır: быстрее автобуса, 'otobüsten'.",
+      "Ya kupil bilet, potomu chto poyezd bystreye avtobusa."
+     ]
+    ],
+    [
+     [
+      "Извините, этот автобус идёт в центр?",
+      "Affedersiniz, bu otobüs merkeze gidiyor mu?",
+      "Toplu taşıma için идти kullanılır; в + akuzatif yönü bildirir.",
+      "Izvinite, etot avtobus idyot v tsentr?"
+     ],
+     [
+      "Нет, вам нужно ехать на втором автобусе.",
+      "Hayır, ikinci otobüsle gitmeniz gerekiyor.",
+      "Вам нужно + mastar: 'sizin ...meniz gerekir' anlamı verir.",
+      "Net, vam nuzhno yekhat na vtorom avtobuse."
+     ],
+     [
+      "Сколько времени ехать до аэропорта?",
+      "Havalimanına gitmek ne kadar sürer?",
+      "Сколько времени 'ne kadar süre' demektir; ехать araçla gitmeyi bildirir.",
+      "Skolko vremeni yekhat do aeroporta?"
+     ],
+     [
+      "Вчера я опоздал на автобус, поэтому пришёл поздно.",
+      "Dün otobüsü kaçırdım, bu yüzden geç geldim.",
+      "Поэтому 'bu yüzden' sonucu bildirir; опоздать на + akuzatif ister.",
+      "Vchera ya opozdal na avtobus, poetomu prishyol pozdno."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Otelde",
+   "lessons": [
+    [
+     [
+      "Я забронировал номер на две ночи.",
+      "İki gecelik oda ayırtmıştım.",
+      "На + akuzatif süreyi bildirir; две dişil ночи ile uyumludur.",
+      "Ya zabroniroval nomer na dve nochi."
+     ],
+     [
+      "Ваш номер на третьем этаже.",
+      "Odanız üçüncü katta.",
+      "На третьем этаже: на + prepozisyonel kat bildirir.",
+      "Vash nomer na tretyem etazhe."
+     ],
+     [
+      "Скажите, пожалуйста, во сколько завтрак?",
+      "Lütfen söyler misiniz, kahvaltı saat kaçta?",
+      "Во сколько saati sorar; Скажите nazik rica kalıbıdır.",
+      "Skazhite, pozhaluysta, vo skolko zavtrak?"
+     ],
+     [
+      "В номере нет горячей воды, можно другой номер?",
+      "Odada sıcak su yok, başka bir oda olur mu?",
+      "Нет + genitif: горячей воды, varlığın yokluğunda genitif gelir.",
+      "V nomere net goryachey vody, mozhno drugoy nomer?"
+     ]
+    ],
+    [
+     [
+      "Можно оставить чемодан до вечера?",
+      "Bavulu akşama kadar bırakabilir miyim?",
+      "До + genitif: вечера, 'e kadar' anlamı verir.",
+      "Mozhno ostavit chemodan do vechera?"
+     ],
+     [
+      "Мой ключ не работает, помогите мне.",
+      "Anahtarım çalışmıyor, bana yardım edin.",
+      "Помогите fiili dativ ister: мне, 'bana'.",
+      "Moy klyuch ne rabotayet, pomogite mne."
+     ],
+     [
+      "Вчера в номере было холодно, но тихо.",
+      "Dün odada soğuktu ama sessizdi.",
+      "Было, durum bildiren cümlelerde geçmiş zamanı orta cinsle kurar.",
+      "Vchera v nomere bylo kholodno, no tikho."
+     ],
+     [
+      "Мы будем жить здесь три дня.",
+      "Burada üç gün kalacağız.",
+      "Буду + mastar gelecek zamanı kurar; три sonrası дня gelir.",
+      "My budem zhit zdes tri dnya."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Sağlık ve doktor",
+   "lessons": [
+    [
+     [
+      "У меня болит голова.",
+      "Başım ağrıyor.",
+      "У меня болит + isim: 'başım ağrıyor' anlamı verir.",
+      "U menya bolit golova."
+     ],
+     [
+      "Вчера у меня была температура.",
+      "Dün ateşim vardı.",
+      "Была dişil geçmiştir, çünkü температура dişil bir isimdir.",
+      "Vchera u menya byla temperatura."
+     ],
+     [
+      "Мне нужно записаться к врачу.",
+      "Doktora randevu almam gerekiyor.",
+      "К + dativ: врачу, bir kişiye doğru gitmeyi bildirir.",
+      "Mne nuzhno zapisatsya k vrachu."
+     ],
+     [
+      "Я не мог пойти на работу, поэтому остался дома.",
+      "İşe gidemedim, bu yüzden evde kaldım.",
+      "Не мог: geçmişte 'yapamadım'; поэтому sonucu bildirir.",
+      "Ya ne mog poyti na rabotu, poetomu ostalsya doma."
+     ]
+    ],
+    [
+     [
+      "Доктор, у меня болит горло.",
+      "Doktor, boğazım ağrıyor.",
+      "Горло orta cinstir ama болит tekil olarak aynı kalır.",
+      "Doktor, u menya bolit gorlo."
+     ],
+     [
+      "Как давно вы себя плохо чувствуете?",
+      "Ne zamandır kendinizi kötü hissediyorsunuz?",
+      "Себя dönüşlü zamirdir; вы чувствуете 'siz hissediyorsunuz'.",
+      "Kak davno vy sebya plokho chuvstvuyete?"
+     ],
+     [
+      "Вам нужно пить тёплый чай и отдыхать.",
+      "Sıcak çay içip dinlenmeniz gerekiyor.",
+      "Вам нужно + mastar; вам dativdir ve 'sizin için' anlamı verir.",
+      "Vam nuzhno pit tyoplyy chay i otdykhat."
+     ],
+     [
+      "Я выпью лекарство после еды и лягу спать.",
+      "İlacı yemekten sonra içip yatacağım.",
+      "После + genitif: еды; выпью ve лягу tamamlanmış fiil gelecektir.",
+      "Ya vypyu lekarstvo posle yedy i lyagu spat."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Hava durumu ve mevsimler",
+   "lessons": [
+    [
+     [
+      "Сегодня тепло, но идёт дождь.",
+      "Bugün hava ılık ama yağmur yağıyor.",
+      "Идёт дождь: yağmur için идти fiili kullanılır.",
+      "Segodnya teplo, no idyot dozhd."
+     ],
+     [
+      "Зимой в Москве очень холодно.",
+      "Kışın Moskova'da hava çok soğuk.",
+      "Зимой enstrümental zarftır ve mevsimi bildirir.",
+      "Zimoy v Moskve ochen kholodno."
+     ],
+     [
+      "Летом я люблю плавать в море.",
+      "Yazın denizde yüzmeyi severim.",
+      "Любить + mastar: 'yapmayı sevmek'; в море prepozisyoneldir.",
+      "Letom ya lyublyu plavat v more."
+     ],
+     [
+      "Весной погода лучше, чем зимой.",
+      "Baharda hava kışa göre daha iyi.",
+      "Лучше, чем: karşılaştırma kalıbıdır; чем sonrası aynı hâl gelir.",
+      "Vesnoy pogoda luchshe, chem zimoy."
+     ]
+    ],
+    [
+     [
+      "Какая завтра будет погода?",
+      "Yarın hava nasıl olacak?",
+      "Будет gelecek zamanı bildirir; какая погода dişil uyumludur.",
+      "Kakaya zavtra budet pogoda?"
+     ],
+     [
+      "Завтра будет холодно и пойдёт снег.",
+      "Yarın hava soğuk olacak ve kar yağacak.",
+      "Пойдёт: идти fiilinin gelecek zamanı, 'yağmaya başlayacak'.",
+      "Zavtra budet kholodno i poydyot sneg."
+     ],
+     [
+      "Вчера было солнечно, поэтому мы гуляли весь день.",
+      "Dün güneşliydi, bu yüzden bütün gün yürüdük.",
+      "Гуляли çoğul geçmiştir; весь день akuzatif süre bildirir.",
+      "Vchera bylo solnechno, poetomu my gulyali ves den."
+     ],
+     [
+      "Осенью в Стамбуле часто дует сильный ветер.",
+      "Sonbaharda İstanbul'da sık sık kuvvetli rüzgâr eser.",
+      "Осенью mevsim bildiren enstrümental; в Стамбуле prepozisyonel.",
+      "Osenyu v Stambule chasto duyet silnyy veter."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Geçmişte olanlar",
+   "lessons": [
+    [
+     [
+      "Вчера я был дома весь день.",
+      "Dün bütün gün evdeydim.",
+      "Был eril geçmiştir; kadın konuşursa была denir.",
+      "Vchera ya byl doma ves den."
+     ],
+     [
+      "Утром я читал книгу и слушал музыку.",
+      "Sabah kitap okudum ve müzik dinledim.",
+      "Читал ve слушал: eril geçmiş fiile -л eki gelerek kurulur.",
+      "Utrom ya chital knigu i slushal muzyku."
+     ],
+     [
+      "Потом ко мне пришла подруга.",
+      "Sonra bana bir arkadaşım geldi.",
+      "Пришла dişil geçmiştir, çünkü подруга dişil bir isimdir.",
+      "Potom ko mne prishla podruga."
+     ],
+     [
+      "Мы вместе готовили ужин и смотрели фильм.",
+      "Birlikte akşam yemeği hazırladık ve film izledik.",
+      "Готовили ve смотрели çoğul geçmiştir: fiile -ли eki gelir.",
+      "My vmeste gotovili uzhin i smotreli film."
+     ]
+    ],
+    [
+     [
+      "Где ты был в прошлые выходные?",
+      "Geçen hafta sonu neredeydin?",
+      "Где ты был: ты kadınsa была denir; в + akuzatif zaman bildirir.",
+      "Gde ty byl v proshlyye vykhodnyye?"
+     ],
+     [
+      "Я ездил к родителям в Бурсу.",
+      "Ailemin yanına Bursa'ya gittim.",
+      "К + dativ: к родителям, bir kişinin yanına gitmeyi bildirir.",
+      "Ya yezdil k roditelyam v Bursu."
+     ],
+     [
+      "Там мы много гуляли и ели вкусную еду.",
+      "Orada çok yürüdük ve lezzetli yemekler yedik.",
+      "Вкусную akuzatif dişil sıfattır ve -ую ile biter.",
+      "Tam my mnogo gulyali i yeli vkusnuyu yedu."
+     ],
+     [
+      "Мне очень понравилось, хочу поехать ещё раз.",
+      "Çok hoşuma gitti, bir daha gitmek istiyorum.",
+      "Мне понравилось: 'bana hoş geldi', dativ ile kurulan yapıdır.",
+      "Mne ochen ponravilos, khochu poyekhat yeshchyo raz."
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Planlar ve davetler",
+   "lessons": [
+    [
+     [
+      "Что ты делаешь в субботу?",
+      "Cumartesi ne yapıyorsun?",
+      "В + akuzatif: в субботу, günü belirtir.",
+      "Chto ty delayesh v subbotu?"
+     ],
+     [
+      "Я хочу пригласить тебя в кино.",
+      "Seni sinemaya davet etmek istiyorum.",
+      "Тебя akuzatiftir; в кино yönü bildirir, 'sinemaya'.",
+      "Ya khochu priglasit tebya v kino."
+     ],
+     [
+      "С удовольствием, но я буду занята до шести.",
+      "Memnuniyetle, ama altıya kadar meşgul olacağım.",
+      "Буду занята: kadın konuşur; erkek занят der.",
+      "S udovolstviyem, no ya budu zanyata do shesti."
+     ],
+     [
+      "Тогда давай встретимся в семь у входа.",
+      "O zaman yedide girişte buluşalım.",
+      "Давай + мы-geleceği 'hadi ...elim' anlamı verir; у + genitif.",
+      "Togda davay vstretimsya v sem u vkhoda."
+     ]
+    ],
+    [
+     [
+      "Приходи к нам в гости в воскресенье!",
+      "Pazar günü bize misafirliğe gel!",
+      "К + dativ: к нам, 'bize'; приходи ты'ya verilen emirdir.",
+      "Prikhodi k nam v gosti v voskresenye!"
+     ],
+     [
+      "Что мне принести с собой?",
+      "Yanımda ne getireyim?",
+      "Что мне принести: dativ + mastar 'ne getireyim' anlamı verir.",
+      "Chto mne prinesti s soboy?"
+     ],
+     [
+      "Ничего не нужно, просто приходи с друзьями.",
+      "Hiçbir şey gerekmez, sadece arkadaşlarınla gel.",
+      "Ничего не нужно: Rusçada çifte olumsuzluk doğrudur.",
+      "Nichevo ne nuzhno, prosto prikhodi s druzyami."
+     ],
+     [
+      "Если будет хорошая погода, мы будем играть в саду.",
+      "Hava güzel olursa bahçede oyun oynayacağız.",
+      "Если + будет koşul kurar; в саду özel prepozisyonel hâlidir.",
+      "Yesli budet khoroshaya pogoda, my budem igrat v sadu."
+     ]
+    ]
+   ]
+  }
+ ]
+}
