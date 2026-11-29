@@ -178,7 +178,7 @@ if (isProd) {
 const finalConfig = Object.assign({}, appConfig, { backendUrl: resolvedBackendUrl });
 
 let js = '(() => {\nconst CONTENT = ' + JSON.stringify(content) + ';\nconst LANGUAGES = ' + JSON.stringify(LANGUAGES) + ';\nconst CHATDATA = ' + JSON.stringify(CHATDATA) + ';\nconst LOCALES = ' + JSON.stringify(locales) + ';\nwindow.CUMLE_CONFIG = Object.assign(' + JSON.stringify(finalConfig) + ', window.CUMLE_CONFIG || {}, window.__CUMLE_CONFIG__ || {});\n' + testBridge + '\n' + app + '\n})();';
-js = js.replace(/<\/script>/g, '<\\/script>');
+js = js.replace(/<\/script>/g, '<\\/script>').replace(/\r\n/g, '\n').replace(/\r/g, '\n');
 
 fs.writeFileSync(path.join(__dirname, 'src/bundle.js'), js, 'utf8');
 
@@ -221,9 +221,7 @@ const outElectron = `<!DOCTYPE html>
 </head>
 <body>
 ${bodyShell}
-<script>
-${js}
-</script>
+${['<script>', js, '</script>'].join('\n')}
 </body>
 </html>`;
 fs.writeFileSync(path.join(__dirname, 'index.html'), outElectron, 'utf8');
