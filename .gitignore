@@ -20,7 +20,8 @@ server/cumle-cumle.db
 *.db
 .env
 .env.local
-
+*.zip
+*.iml
 # Yapay Zeka / IDE / İşletim Sistemi
 .DS_Store
 Thumbs.db
@@ -28,6 +29,11 @@ Thumbs.db
 .vscode/
 
 # Derleme ve Test Çıktıları
+app/src/bundle.js
+src/bundle.js
+app/index.html
+app/www/index.html
+app/cumle-cumle.html
 dist/
 build/
 coverage/

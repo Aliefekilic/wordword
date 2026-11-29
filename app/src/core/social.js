@@ -23,10 +23,10 @@ function socialGetBackendUrl() {
     url = PREM.cfg.backendUrl;
   } else if (typeof window !== "undefined" && window.CUMLE_CONFIG && window.CUMLE_CONFIG.backendUrl) {
     url = window.CUMLE_CONFIG.backendUrl;
-  } else {
+  } else if (typeof window !== "undefined" && window.electronAPI && window.electronAPI.isElectron) {
     url = "http://127.0.0.1:8787";
   }
-  return url.replace("://localhost:", "://127.0.0.1:");
+  return String(url || "").replace(/^http:\/\/localhost:/, "http://127.0.0.1:");
 }
 
 async function socialFetch(path, options = {}) {

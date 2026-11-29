@@ -7,7 +7,7 @@ const { mkStore } = require("./helpers");
 
 const langs = loadLanguages();
 
-function bootSocial() {
+function bootSocial(appOpts = {}) {
   const { store, plans, t } = mkStore();
   const ai = { configured: true, complete: async () => "ok" };
   const verifier = async tok => {
@@ -15,9 +15,9 @@ function bootSocial() {
     if (!m) throw new Error("bad");
     return { uid: m[1], email: m[1] + "@test.com" };
   };
-  const { server } = createApp({
+  const { server } = createApp(Object.assign({
     store, verifier, ai, payments: createPayments(), plans, langs, clock: () => t.now
-  });
+  }, appOpts));
 
   return new Promise(res => server.listen(0, "127.0.0.1", () => {
     const base = "http://127.0.0.1:" + server.address().port;
@@ -268,7 +268,7 @@ test("Sosyal Sistem: Hile Korumalı XP ve Haftalık Liderlik Tablosu", async () 
 });
 
 test("Anti-Cheat: Sahte lessonKey reddi, Günlük Tavan, totalXp yok sayılması ve 200 istekli saldırı", async () => {
-  const s = await bootSocial();
+  const s = await bootSocial({ socialRateLimit: { max: 1000, windowMs: 60000 } });
   try {
     // 1. totalXp istemciden verilse bile kaydedilmez, 0 olarak başlar
     const p = await s.call("POST", "/api/social/profile/sync", {

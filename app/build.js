@@ -157,7 +157,27 @@ try {
   appConfig = JSON.parse(fs.readFileSync(path.join(__dirname, 'app-config.json'), 'utf8'));
 } catch (e) {}
 
-let js = '(() => {\nconst CONTENT = ' + JSON.stringify(content) + ';\nconst LANGUAGES = ' + JSON.stringify(LANGUAGES) + ';\nconst CHATDATA = ' + JSON.stringify(CHATDATA) + ';\nconst LOCALES = ' + JSON.stringify(locales) + ';\nwindow.CUMLE_CONFIG = Object.assign(' + JSON.stringify(appConfig) + ', window.CUMLE_CONFIG || {}, window.__CUMLE_CONFIG__ || {});\n' + testBridge + '\n' + app + '\n})();';
+const isProd = process.env.NODE_ENV === 'production' || process.env.CUMLE_ENV === 'production' || process.argv.includes('--prod');
+const envBackendUrl = String(process.env.APP_BACKEND_URL || process.env.CUMLE_BACKEND_URL || '').trim();
+const resolvedBackendUrl = (envBackendUrl || (!isProd ? String(appConfig.backendUrl || '').trim() : '')).replace(/\/+$/, '');
+
+if (isProd) {
+  if (
+    !resolvedBackendUrl ||
+    !/^https:\/\/[^\s]+$/i.test(resolvedBackendUrl) ||
+    /127\.0\.0\.1|localhost|YOUR-RAILWAY-DOMAIN|ornek-alan-adiniz/i.test(resolvedBackendUrl)
+  ) {
+    throw new Error(
+      '[build] Production build hatası: APP_BACKEND_URL geçerli bir HTTPS adresi olmalıdır ' +
+      '(127.0.0.1, localhost, http:// ve YOUR-RAILWAY-DOMAIN yasaktır). Alınan: ' +
+      (resolvedBackendUrl || '(boş)')
+    );
+  }
+}
+
+const finalConfig = Object.assign({}, appConfig, { backendUrl: resolvedBackendUrl });
+
+let js = '(() => {\nconst CONTENT = ' + JSON.stringify(content) + ';\nconst LANGUAGES = ' + JSON.stringify(LANGUAGES) + ';\nconst CHATDATA = ' + JSON.stringify(CHATDATA) + ';\nconst LOCALES = ' + JSON.stringify(locales) + ';\nwindow.CUMLE_CONFIG = Object.assign(' + JSON.stringify(finalConfig) + ', window.CUMLE_CONFIG || {}, window.__CUMLE_CONFIG__ || {});\n' + testBridge + '\n' + app + '\n})();';
 js = js.replace(/<\/script>/g, '<\\/script>');
 
 fs.writeFileSync(path.join(__dirname, 'src/bundle.js'), js, 'utf8');
@@ -169,11 +189,12 @@ if (js.includes('</script>')) {
 }
 fs.writeFileSync(path.join(__dirname, 'cumle-cumle.html'), outArtifact, 'utf8');
 
-// Electron için içerik güvenlik politikası: uzaktan betik yok; yalnızca bu sayfadaki satır içi betik (hash ile) çalışır.
+// Electron / Capacitor için içerik güvenlik politikası: uzaktan betik yok; yalnızca bu sayfadaki satır içi betik (hash ile) çalışır.
 const crypto = require('crypto');
 const scriptHash = crypto.createHash('sha256').update('\n' + js + '\n', 'utf8').digest('base64');
 let backendOrigin = '';
-try { const u = new URL(appConfig.backendUrl || ''); if (/^https?:$/.test(u.protocol)) backendOrigin = u.origin; } catch (e) {}
+try { const u = new URL(finalConfig.backendUrl || ''); if (/^https?:$/.test(u.protocol)) backendOrigin = u.origin; } catch (e) {}
+const localConnect = isProd ? '' : ' http://localhost:* http://127.0.0.1:* http://localhost:8787 http://127.0.0.1:8787';
 const CSP = [
   "default-src 'none'",
   `script-src 'sha256-${scriptHash}'`,
@@ -181,9 +202,13 @@ const CSP = [
   "font-src https://fonts.gstatic.com",
   "img-src 'self' data: https:",
   "media-src 'self' data: blob: https:",
-  `connect-src ${backendOrigin} https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://firebaseinstallations.googleapis.com http://localhost:* http://127.0.0.1:* http://localhost:8787 http://127.0.0.1:8787`,
+  `connect-src ${backendOrigin} https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://firebaseinstallations.googleapis.com${localConnect}`.replace(/\s+/g, ' ').trim(),
   "base-uri 'none'", "form-action 'none'", "object-src 'none'"
 ].join('; ');
+
+const styleEnd = head.indexOf('</style>');
+const headPart = styleEnd !== -1 ? head.slice(0, styleEnd + '</style>'.length) : head;
+const bodyShell = styleEnd !== -1 ? head.slice(styleEnd + '</style>'.length) : '';
 
 // Electron ve modern tarayıcılar için tam standart HTML çıktısı
 const outElectron = `<!DOCTYPE html>
@@ -192,9 +217,10 @@ const outElectron = `<!DOCTYPE html>
   <meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="${CSP}">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  ${head}
+  ${headPart}
 </head>
 <body>
+${bodyShell}
 <script>
 ${js}
 </script>

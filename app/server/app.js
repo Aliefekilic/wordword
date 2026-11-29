@@ -14,11 +14,53 @@ const DEFAULT_ALLOWED = new Set([
   "null"
 ]);
 
-function createApp({ store, verifier, ai, payments, plans, langs, clock = Date.now, rateLimit = { max: 30, windowMs: 60000 } }) {
+function getClientIp(req) {
+  const raw = req && req.headers && req.headers["x-forwarded-for"];
+  if (typeof raw === "string" && raw.trim()) {
+    const first = raw.split(",")[0].trim();
+    if (first.length <= 64 && /^[0-9a-fA-F:.]+$/.test(first)) return first;
+  }
+  return (req && req.socket && req.socket.remoteAddress) || "unknown";
+}
+
+function createApp({
+  store, verifier, ai, payments, plans, langs,
+  clock = Date.now,
+  rateLimit = { max: 30, windowMs: 60000 },
+  socialRateLimit = { max: 60, windowMs: 60000 },
+  maxHitsEntries = 10000,
+  dailyAiLimit = Number(process.env.CUMLE_AI_DAILY_LIMIT || 200)
+}) {
   const hits = new Map();
-  const limited = uid => {
-    const now = clock(), a = (hits.get(uid) || []).filter(t => now - t < rateLimit.windowMs);
-    a.push(now); hits.set(uid, a); return a.length > rateLimit.max;
+  let hitChecks = 0;
+
+  function pruneHits(now, windowMs) {
+    for (const [k, arr] of hits) {
+      const fresh = arr.filter(t => now - t < windowMs);
+      if (fresh.length === 0) hits.delete(k);
+      else hits.set(k, fresh);
+    }
+  }
+
+  const checkRateLimit = (key, cfg = rateLimit) => {
+    const now = clock();
+    if ((++hitChecks % 500 === 0) || (hits.size >= maxHitsEntries && !hits.has(key))) {
+      pruneHits(now, cfg.windowMs);
+      while (hits.size >= maxHitsEntries && !hits.has(key)) {
+        const oldestKey = hits.keys().next().value;
+        if (oldestKey === undefined) break;
+        hits.delete(oldestKey);
+      }
+    }
+    const a = (hits.get(key) || []).filter(t => now - t < cfg.windowMs);
+    a.push(now);
+    if (hits.has(key)) hits.delete(key);
+    hits.set(key, a);
+    if (a.length > cfg.max) {
+      const retryAfterSec = Math.max(1, Math.ceil((a[0] + cfg.windowMs - now) / 1000));
+      return { limited: true, retryAfterSec };
+    }
+    return { limited: false, retryAfterSec: 0 };
   };
   const publicPlans = () => Object.values(plans).map(p => ({
     id: p.id,
@@ -45,19 +87,19 @@ function createApp({ store, verifier, ai, payments, plans, langs, clock = Date.n
     try {
       const u = new URL(origin);
       if (u.hostname === "localhost" || u.hostname === "127.0.0.1") return origin;
-    } catch (_) {}
+    } catch (_) { }
     return null;
   }
 
-  const send = (res, code, obj, req) => {
+  const send = (res, code, obj, req, extraHeaders) => {
     const origin = req ? getCorsOrigin(req) : "*";
-    const headers = {
+    const headers = Object.assign({
       "content-type": "application/json; charset=utf-8",
       "cache-control": "no-store",
       "x-content-type-options": "nosniff",
       "x-frame-options": "DENY",
       "referrer-policy": "no-referrer"
-    };
+    }, extraHeaders || {});
     if (origin) {
       headers["access-control-allow-origin"] = origin;
       headers["access-control-allow-headers"] = "authorization, content-type";
@@ -68,7 +110,7 @@ function createApp({ store, verifier, ai, payments, plans, langs, clock = Date.n
     res.end(body);
   };
 
-  const err = (res, code, error, message, extra, req) => send(res, code, Object.assign({ error, message }, extra || {}), req);
+  const err = (res, code, error, message, extra, req, extraHeaders) => send(res, code, Object.assign({ error, message }, extra || {}), req, extraHeaders);
 
   const readBody = req => new Promise((resolve, reject) => {
     const chunks = []; let n = 0;
@@ -171,6 +213,11 @@ function createApp({ store, verifier, ai, payments, plans, langs, clock = Date.n
       return err(res, 401, "unauthorized", "Oturum doğrulanamadı. Tekrar giriş yap.", null, req);
     }
     const uid = user.uid;
+
+    if (path.startsWith("/api/social/")) {
+      const rl = checkRateLimit("social:" + uid, socialRateLimit);
+      if (rl.limited) return err(res, 429, "rate_limited", "Çok sık istek gönderiyorsunuz. Lütfen biraz bekleyin.", null, req, { "retry-after": String(rl.retryAfterSec) });
+    }
 
     if (req.method === "GET" && path === "/api/me") {
       return send(res, 200, { uid, status: statusBody(uid) }, req);
@@ -365,7 +412,8 @@ function createApp({ store, verifier, ai, payments, plans, langs, clock = Date.n
 
     // 9. Birebir Mesaj Gönder
     if (req.method === "POST" && path === "/api/social/messages/send") {
-      if (limited(uid)) return err(res, 429, "rate_limited", "Çok sık mesaj gönderiyorsunuz. Lütfen biraz bekleyin.", null, req);
+      const rl = checkRateLimit("msg:" + uid, rateLimit);
+      if (rl.limited) return err(res, 429, "rate_limited", "Çok sık mesaj gönderiyorsunuz. Lütfen biraz bekleyin.", null, req, { "retry-after": String(rl.retryAfterSec) });
       let body;
       try {
         body = await parseJson(req);
@@ -433,6 +481,8 @@ function createApp({ store, verifier, ai, payments, plans, langs, clock = Date.n
     }
 
     if (req.method === "POST" && path === "/api/checkout") {
+      const rl = checkRateLimit("checkout:" + uid, rateLimit);
+      if (rl.limited) return err(res, 429, "rate_limited", "Çok sık denendi. Biraz bekleyip tekrar dene.", null, req, { "retry-after": String(rl.retryAfterSec) });
       let body;
       try {
         body = await parseJson(req);
@@ -468,7 +518,8 @@ function createApp({ store, verifier, ai, payments, plans, langs, clock = Date.n
     }
 
     if (req.method === "POST" && path === "/api/ai/chat") {
-      if (limited(uid)) return err(res, 429, "rate_limited", "Çok sık denendi. Biraz bekleyip tekrar dene.", null, req);
+      const rl = checkRateLimit("ai:" + uid, rateLimit);
+      if (rl.limited) return err(res, 429, "rate_limited", "Çok sık denendi. Biraz bekleyip tekrar dene.", null, req, { "retry-after": String(rl.retryAfterSec) });
       let body;
       try {
         body = await parseJson(req);
@@ -486,9 +537,13 @@ function createApp({ store, verifier, ai, payments, plans, langs, clock = Date.n
 
       // AI yapılandırılmamışsa HİÇ hak tüketilmez
       if (!ai.configured) return err(res, 503, "ai_not_configured", "Yapay zeka servisi henüz yapılandırılmadı.", null, req);
-      const r = store.reserve(uid, requestId, clock());
+      const r = store.reserve(uid, requestId, clock(), { dailyLimit: dailyAiLimit });
       if (!r.ok) {
         if (r.code === "premium_required") return err(res, 402, "premium_required", "Bu özellik Premium üyelere açık.", null, req);
+        if (r.code === "daily_limit_reached") {
+          const retryAfter = Math.max(1, Math.ceil((r.nextResetAt - clock()) / 1000));
+          return err(res, 429, "daily_limit_reached", "Günlük AI mesaj sınırına ulaştın. Yarın tekrar dene.", { dailyLimit: r.dailyLimit, usedToday: r.usedToday, nextResetAt: r.nextResetAt }, req, { "retry-after": String(retryAfter) });
+        }
         if (r.code === "quota_exhausted") return err(res, 429, "quota_exhausted", "Bu dönemki AI mesaj hakkın doldu.", { limit: r.limit, used: r.used, nextResetAt: r.nextResetAt }, req);
         return err(res, 409, "duplicate_request", "Bu istek zaten işlendi.", null, req);
       }
@@ -533,7 +588,7 @@ function createApp({ store, verifier, ai, payments, plans, langs, clock = Date.n
     });
   });
 
-  return { server, handle };
+  return { server, handle, _hits: hits };
 }
 
-module.exports = { createApp, crypto };
+module.exports = { createApp, crypto, getClientIp };

@@ -1,0 +1,10 @@
+{
+  "appId": "com.cumlecumle.app",
+  "appName": "Cümle Cümle",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  }
+}
+

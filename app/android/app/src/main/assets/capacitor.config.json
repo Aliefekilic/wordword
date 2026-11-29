@@ -1,9 +1,8 @@
 {
   "appId": "com.cumlecumle.app",
-  "appName": "C\u00fcmle C\u00fcmle",
+  "appName": "Cümle Cümle",
   "webDir": "www",
   "server": {
-    "androidScheme": "http",
-    "cleartext": true
+    "androidScheme": "https"
   }
 }

@@ -16,7 +16,11 @@ server/cumle-cumle.db
 .env
 .env.local
 
-# Test ve Ekran Görüntüleri
+# Test, Derleme Çıktıları ve Ekran Görüntüleri
+src/bundle.js
+index.html
+www/index.html
+cumle-cumle.html
 test-results/
 screenshots/
 

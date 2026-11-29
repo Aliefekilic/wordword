@@ -166,7 +166,7 @@ class Store {
   }
 
   /* Hak ayır (atomik). Aynı requestId ikinci kez asla sayılmaz. */
-  reserve(uid, requestId, now = this.clock()) {
+  reserve(uid, requestId, now = this.clock(), { dailyLimit = 0 } = {}) {
     return this._tx(() => {
       if (this.db.prepare("SELECT 1 FROM usage_events WHERE uid=? AND request_id=?").get(uid, requestId)) return { ok: false, code: "duplicate_request" };
       const sub = this.activeSub(uid, now);
@@ -175,6 +175,12 @@ class Store {
       const row = this.db.prepare("SELECT used FROM usage WHERE uid=? AND window_start=?").get(uid, w.start);
       const used = row ? row.used : 0;
       if (used >= limit) return { ok: false, code: "quota_exhausted", limit, used, nextResetAt: w.end };
+      if (dailyLimit > 0) {
+        const dayStart = Math.floor(now / 86400000) * 86400000, dayEnd = dayStart + 86400000;
+        const dRow = this.db.prepare("SELECT COUNT(*) AS c FROM usage_events WHERE uid=? AND state IN ('reserved','committed') AND created_at>=? AND created_at<?").get(uid, dayStart, dayEnd);
+        const usedToday = dRow ? dRow.c : 0;
+        if (usedToday >= dailyLimit) return { ok: false, code: "daily_limit_reached", dailyLimit, usedToday, nextResetAt: dayEnd };
+      }
       this.db.prepare("INSERT INTO usage (uid, window_start, window_end, used) VALUES (?,?,?,1) ON CONFLICT(uid, window_start) DO UPDATE SET used=used+1").run(uid, w.start, w.end);
       this.db.prepare("INSERT INTO usage_events (uid, request_id, window_start, state, created_at) VALUES (?,?,?,?,?)").run(uid, requestId, w.start, "reserved", now);
       return { ok: true, limit, used: used + 1, remaining: limit - used - 1, nextResetAt: w.end };
