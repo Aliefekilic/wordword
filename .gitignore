@@ -41,4 +41,6 @@ test-results/
 screenshots/
 app/test-results/
 app/screenshots/
-
+.gradle/
+debug.log
+local.properties
