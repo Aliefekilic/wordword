@@ -18,7 +18,7 @@
 - **Çok Dilli Arayüz (7 Dil + RTL):** Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Rusça ve Arapça (sağdan sola / RTL desteği dahil) arasında anında geçiş.
 - **Okuma, Dinleme ve Konuşma Egzersizleri:** Metin okuma (TTS), yavaş/normal/hızlı dinleme hızı, konuşma tanıma tabanlı telaffuz kontrolü.
 - **Aralıklı Tekrar (SRS) ve Hata Defteri:** Öğrenilen cümleleri akıllı tekrar döngüsüyle pekiştirme.
-- **Sosyal Sistem & Haftalık Lig:** Arkadaş ekleme, birebir mesajlaşma, canlı profil istatistikleri ve haftalık XP liderlik tablosu.
+- **Sosyal Sistem & Haftalık Lig:** Arkadaş ekleme, canlı profil istatistikleri, engelleme/şikayet ve haftalık XP liderlik tablosu.
 - **AI Sohbet Pratiği:** Yerel senaryo tabanlı pratik modu ve isteğe bağlı gerçek yapay zekâ sohbet desteği.
 - **Sentezlenmiş Ses Efektleri:** Web Audio API ile üretilen düşük gecikmeli doğru/yanlış cevap sesleri ve ayarlardan aç/kapa kontrolü.
 
